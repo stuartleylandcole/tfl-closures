@@ -348,12 +348,17 @@ DESCRIPTION:🚧 Part of the line closed\n\nEdgware Road to High Street Ke
  er 2026\n\nTfL live status (Part Closure\, checked 29 November 2026): DIST
  RICT LINE: Saturday 28 and Sunday 29 November\, no service between High St
  reet Kensington and Edgware Road. There will also be no CIRCLE LINE servic
- e on this section.\n\nSource: TfL planned track closures\, correct at Mond
- ay 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.
- pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can chang
- e. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status/
- \nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorsed
-  by Transport for London.
+ e on this section.\nTfL live status (Severe Delays\, checked 29 November 2
+ 026): District Line: No service between Edgware Road and High Street Kensi
+ ngton due to planned engineering work. SEVERE DELAYS between Earl's Court 
+ and Ealing Broadway/Richmond due to an earlier faulty train at Earl's Cour
+ t. GOOD SERVICE on the rest of the line. London Buses are accepting ticket
+ s via any reasonable route.\n\nSource: TfL planned track closures\, correc
+ t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
+ closures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans 
+ can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
+ d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
+  endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -423,15 +428,12 @@ DESCRIPTION:🚧 Part of the line closed\n\nBaker Street to Aldgate\nDates
  live status (Part Closure\, checked 29 November 2026): METROPOLITAN LINE: 
  Saturday 28 and Sunday 29 November\, no service between Baker Street and A
  ldgate. There will also be no CIRCLE or HAMMERSMITH & CITY LINE services o
- n this section.\nTfL live status (Minor Delays\, checked 29 November 2026)
- : Metropolitan Line: No service between Baker Street and Aldgate due to pl
- anned engineering work and MINOR DELAYS between Moor Park and Watford due 
- to train cancellations. GOOD SERVICE on the rest of the line.\n\nSource: T
- fL planned track closures\, correct at Monday 16 November 2026. https://tf
- l.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-
- 3de08a097b8f&type=document\nPlans can change. Check before you travel: htt
- ps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUno
- fficial calendar\, not produced or endorsed by Transport for London.
+ n this section.\n\nSource: TfL planned track closures\, correct at Monday 
+ 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf
+ ?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. 
+ Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nP
+ owered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by
+  Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
