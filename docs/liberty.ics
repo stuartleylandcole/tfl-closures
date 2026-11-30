@@ -38,15 +38,12 @@ DTSTAMP:20261116T000000Z
 UID:7b17e6259ef2001ef45f@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRomford to Upminster\nDates as
-  listed by TfL: Saturday 28 November to Sunday 29 November 2026\n\nTfL liv
- e status (Planned Closure\, checked 29 November 2026): LIBERTY LINE: Satur
- day 28 and Sunday 29 November\, no service between Romford and Upminster. 
- Use local London Buses services 165 248 and 370 instead.\n\nSource: TfL pl
- anned track closures\, correct at Monday 16 November 2026. https://tfl.gov
- .uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08
- a097b8f&type=document\nPlans can change. Check before you travel: https://
- tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffici
- al calendar\, not produced or endorsed by Transport for London.
+  listed by TfL: Saturday 28 November to Sunday 29 November 2026\n\nSource:
+  TfL planned track closures\, correct at Monday 16 November 2026. https://
+ tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43
+ b-3de08a097b8f&type=document\nPlans can change. Check before you travel: h
+ ttps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nU
+ nofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -80,7 +77,7 @@ UID:f96f7c6bdf5643fa4eb0@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 29 November 2026): LIBERTY LINE: Christmas Day\, 25 December\,
+ e\, checked 30 November 2026): LIBERTY LINE: Christmas Day\, 25 December\,
   and Boxing Day\, 26 December\, no service on the line. Services resume on
   Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL planned 
  track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/ap
@@ -101,7 +98,7 @@ UID:c2088a0cbe274b15f465@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 29 November 2026): LIBERTY LINE: Christmas Day\, 25 Decemb
+ osure\, checked 30 November 2026): LIBERTY LINE: Christmas Day\, 25 Decemb
  er\, and Boxing Day\, 26 December\, no service on the line. Services resum
  e on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL plan
  ned track closures\, correct at Monday 16 November 2026. https://tfl.gov.u
@@ -122,7 +119,7 @@ UID:c0f18e9f3083a099d96a@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRomford to Upminster\nDates as
   listed by TfL: Saturday 9 January to Sunday 10 January 2027\n\nTfL live s
- tatus (Planned Closure\, checked 29 November 2026): LIBERTY LINE: Saturday
+ tatus (Planned Closure\, checked 30 November 2026): LIBERTY LINE: Saturday
   9 and Sunday 10 January\, no service between Romford and Upminster. Use l
  ocal London Buses services 165 248 and 370 instead.\n\nSource: TfL planned
   track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/a

@@ -22,12 +22,12 @@
     "liberty": 9,
     "lioness": 14,
     "mildmay": 80,
-    "suffragette": 14,
+    "suffragette": 15,
     "weaver": 42,
     "windrush": 59,
     "tram": 3,
     "london-cable-car": 18,
-    "all": 460
+    "all": 461
   },
   "date_warnings": [
     "p12 Central: TfL's PDF says 'Sunday 30 January', but 30 January 2027 is a Saturday. Assumed Sunday 31 January.",
@@ -93,6 +93,7 @@
     "Live only: Piccadilly: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Piccadilly: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
     "Live only: Piccadilly: Some London Underground Tube drivers are planning to take strike action from 12:00… (Wed 6 Jan 12:00)",
+    "Live only: Suffragette line: Suffragette Line: No service while we fix a points failure at South Tottenham (Mon 30 Nov 17:03)",
     "Live only: Victoria: Some London Underground Tube drivers are planning to take strike action from 12:00… (Thu 17 Dec 12:00)",
     "Live only: Victoria: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Victoria: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",

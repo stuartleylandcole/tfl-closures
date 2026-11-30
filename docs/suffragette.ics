@@ -31,6 +31,26 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+SUMMARY:📢 Suffragette line: Suffragette Line: No service while we fix a
+  points failure at South Tottenham
+DTSTART;TZID=Europe/London:20261130T170337
+DTEND;TZID=Europe/London:20261130T200949
+DTSTAMP:20261116T000000Z
+UID:ac9ae7a8ccc8f5dbcbdf@tfl-closures
+CATEGORIES:Update from TfL's live status (not in the planned closures list
+ )
+DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
+ s list)\n\nSuffragette Line: No service while we fix a points failure at S
+ outh Tottenham. London buses and London Underground are accepting valid ti
+ ckets.\n\nFrom TfL's live status (Suspended)\, checked 30 November 2026.\n
+ \nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-o
+ verground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not pro
+ duced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚠️ Suffragette line: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
@@ -59,7 +79,7 @@ UID:87d2b1870ea85480c019@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 29 November 2026): SUFFRAGETTE LINE: Christmas Day\, 25 Decemb
+ e\, checked 30 November 2026): SUFFRAGETTE LINE: Christmas Day\, 25 Decemb
  er\, and Boxing Day\, 26 December\, no service on the line. Services resum
  e on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL plan
  ned track closures\, correct at Monday 16 November 2026. https://tfl.gov.u
@@ -80,7 +100,7 @@ UID:2f30a163f6540e7af3c3@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 29 November 2026): SUFFRAGETTE LINE: Christmas Day\, 25 De
+ osure\, checked 30 November 2026): SUFFRAGETTE LINE: Christmas Day\, 25 De
  cember\, and Boxing Day\, 26 December\, no service on the line. Services r
  esume on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL 
  planned track closures\, correct at Monday 16 November 2026. https://tfl.g
@@ -102,12 +122,12 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWoodgrange Park to Barking Riv
  erside\nDates as listed by TfL: Sunday 27 December to Tuesday 29 December 
  2026\nTfL's PDF lists this closure in more than one week\; it's shown here
-  as one event.\n\nTfL live status (Part Closure\, checked 29 November 2026
+  as one event.\n\nTfL live status (Part Closure\, checked 30 November 2026
  ): SUFFRAGETTE LINE: Sunday 27\, Monday 28 and Tuesday 29 December\, no se
  rvice between Woodgrange Park and Barking Riverside. Replacement bus servi
  ce T operates between Woodgrange Park\, East Ham and Barking\, use local L
  ondon Buses services for Barking Riverside.\nTfL live status (Reduced Serv
- ice\, checked 29 November 2026): SUFFRAGETTE LINE: Sunday 27\, Monday 28 a
+ ice\, checked 30 November 2026): SUFFRAGETTE LINE: Sunday 27\, Monday 28 a
  nd Tuesday 29 December\, a reduced service operates between Gospel Oak and
   Woodgrange Park. Trains operate every 20 minutes. In addition\, on Monday
   only\, the 0543 and 0557 first trains from Woodgrange Park to Gospel Oak 
@@ -129,12 +149,16 @@ DTSTAMP:20261116T000000Z
 UID:045f6a546ae30252eaba@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nBarking to Barking Riverside\n
- Dates as listed by TfL: Sunday 10 January 2027\n\nSource: TfL planned trac
- k closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/do
- cument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&ty
- pe=document\nPlans can change. Check before you travel: https://tfl.gov.uk
- /tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calenda
- r\, not produced or endorsed by Transport for London.
+ Dates as listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Cl
+ osure\, checked 30 November 2026): SUFFRAGETTE LINE: Sunday 10 January\, n
+ o service between Barking and Barking Riverside. Trains to/from Gospel Oak
+  use Platform 1 at Barking. Use local London Buses services for Barking Ri
+ verside.\n\nSource: TfL planned track closures\, correct at Monday 16 Nove
+ mber 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=acc
+ c98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check b
+ efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
+ by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
+ ort for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
