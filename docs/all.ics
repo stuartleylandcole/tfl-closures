@@ -418,25 +418,21 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:📢 Piccadilly: Piccadilly Line: No service between Rayners Lane 
- and Uxbridge all day to prevent damage…
-DTSTART;TZID=Europe/London:20261201T213640
-DTEND;TZID=Europe/London:20261202T030137
+ and Uxbridge to prevent damage to train…
+DTSTART;TZID=Europe/London:20261202T042312
+DTEND;TZID=Europe/London:20261202T172724
 DTSTAMP:20261116T000000Z
-UID:dbb2b475f1c4b3fd8872@tfl-closures
+UID:bdb1629827aab533c18a@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nPiccadilly Line: No service between Rayners Lane and Uxbridge a
- ll day to prevent damage to train wheels caused by expected significant le
- af fall. Please use the Metropolitan line to complete your journey. SEVERE
-  DELAYS between Acton Town and Rayners Lane / Heathrow Terminals and MINOR
-  DELAYS on the rest of the line due to an earlier faulty train at Finsbury
-  Park. Tickets will be accepted on London Buses\, Elizabeth line\, South W
- estern Railway\, Weaver line and Great Northern services.\n\nFrom TfL's li
- ve status (Part Suspended)\, checked 2 December 2026.\n\nPlans can change.
-  Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\n
- Powered by TfL Open Data\nUnofficial calendar\, not produced or endorsed b
- y Transport for London.
+ s list)\n\nPiccadilly Line: No service between Rayners Lane and Uxbridge t
+ o prevent damage to train wheels caused by expected significant leaf fall.
+  Please use the Metropolitan line to complete your journey. GOOD SERVICE o
+ n the rest of the line.\n\nFrom TfL's live status (Part Suspended)\, check
+ ed 2 December 2026.\n\nPlans can change. Check before you travel: https://
+ tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffici
+ al calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
