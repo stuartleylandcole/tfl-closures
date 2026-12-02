@@ -33,20 +33,24 @@ END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:📢 Piccadilly: Piccadilly Line: No service between Rayners Lane 
  and Uxbridge all day to prevent damage…
-DTSTART;TZID=Europe/London:20261201T042324
-DTEND;TZID=Europe/London:20261201T104600
+DTSTART;TZID=Europe/London:20261201T213640
+DTEND;TZID=Europe/London:20261202T030137
 DTSTAMP:20261116T000000Z
-UID:2daea59dd74e8e76dc57@tfl-closures
+UID:dbb2b475f1c4b3fd8872@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nPiccadilly Line: No service between Rayners Lane and Uxbridge a
  ll day to prevent damage to train wheels caused by expected significant le
- af fall. Please use the Metropolitan line to complete your journey. GOOD S
- ERVICE on the rest of the line.\n\nFrom TfL's live status (Part Suspended)
- \, checked 1 December 2026.\n\nPlans can change. Check before you travel: 
- https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\n
- Unofficial calendar\, not produced or endorsed by Transport for London.
+ af fall. Please use the Metropolitan line to complete your journey. SEVERE
+  DELAYS between Acton Town and Rayners Lane / Heathrow Terminals and MINOR
+  DELAYS on the rest of the line due to an earlier faulty train at Finsbury
+  Park. Tickets will be accepted on London Buses\, Elizabeth line\, South W
+ estern Railway\, Weaver line and Great Northern services.\n\nFrom TfL's li
+ ve status (Part Suspended)\, checked 2 December 2026.\n\nPlans can change.
+  Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\n
+ Powered by TfL Open Data\nUnofficial calendar\, not produced or endorsed b
+ y Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -64,7 +68,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 1 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -85,7 +89,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 1 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -103,7 +107,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
- e for last train/tram times\n\nTfL live status (Part Closure\, checked 1 D
+ e for last train/tram times\n\nTfL live status (Part Closure\, checked 2 D
  ecember 2026): PICCADILLY LINE: Christmas Eve\, 24 December\, no service b
  etween Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services in
  stead.\n\nSource: TfL planned track closures\, correct at Monday 16 Novemb
@@ -126,13 +130,13 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRayners Lane to Uxbridge\nDate
  s as listed by TfL: Thursday 24 December to Sunday 3 January 2027\nTfL's P
  DF lists this closure in more than one week\; it's shown here as one event
- .\n\nTfL live status (Planned Closure\, checked 1 December 2026): LONDON U
+ .\n\nTfL live status (Planned Closure\, checked 2 December 2026): LONDON U
  NDERGROUND: Christmas Day\, 25 December\, no service on any line. Services
   resume on Boxing Day morning to a revised Sunday timetable. No Night Tube
   services operate on Christmas Eve or Boxing Day.\nTfL live status (Part C
- losure\, checked 1 December 2026): PICCADILLY LINE: Christmas Eve\, 24 Dec
+ losure\, checked 2 December 2026): PICCADILLY LINE: Christmas Eve\, 24 Dec
  ember\, no service between Rayners Lane and Uxbridge. Please use METROPOLI
- TAN LINE services instead.\nTfL live status (Part Closure\, checked 1 Dece
+ TAN LINE services instead.\nTfL live status (Part Closure\, checked 2 Dece
  mber 2026): PICCADILLY LINE: Boxing Day\, 26 December to Sunday 3 January
  \, no service between Rayners Lane and Uxbridge. Please use METROPOLITAN L
  INE services instead.\n\nSource: TfL planned track closures\, correct at M
@@ -154,7 +158,7 @@ UID:e8e637ba24f2d3771e77@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 1 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -180,7 +184,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 1 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -201,7 +205,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 1 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
