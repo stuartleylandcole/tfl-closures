@@ -417,50 +417,40 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:📢 Piccadilly: Piccadilly Line: No service between Rayners Lane 
- and Uxbridge to prevent damage to train…
-DTSTART;TZID=Europe/London:20261202T042312
-DTEND;TZID=Europe/London:20261202T172724
+SUMMARY:📢 Elizabeth line: No service between Whitechapel and Shenfield 
+ while we fix a track fault at Stratford
+DTSTART;TZID=Europe/London:20261203T051017
+DTEND;TZID=Europe/London:20261203T081821
 DTSTAMP:20261116T000000Z
-UID:bdb1629827aab533c18a@tfl-closures
+UID:b2c90951a74facd608d4@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nPiccadilly Line: No service between Rayners Lane and Uxbridge t
- o prevent damage to train wheels caused by expected significant leaf fall.
-  Please use the Metropolitan line to complete your journey. GOOD SERVICE o
- n the rest of the line.\n\nFrom TfL's live status (Part Suspended)\, check
- ed 2 December 2026.\n\nPlans can change. Check before you travel: https://
- tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffici
- al calendar\, not produced or endorsed by Transport for London.
+ s list)\n\nNo service between Whitechapel and Shenfield while we fix a tra
+ ck fault at Stratford. GOOD SERVICE on the rest of the line.\n\nFrom TfL's
+  live status (Part Suspended)\, checked 3 December 2026.\n\nPlans can chan
+ ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
+ /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
+ d by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:📢 Windrush line: Monday 30 November\, Tuesday 1\, Wednesday 2 a
- nd Thursday 3 December\, after 2215 each…
-DTSTART;TZID=Europe/London:20261202T221500
-DTEND;TZID=Europe/London:20261203T012900
+SUMMARY:📢 Suffragette line: Suffragette Line: No service on the entire 
+ line due to a late finish of engineering work
+DTSTART;TZID=Europe/London:20261203T051713
+DTEND;TZID=Europe/London:20261203T081821
 DTSTAMP:20261116T000000Z
-UID:006c64f336f04104ab5c@tfl-closures
+UID:91d2f50abd2ab061bafc@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nWINDRUSH LINE: Monday 30 November\, Tuesday 1\, Wednesday 2 and
-  Thursday 3 December\, after 2215 each evening\, no service between Sydenh
- am and West Croydon. West Croydon trains will divert to and depart from Cr
- ystal Palace. Use local buses via any reasonable route or Southern Railway
-  trains between Sydenham and Norwood Junction. Tickets will also be accept
- ed on Southern Railway trains between Crystal Palace and East Croydon (via
-  Norwood Junction)\, and on two Southern Railway rail replacement buses de
- parting Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (a
- nd onward to Sutton). Last through trains: Highbury & Islington to West Cr
- oydon 2147\; West Croydon to Highbury & Islington 2246\n\nFrom TfL's live 
- status (Part Closure)\, checked 2 December 2026.\n\nPlans can change. Chec
- k before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPower
- ed by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tra
- nsport for London.
+ s list)\n\nSuffragette Line: No service on the entire line due to a late f
+ inish of engineering work.\n\nFrom TfL's live status (Suspended)\, checked
+  3 December 2026.\n\nPlans can change. Check before you travel: https://tf
+ l.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial
+  calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -485,7 +475,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  parting Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (a
  nd onward to Sutton). Last through trains: Highbury & Islington to West Cr
  oydon 2147\; West Croydon to Highbury & Islington 2246\n\nFrom TfL's live 
- status (Part Closure)\, checked 2 December 2026.\n\nPlans can change. Chec
+ status (Part Closure)\, checked 3 December 2026.\n\nPlans can change. Chec
  k before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPower
  ed by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tra
  nsport for London.
@@ -504,13 +494,13 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
   & Islington to New Cross Gate\, during Night Overground hours only\nDates
   as listed by TfL: Friday 4 December to Saturday 5 December 2026\n\nTfL li
- ve status (Part Closure\, checked 2 December 2026): WINDRUSH LINE: From 01
+ ve status (Part Closure\, checked 3 December 2026): WINDRUSH LINE: From 01
  00 Saturday 5 and all day Sunday 6 December\, including Friday and Saturda
  y Night Overground\, no service between Highbury & Islington and Battersea
   Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE se
  rvices between Highbury & Islington\, Canonbury and Dalston Kingsland. Rep
  lacement bus services operate.\nTfL live status (Reduced Service\, checked
-  2 December 2026): WINDRUSH LINE: Saturday 5 and Sunday 6 December\, a red
+  3 December 2026): WINDRUSH LINE: Saturday 5 and Sunday 6 December\, a red
  uced service operates between New Cross Gate and Crystal Palace / West Cro
  ydon.\n\nSource: TfL planned track closures\, correct at Monday 16 Novembe
  r 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98
@@ -534,13 +524,13 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHighbury & Islington to Clapha
  m Junction\, New Cross and New Cross Gate\, including during Saturday Nigh
  t Overground service\nDates as listed by TfL: Saturday 5 December to Sunda
- y 6 December 2026\n\nTfL live status (Part Closure\, checked 2 December 20
+ y 6 December 2026\n\nTfL live status (Part Closure\, checked 3 December 20
  26): WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December\, i
  ncluding Friday and Saturday Night Overground\, no service between Highbur
  y & Islington and Battersea Park / Clapham Junction / New Cross / New Cros
  s Gate. Use MILDMAY LINE services between Highbury & Islington\, Canonbury
   and Dalston Kingsland. Replacement bus services operate.\nTfL live status
-  (Reduced Service\, checked 2 December 2026): WINDRUSH LINE: Saturday 5 an
+  (Reduced Service\, checked 3 December 2026): WINDRUSH LINE: Saturday 5 an
  d Sunday 6 December\, a reduced service operates between New Cross Gate an
  d Crystal Palace / West Croydon.\n\nSource: TfL planned track closures\, c
  orrect at Monday 16 November 2026. https://tfl.gov.uk/api/document/planned
@@ -561,7 +551,7 @@ UID:ea4839fd2a027c61db75@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nQueen's Park to Harrow & Weald
  stone\nDates as listed by TfL: Sunday 6 December 2026\n\nTfL live status (
- Part Closure\, checked 2 December 2026): BAKERLOO LINE: Sunday 6 December
+ Part Closure\, checked 3 December 2026): BAKERLOO LINE: Sunday 6 December
  \, no service between Queens Park and Harrow & Wealdstone. There will also
   be no LIONESS LINE service between Willesden Junction and Harrow & Wealds
  tone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY train
@@ -585,7 +575,7 @@ UID:a171d6d558ce6605d269@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nTurnham Green to Richmond\nDat
  es as listed by TfL: Sunday 6 December 2026\n\nTfL live status (Part Closu
- re\, checked 2 December 2026): DISTRICT LINE: Sunday 6 December\, no servi
+ re\, checked 3 December 2026): DISTRICT LINE: Sunday 6 December\, no servi
  ce between Turnham Green and Richmond. There will also be no MILDMAY LINE 
  service between Willesden Junction and Richmond. Replacement bus service R
   operates between Willesden Junction and Richmond via Acton Central (The V
@@ -610,7 +600,7 @@ UID:5669c9d1f29d8b42ab1f@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWest Drayton to Slough until 0
  9:00\nDates as listed by TfL: Sunday 6 December 2026\n\nTfL live status (P
- art Closure\, checked 2 December 2026): ELIZABETH LINE: Sunday 6 December
+ art Closure\, checked 3 December 2026): ELIZABETH LINE: Sunday 6 December
  \, until 0900\, no service between West Drayton and Slough. Replacement bu
  s service W1 operates between Hayes & Harlington and Slough via West Drayt
  on and Langley (not serving Iver).\n\nSource: TfL planned track closures\,
@@ -632,12 +622,12 @@ UID:77c0cd02d3559a1b62c3@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWillesden Junction to Harrow &
   Wealdstone\nDates as listed by TfL: Sunday 6 December 2026\n\nTfL live st
- atus (Reduced Service\, checked 2 December 2026): LIONESS LINE: Sunday 6 D
+ atus (Reduced Service\, checked 3 December 2026): LIONESS LINE: Sunday 6 D
  ecember\, a reduced service will operate between Euston and South Hampstea
  d\, and the 2359 last train from Euston to Willesden Junction will not run
- .\nTfL live status (Reduced Service\, checked 2 December 2026): LIONESS LI
+ .\nTfL live status (Reduced Service\, checked 3 December 2026): LIONESS LI
  NE: Sunday 6 December\, a reduced service operates between Harrow & Wealds
- tone and Watford Junction.\nTfL live status (Part Closure\, checked 2 Dece
+ tone and Watford Junction.\nTfL live status (Part Closure\, checked 3 Dece
  mber 2026): LIONESS LINE: Sunday 6 December\, no service between Willesden
   Junction and Harrow & Wealdstone. There will also be no BAKERLOO LINE ser
  vice between Queens Park and Harrow & Wealdstone. Special bus service 718 
@@ -662,11 +652,11 @@ UID:6830736e21058b623c87@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWillesden Junction to Richmond
  \nDates as listed by TfL: Sunday 6 December 2026\n\nTfL live status (Reduc
- ed Service\, checked 2 December 2026): MILDMAY LINE: Sunday 6 December\, a
+ ed Service\, checked 3 December 2026): MILDMAY LINE: Sunday 6 December\, a
   reduced service will operate between Camden Road and Willesden Junction (
  via West Hampstead). Some trains will be diverted after Camden Road to/fro
  m Willesden Junction (Low Level) via South Hampstead\, Kilburn High Road\,
-  Queens Park and Kensal Green.\nTfL live status (Part Closure\, checked 2 
+  Queens Park and Kensal Green.\nTfL live status (Part Closure\, checked 3 
  December 2026): MILDMAY LINE: Sunday 6 December\, no service between Wille
  sden Junction and Richmond. There will also be no DISTRICT LINE service be
  tween Turnham Green and Richmond. Replacement bus service DL3 operates bet
@@ -693,7 +683,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 7 December to Thursday 10 December 2026\n\nTfL live status (
- Part Closure\, checked 2 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
+ Part Closure\, checked 3 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
   8\, Wednesday 9 and Thursday 10 November\, after 2330 each evening\, no s
  ervice between New Cross Gate and West Croydon / Crystal Palace. Rail repl
  acement buses will run as follows: The bus for Crystal Palace will depart 
@@ -727,7 +717,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 7 December to Thursday 10 December 2026\n\nTfL live status (
- Part Closure\, checked 2 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
+ Part Closure\, checked 3 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
   8\, Wednesday 9 and Thursday 10 November\, after 2330 each evening\, no s
  ervice between New Cross Gate and West Croydon / Crystal Palace. Rail repl
  acement buses will run as follows: The bus for Crystal Palace will depart 
@@ -761,7 +751,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nStratfor
  d to Camden Road\, westbound only\, after 23:45\nDates as listed by TfL: T
  uesday 8 December to Thursday 10 December 2026\n\nTfL live status (Part Cl
- osure\, checked 2 December 2026): MILDMAY LINE: Tuesday 8\, Wednesday 9 an
+ osure\, checked 3 December 2026): MILDMAY LINE: Tuesday 8\, Wednesday 9 an
  d Thursday 10 December\, after 2345 each evening\, no westbound service fr
  om Stratford to Camden Road. The 2359 and 0015 services from Stratford wil
  l start from Camden Road at 0018 and 0035. Customers should use the last w
@@ -787,19 +777,19 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nWillesde
  n Junction to Stratford\, eastbound only\, after 23:00\nDates as listed by
   TfL: Wednesday 9 December to Thursday 10 December 2026\n\nTfL live status
-  (Part Closure\, checked 2 December 2026): MILDMAY LINE: Tuesday 8\, Wedne
+  (Part Closure\, checked 3 December 2026): MILDMAY LINE: Tuesday 8\, Wedne
  sday 9 and Thursday 10 December\, after 2345 each evening\, no westbound s
  ervice from Stratford to Camden Road. The 2359 and 0015 services from Stra
  tford will start from Camden Road at 0018 and 0035. Customers should use t
  he last westbound service from Stratford at 2344\, or local bus routes 30
- \, 274\, 388\, 393 or 488.\nTfL live status (Reduced Service\, checked 2 D
+ \, 274\, 388\, 393 or 488.\nTfL live status (Reduced Service\, checked 3 D
  ecember 2026): MILDMAY LINE: Wednesday 9 and Thursday 10 December\, the 21
  29 and 2159 trains from Stratford to Richmond\, and 2135 train from Stratf
  ord to Clapham Junction\, terminate at Camden Road\, the 2147 Clapham Junc
  tion to Stratford train will not run\, the 2148 train from Richmond to Str
  atford and the 2203 and 2234 trains from Clapham Junction to Stratford wil
  l terminate at Willesden Junction.\nTfL live status (Part Closure\, checke
- d 2 December 2026): MILDMAY LINE: Wednesday 9 and Thursday 10 December\, a
+ d 3 December 2026): MILDMAY LINE: Wednesday 9 and Thursday 10 December\, a
  fter 2300\, no eastbound service from Willesden Junction to Stratford. Cus
  tomers should use the last eastbound services detailed below or London Ove
  rground services to Euston. Last through trains: Clapham Junction to Strat
@@ -827,7 +817,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 7 December to Thursday 10 December 2026\n\nTfL live status (
- Part Closure\, checked 2 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
+ Part Closure\, checked 3 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
   8\, Wednesday 9 and Thursday 10 November\, after 2330 each evening\, no s
  ervice between New Cross Gate and West Croydon / Crystal Palace. Rail repl
  acement buses will run as follows: The bus for Crystal Palace will depart 
@@ -861,12 +851,12 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nStratfor
  d to Camden Road\, westbound only\, after 23:45\nDates as listed by TfL: T
  uesday 8 December to Thursday 10 December 2026\n\nTfL live status (Part Cl
- osure\, checked 2 December 2026): MILDMAY LINE: Tuesday 8\, Wednesday 9 an
+ osure\, checked 3 December 2026): MILDMAY LINE: Tuesday 8\, Wednesday 9 an
  d Thursday 10 December\, after 2345 each evening\, no westbound service fr
  om Stratford to Camden Road. The 2359 and 0015 services from Stratford wil
  l start from Camden Road at 0018 and 0035. Customers should use the last w
  estbound service from Stratford at 2344\, or local bus routes 30\, 274\, 3
- 88\, 393 or 488.\nTfL live status (Part Closure\, checked 2 December 2026)
+ 88\, 393 or 488.\nTfL live status (Part Closure\, checked 3 December 2026)
  : MILDMAY LINE: Wednesday 9 and Thursday 10 December\, after 2300\, no eas
  tbound service from Willesden Junction to Stratford. Customers should use 
  the last eastbound services detailed below or London Overground services t
@@ -895,19 +885,19 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nWillesde
  n Junction to Stratford\, eastbound only\, after 23:00\nDates as listed by
   TfL: Wednesday 9 December to Thursday 10 December 2026\n\nTfL live status
-  (Part Closure\, checked 2 December 2026): MILDMAY LINE: Tuesday 8\, Wedne
+  (Part Closure\, checked 3 December 2026): MILDMAY LINE: Tuesday 8\, Wedne
  sday 9 and Thursday 10 December\, after 2345 each evening\, no westbound s
  ervice from Stratford to Camden Road. The 2359 and 0015 services from Stra
  tford will start from Camden Road at 0018 and 0035. Customers should use t
  he last westbound service from Stratford at 2344\, or local bus routes 30
- \, 274\, 388\, 393 or 488.\nTfL live status (Reduced Service\, checked 2 D
+ \, 274\, 388\, 393 or 488.\nTfL live status (Reduced Service\, checked 3 D
  ecember 2026): MILDMAY LINE: Wednesday 9 and Thursday 10 December\, the 21
  29 and 2159 trains from Stratford to Richmond\, and 2135 train from Stratf
  ord to Clapham Junction\, terminate at Camden Road\, the 2147 Clapham Junc
  tion to Stratford train will not run\, the 2148 train from Richmond to Str
  atford and the 2203 and 2234 trains from Clapham Junction to Stratford wil
  l terminate at Willesden Junction.\nTfL live status (Part Closure\, checke
- d 2 December 2026): MILDMAY LINE: Wednesday 9 and Thursday 10 December\, a
+ d 3 December 2026): MILDMAY LINE: Wednesday 9 and Thursday 10 December\, a
  fter 2300\, no eastbound service from Willesden Junction to Stratford. Cus
  tomers should use the last eastbound services detailed below or London Ove
  rground services to Euston. Last through trains: Clapham Junction to Strat
@@ -935,7 +925,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 7 December to Thursday 10 December 2026\n\nTfL live status (
- Part Closure\, checked 2 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
+ Part Closure\, checked 3 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
   8\, Wednesday 9 and Thursday 10 November\, after 2330 each evening\, no s
  ervice between New Cross Gate and West Croydon / Crystal Palace. Rail repl
  acement buses will run as follows: The bus for Crystal Palace will depart 
@@ -969,12 +959,12 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nStratfor
  d to Camden Road\, westbound only\, after 23:45\nDates as listed by TfL: T
  uesday 8 December to Thursday 10 December 2026\n\nTfL live status (Part Cl
- osure\, checked 2 December 2026): MILDMAY LINE: Tuesday 8\, Wednesday 9 an
+ osure\, checked 3 December 2026): MILDMAY LINE: Tuesday 8\, Wednesday 9 an
  d Thursday 10 December\, after 2345 each evening\, no westbound service fr
  om Stratford to Camden Road. The 2359 and 0015 services from Stratford wil
  l start from Camden Road at 0018 and 0035. Customers should use the last w
  estbound service from Stratford at 2344\, or local bus routes 30\, 274\, 3
- 88\, 393 or 488.\nTfL live status (Part Closure\, checked 2 December 2026)
+ 88\, 393 or 488.\nTfL live status (Part Closure\, checked 3 December 2026)
  : MILDMAY LINE: Wednesday 9 and Thursday 10 December\, after 2300\, no eas
  tbound service from Willesden Junction to Stratford. Customers should use 
  the last eastbound services detailed below or London Overground services t
@@ -1004,7 +994,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nActon Main Line\, Hanwell and West Ealing: Trains will not stop after 
  23:00 on Saturday and until 09:00 on Sunday\nDates as listed by TfL: Satur
  day 12 December to Sunday 13 December 2026\n\nTfL live status (Reduced Ser
- vice\, checked 2 December 2026): ELIZABETH LINE: Sunday 13 December\, a re
+ vice\, checked 3 December 2026): ELIZABETH LINE: Sunday 13 December\, a re
  duced service operates between Paddington and Heathrow Terminal 4 / Maiden
  head. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Langle
  y\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow Te
@@ -1031,7 +1021,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
  rch to Ealing Broadway\, during Saturday Night Tube only\nDates as listed 
  by TfL: Saturday 12 December to Sunday 13 December 2026\n\nTfL live status
-  (Part Closure\, checked 2 December 2026): CENTRAL LINE: Sunday 13 Decembe
+  (Part Closure\, checked 3 December 2026): CENTRAL LINE: Sunday 13 Decembe
  r\, between 0130 and 0530\, no Saturday Night Tube service between Marble 
  Arch and Ealing Broadway. Replacement bus service CL1 operates between Mar
  ble Arch and Ealing Broadway via Lancaster Gate\, Queensway\, Notting Hill
@@ -1057,7 +1047,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nReduced service between Paddington and Maidenhead and at Heathrow Term
  inal 4\nDates as listed by TfL: Sunday 13 December 2026\n\nTfL live status
-  (Reduced Service\, checked 2 December 2026): ELIZABETH LINE: Sunday 13 De
+  (Reduced Service\, checked 3 December 2026): ELIZABETH LINE: Sunday 13 De
  cember\, a reduced service operates between Paddington and Heathrow Termin
  al 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Dra
  yton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serv
@@ -1082,12 +1072,12 @@ UID:a9e95775250cfc9550b0@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
  and Northolt\nDates as listed by TfL: Sunday 13 December 2026\n\nTfL live 
- status (Part Closure\, checked 2 December 2026): CENTRAL LINE: Sunday 13 D
+ status (Part Closure\, checked 3 December 2026): CENTRAL LINE: Sunday 13 D
  ecember\, between 0130 and 0530\, no Saturday Night Tube service between M
  arble Arch and Ealing Broadway. Replacement bus service CL1 operates betwe
  en Marble Arch and Ealing Broadway via Lancaster Gate\, Queensway\, Nottin
  g Hill Gate\, Holland Park\, Shepherds Bush\, White City\, East Acton\, No
- rth Acton and West Acton.\nTfL live status (Part Closure\, checked 2 Decem
+ rth Acton and West Acton.\nTfL live status (Part Closure\, checked 3 Decem
  ber 2026): CENTRAL LINE: Sunday 13 December\, from 0530\, no service betwe
  en White City and Ealing Broadway / Northolt. Replacement buses operate.\n
  \nSource: TfL planned track closures\, correct at Monday 16 November 2026.
@@ -1109,7 +1099,7 @@ UID:8acf0d0993d4e441bf4c@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
  uays to New Cross\, after 22:00\nDates as listed by TfL: Sunday 13 Decembe
- r 2026\n\nTfL live status (Part Closure\, checked 2 December 2026): WINDRU
+ r 2026\n\nTfL live status (Part Closure\, checked 3 December 2026): WINDRU
  SH LINE: Sunday 13 December\, after 2215\, no service between Highbury & I
  slington and Dalston Junction. Rail replacement buses will run as follows:
   Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Ju
@@ -1117,7 +1107,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
  n\, Canonbury and Dalston. Last through trains: Highbury & Islington to Da
  lston Junction 2219\; Dalston Junction to Highbury & Islington 2210 (A lat
  er train runs from Dalston Kingsland to Highbury & Islington at 2218)\nTfL
-  live status (Part Closure\, checked 2 December 2026): WINDRUSH LINE: Sund
+  live status (Part Closure\, checked 3 December 2026): WINDRUSH LINE: Sund
  ay 13 December\, from 2200\, no service between Surrey Quays and New Cross
  . Customers should use Windrush Line services to New Cross Gate and then w
  alk or use local bus routes 53\, 177 or 453.\n\nSource: TfL planned track 
@@ -1139,7 +1129,7 @@ UID:2ffc094a187b3ea7d040@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nCamden R
  oad to Stratford\, after 22:15\nDates as listed by TfL: Sunday 13 December
-  2026\n\nTfL live status (Part Closure\, checked 2 December 2026): MILDMAY
+  2026\n\nTfL live status (Part Closure\, checked 3 December 2026): MILDMAY
   LINE: Sunday 13 December\, from 2215\, no service between Camden Road and
   Stratford. WINDRUSH LINE services are also closed between Highbury & Isli
  ngton and Dalston Junction. Replacement bus service S operates between Cam
@@ -1168,7 +1158,7 @@ UID:4d6a2ad477930d9098a9@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
   & Islington to Dalston Junction\, after 22:15\nDates as listed by TfL: Su
- nday 13 December 2026\n\nTfL live status (Part Closure\, checked 2 Decembe
+ nday 13 December 2026\n\nTfL live status (Part Closure\, checked 3 Decembe
  r 2026): WINDRUSH LINE: Sunday 13 December\, after 2215\, no service betwe
  en Highbury & Islington and Dalston Junction. Rail replacement buses will 
  run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Roa
@@ -1176,7 +1166,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
  bury & Islington\, Canonbury and Dalston. Last through trains: Highbury & 
  Islington to Dalston Junction 2219\; Dalston Junction to Highbury & Isling
  ton 2210 (A later train runs from Dalston Kingsland to Highbury & Islingto
- n at 2218)\nTfL live status (Part Closure\, checked 2 December 2026): WIND
+ n at 2218)\nTfL live status (Part Closure\, checked 3 December 2026): WIND
  RUSH LINE: Sunday 13 December\, from 2200\, no service between Surrey Quay
  s and New Cross. Customers should use Windrush Line services to New Cross 
  Gate and then walk or use local bus routes 53\, 177 or 453.\n\nSource: TfL
@@ -1200,7 +1190,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nCamden R
  oad to Willesden Junction\, westbound only\, after 23:45\nDates as listed 
  by TfL: Monday 14 December to Thursday 17 December 2026\n\nTfL live status
-  (Part Closure\, checked 2 December 2026): MILDMAY LINE: Monday 14\, Tuesd
+  (Part Closure\, checked 3 December 2026): MILDMAY LINE: Monday 14\, Tuesd
  ay 15\, Wednesday 16 and Thursday 17 December\, after 2345 each evening\, 
  no westbound service from Camden Road to Willesden Junction. The 2359 and 
  0015 services from Stratford will terminate at Camden Road. Use London Ove
@@ -1227,7 +1217,7 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWillesden Junction to Shepherd
  's Bush\, southbound only\, until 06:15\nDates as listed by TfL: Tuesday 1
  5 December to Friday 18 December 2026\n\nTfL live status (Part Closure\, c
- hecked 2 December 2026): MILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursda
+ hecked 3 December 2026): MILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursda
  y 17 and Friday 18 December\, until 0615 each morning\, no southbound serv
  ice from Willesden Junction to Shepherds Bush. The 0552 first train from W
  illesden Junction to Clapham Junction starts from Shepherd's Bush and the 
@@ -1255,7 +1245,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nCamden R
  oad to Willesden Junction\, westbound only\, after 23:45\nDates as listed 
  by TfL: Monday 14 December to Thursday 17 December 2026\n\nTfL live status
-  (Part Closure\, checked 2 December 2026): MILDMAY LINE: Monday 14\, Tuesd
+  (Part Closure\, checked 3 December 2026): MILDMAY LINE: Monday 14\, Tuesd
  ay 15\, Wednesday 16 and Thursday 17 December\, after 2345 each evening\, 
  no westbound service from Camden Road to Willesden Junction. The 2359 and 
  0015 services from Stratford will terminate at Camden Road. Use London Ove
@@ -1282,7 +1272,7 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWillesden Junction to Shepherd
  's Bush\, southbound only\, until 06:15\nDates as listed by TfL: Tuesday 1
  5 December to Friday 18 December 2026\n\nTfL live status (Part Closure\, c
- hecked 2 December 2026): MILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursda
+ hecked 3 December 2026): MILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursda
  y 17 and Friday 18 December\, until 0615 each morning\, no southbound serv
  ice from Willesden Junction to Shepherds Bush. The 0552 first train from W
  illesden Junction to Clapham Junction starts from Shepherd's Bush and the 
@@ -1310,7 +1300,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nCamden R
  oad to Willesden Junction\, westbound only\, after 23:45\nDates as listed 
  by TfL: Monday 14 December to Thursday 17 December 2026\n\nTfL live status
-  (Part Closure\, checked 2 December 2026): MILDMAY LINE: Monday 14\, Tuesd
+  (Part Closure\, checked 3 December 2026): MILDMAY LINE: Monday 14\, Tuesd
  ay 15\, Wednesday 16 and Thursday 17 December\, after 2345 each evening\, 
  no westbound service from Camden Road to Willesden Junction. The 2359 and 
  0015 services from Stratford will terminate at Camden Road. Use London Ove
@@ -1337,7 +1327,7 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWillesden Junction to Shepherd
  's Bush\, southbound only\, until 06:15\nDates as listed by TfL: Tuesday 1
  5 December to Friday 18 December 2026\n\nTfL live status (Part Closure\, c
- hecked 2 December 2026): MILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursda
+ hecked 3 December 2026): MILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursda
  y 17 and Friday 18 December\, until 0615 each morning\, no southbound serv
  ice from Willesden Junction to Shepherds Bush. The 0552 first train from W
  illesden Junction to Clapham Junction starts from Shepherd's Bush and the 
@@ -1367,7 +1357,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1388,7 +1378,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1409,7 +1399,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1430,7 +1420,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1452,7 +1442,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1473,7 +1463,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1494,7 +1484,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1515,7 +1505,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1536,7 +1526,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1557,7 +1547,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1578,7 +1568,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1597,7 +1587,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nCamden R
  oad to Willesden Junction\, westbound only\, after 23:45\nDates as listed 
  by TfL: Monday 14 December to Thursday 17 December 2026\n\nTfL live status
-  (Part Closure\, checked 2 December 2026): MILDMAY LINE: Monday 14\, Tuesd
+  (Part Closure\, checked 3 December 2026): MILDMAY LINE: Monday 14\, Tuesd
  ay 15\, Wednesday 16 and Thursday 17 December\, after 2345 each evening\, 
  no westbound service from Camden Road to Willesden Junction. The 2359 and 
  0015 services from Stratford will terminate at Camden Road. Use London Ove
@@ -1624,7 +1614,7 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWillesden Junction to Shepherd
  's Bush\, southbound only\, until 06:15\nDates as listed by TfL: Tuesday 1
  5 December to Friday 18 December 2026\n\nTfL live status (Part Closure\, c
- hecked 2 December 2026): MILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursda
+ hecked 3 December 2026): MILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursda
  y 17 and Friday 18 December\, until 0615 each morning\, no southbound serv
  ice from Willesden Junction to Shepherds Bush. The 0552 first train from W
  illesden Junction to Clapham Junction starts from Shepherd's Bush and the 
@@ -1654,7 +1644,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1675,7 +1665,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1696,7 +1686,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1717,7 +1707,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1739,7 +1729,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1760,7 +1750,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1781,7 +1771,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1802,7 +1792,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1823,7 +1813,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1844,7 +1834,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1865,7 +1855,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -1885,7 +1875,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Monday 21 until Wednesday 23 December\, the L
  ondon Cable Car will operate between 09:00 - 21:00\n\nFrom TfL's live stat
- us (Planned Closure)\, checked 2 December 2026.\n\nPlans can change. Check
+ us (Planned Closure)\, checked 3 December 2026.\n\nPlans can change. Check
   before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowere
  d by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tran
  sport for London.
@@ -1905,7 +1895,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Monday 21 until Wednesday 23 December\, the L
  ondon Cable Car will operate between 09:00 - 21:00\n\nFrom TfL's live stat
- us (Planned Closure)\, checked 2 December 2026.\n\nPlans can change. Check
+ us (Planned Closure)\, checked 3 December 2026.\n\nPlans can change. Check
   before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowere
  d by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tran
  sport for London.
@@ -1922,7 +1912,7 @@ UID:3fb80fcb68a977ed4743@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 21 December
-  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 2 
+  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 3 
  December 2026): WEAVER LINE: Monday 21 and Tuesday 22 December\, after 224
  5 each evening\, no service between Hackney Downs and Chingford. Last thro
  ugh trains operate at 2231 from Liverpool Street and at 2253 from Chingfor
@@ -1952,7 +1942,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Monday 21 until Wednesday 23 December\, the L
  ondon Cable Car will operate between 09:00 - 21:00\n\nFrom TfL's live stat
- us (Planned Closure)\, checked 2 December 2026.\n\nPlans can change. Check
+ us (Planned Closure)\, checked 3 December 2026.\n\nPlans can change. Check
   before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowere
  d by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tran
  sport for London.
@@ -1969,7 +1959,7 @@ UID:f8609cbd6446a8b4516d@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 21 December
-  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 2 
+  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 3 
  December 2026): WEAVER LINE: Monday 21 and Tuesday 22 December\, after 224
  5 each evening\, no service between Hackney Downs and Chingford. Last thro
  ugh trains operate at 2231 from Liverpool Street and at 2253 from Chingfor
@@ -1999,7 +1989,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Monday 21 until Wednesday 23 December\, the L
  ondon Cable Car will operate between 09:00 - 21:00\n\nFrom TfL's live stat
- us (Planned Closure)\, checked 2 December 2026.\n\nPlans can change. Check
+ us (Planned Closure)\, checked 3 December 2026.\n\nPlans can change. Check
   before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowere
  d by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tran
  sport for London.
@@ -2019,7 +2009,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Christmas Eve\, Thursday 24 December\, the Lo
  ndon Cable Car will operate between 10:00 -18:00\n\nFrom TfL's live status
-  (Planned Closure)\, checked 2 December 2026.\n\nPlans can change. Check b
+  (Planned Closure)\, checked 3 December 2026.\n\nPlans can change. Check b
  efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
  by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
  ort for London.
@@ -2117,7 +2107,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
- e for last train/tram times\n\nTfL live status (Part Closure\, checked 2 D
+ e for last train/tram times\n\nTfL live status (Part Closure\, checked 3 D
  ecember 2026): DISTRICT LINE: Christmas Eve\, 24 December\, no service bet
  ween Earls Court and Kensington Olympia.\n\nSource: TfL planned track clos
  ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
@@ -2320,7 +2310,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
- e for last train/tram times\n\nTfL live status (Part Closure\, checked 2 D
+ e for last train/tram times\n\nTfL live status (Part Closure\, checked 3 D
  ecember 2026): PICCADILLY LINE: Christmas Eve\, 24 December\, no service b
  etween Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services in
  stead.\n\nSource: TfL planned track closures\, correct at Monday 16 Novemb
@@ -2443,21 +2433,21 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRayners Lane to Uxbridge\nDate
  s as listed by TfL: Thursday 24 December to Sunday 3 January 2027\nTfL's P
  DF lists this closure in more than one week\; it's shown here as one event
- .\n\nTfL live status (Planned Closure\, checked 2 December 2026): LONDON U
- NDERGROUND: Christmas Day\, 25 December\, no service on any line. Services
-  resume on Boxing Day morning to a revised Sunday timetable. No Night Tube
-  services operate on Christmas Eve or Boxing Day.\nTfL live status (Part C
- losure\, checked 2 December 2026): PICCADILLY LINE: Christmas Eve\, 24 Dec
- ember\, no service between Rayners Lane and Uxbridge. Please use METROPOLI
- TAN LINE services instead.\nTfL live status (Part Closure\, checked 2 Dece
- mber 2026): PICCADILLY LINE: Boxing Day\, 26 December to Sunday 3 January
- \, no service between Rayners Lane and Uxbridge. Please use METROPOLITAN L
- INE services instead.\n\nSource: TfL planned track closures\, correct at M
- onday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosur
- es.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can ch
- ange. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/stat
- us/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endor
- sed by Transport for London.
+ .\n\nTfL live status (Part Closure\, checked 3 December 2026): PICCADILLY 
+ LINE: Christmas Eve\, 24 December\, no service between Rayners Lane and Ux
+ bridge. Please use METROPOLITAN LINE services instead.\nTfL live status (P
+ art Closure\, checked 3 December 2026): PICCADILLY LINE: Boxing Day\, 26 D
+ ecember to Sunday 3 January\, no service between Rayners Lane and Uxbridge
+ . Please use METROPOLITAN LINE services instead.\nTfL live status (Planned
+  Closure\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 2
+ 5 December\, no service on any line. Services resume on Boxing Day morning
+  to a revised Sunday timetable. No Night Tube services operate on Christma
+ s Eve or Boxing Day.\n\nSource: TfL planned track closures\, correct at Mo
+ nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
+ nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
+ s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
+ ed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -2474,7 +2464,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Christmas Eve\, Thursday 24 December\, the Lo
  ndon Cable Car will operate between 10:00 -18:00\n\nFrom TfL's live status
-  (Planned Closure)\, checked 2 December 2026.\n\nPlans can change. Check b
+  (Planned Closure)\, checked 3 December 2026.\n\nPlans can change. Check b
  efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
  by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
  ort for London.
@@ -2486,15 +2476,15 @@ BEGIN:VEVENT
 SUMMARY:📢 IFS Cloud Cable Car: London Cable Car: Christmas Day\, Friday
   25 December\, there will be no service on the…
 DTSTART;TZID=Europe/London:20261225T033000
-DTEND;TZID=Europe/London:20261226T043000
+DTEND;TZID=Europe/London:20261226T012900
 DTSTAMP:20261116T000000Z
-UID:b4cb44a121548080c44d@tfl-closures
+UID:f6fde03a089e50a9e533@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Christmas Day\, Friday 25 December\, there wi
  ll be no service on the London Cable Car\n\nFrom TfL's live status (Planne
- d Closure)\, checked 2 December 2026.\n\nPlans can change. Check before yo
+ d Closure)\, checked 3 December 2026.\n\nPlans can change. Check before yo
  u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
  pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
  London.
@@ -2511,7 +2501,7 @@ UID:7608fa7a3db4ea6b8161@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -2533,7 +2523,7 @@ UID:544e4d0f5049ad76b4f4@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -2555,7 +2545,7 @@ UID:d111721548f2f4e5ea62@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -2577,7 +2567,7 @@ UID:871bf4b18f97728d077b@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): DOCKLANDS LIGHT RAILWAY: Christmas Day\, 25 
+ e\, checked 3 December 2026): DOCKLANDS LIGHT RAILWAY: Christmas Day\, 25 
  December\, no service throughout the network. Services resume on Boxing Da
  y morning to a revised Sunday timetable.\n\nSource: TfL planned track clos
  ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
@@ -2598,7 +2588,7 @@ UID:2bf830a95f1868481fa2@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -2620,7 +2610,7 @@ UID:47d2ca06bc49bc13498f@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): ELIZABETH LINE: Christmas Day\, 25 December
+ e\, checked 3 December 2026): ELIZABETH LINE: Christmas Day\, 25 December
  \, and Boxing Day\, 26 December\, no service throughout the network. Servi
  ces resume on Sunday 27 December to a revised Sunday timetable.\n\nSource:
   TfL planned track closures\, correct at Monday 16 November 2026. https://
@@ -2641,7 +2631,7 @@ UID:ba430c3534a5e5626a54@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -2663,7 +2653,7 @@ UID:2a10e50bf24c484c8504@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -2685,7 +2675,7 @@ UID:f96f7c6bdf5643fa4eb0@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LIBERTY LINE: Christmas Day\, 25 December\, 
+ e\, checked 3 December 2026): LIBERTY LINE: Christmas Day\, 25 December\, 
  and Boxing Day\, 26 December\, no service on the line. Services resume on 
  Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL planned t
  rack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api
@@ -2706,7 +2696,7 @@ UID:ff4ed4241afc561c1229@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LIONESS LINE: Christmas Day\, 25 December\, 
+ e\, checked 3 December 2026): LIONESS LINE: Christmas Day\, 25 December\, 
  and Boxing Day\, 26 December\, no service on the line. Services resume on 
  Sunday 27 December to a revised Sunday timetable. On Boxing Day\, use BAKE
  RLOO LINE services between Queens Park and Harrow & Wealdstone.\n\nSource:
@@ -2728,7 +2718,7 @@ UID:f9daa130c57d2c8ffbbc@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON TRAMS: Christmas Day\, 25 December\, 
+ e\, checked 3 December 2026): LONDON TRAMS: Christmas Day\, 25 December\, 
  no service throughout the network. Services resume on Boxing Day morning t
  o a revised Sunday timetable.\n\nSource: TfL planned track closures\, corr
  ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
@@ -2749,7 +2739,7 @@ UID:6e8e74242517c3ee4794@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -2771,7 +2761,7 @@ UID:e543735efde86ff5cd12@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): MILDMAY LINE: Christmas Day\, 25 December\, 
+ e\, checked 3 December 2026): MILDMAY LINE: Christmas Day\, 25 December\, 
  no service throughout the line. Services resume on Boxing Day morning to a
   revised Sunday timetable.\n\nSource: TfL planned track closures\, correct
   at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackc
@@ -2792,7 +2782,7 @@ UID:cf05f270c97939611760@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -2814,7 +2804,7 @@ UID:e8e637ba24f2d3771e77@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -2836,7 +2826,7 @@ UID:87d2b1870ea85480c019@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): SUFFRAGETTE LINE: Christmas Day\, 25 Decembe
+ e\, checked 3 December 2026): SUFFRAGETTE LINE: Christmas Day\, 25 Decembe
  r\, and Boxing Day\, 26 December\, no service on the line. Services resume
   on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL plann
  ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
@@ -2857,7 +2847,7 @@ UID:26d8c0affb8929fdabdc@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -2879,13 +2869,13 @@ UID:b01fe42e4172122e24d7@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
- ber\, no service on any line. Services resume on Boxing Day morning to a r
- evised Sunday timetable. No Night Tube services operate on Christmas Eve o
- r Boxing Day.\nTfL live status (Planned Closure\, checked 2 December 2026)
- : Waterloo & City line: service operates 06:00 until 00:30\, Monday to Fri
- day only. There is no service on Saturdays\, Sundays and on bank/public ho
- lidays.\n\nSource: TfL planned track closures\, correct at Monday 16 Novem
+ e\, checked 3 December 2026): Waterloo & City line: service operates 06:00
+  until 00:30\, Monday to Friday only. There is no service on Saturdays\, S
+ undays and on bank/public holidays.\nTfL live status (Planned Closure\, ch
+ ecked 3 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 December\, 
+ no service on any line. Services resume on Boxing Day morning to a revised
+  Sunday timetable. No Night Tube services operate on Christmas Eve or Boxi
+ ng Day.\n\nSource: TfL planned track closures\, correct at Monday 16 Novem
  ber 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc
  98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check be
  fore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered b
@@ -2904,7 +2894,7 @@ UID:cb24a271f9de14381cd5@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): WEAVER LINE: Christmas Day\, 25 December\, a
+ e\, checked 3 December 2026): WEAVER LINE: Christmas Day\, 25 December\, a
  nd Boxing Day\, 26 December\, no service on the line. Services resume on S
  unday 27 December to a revised Sunday timetable.\n\nSource: TfL planned tr
  ack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/
@@ -2925,7 +2915,7 @@ UID:9a9a76d37a7e5d0307d1@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): WINDRUSH LINE: Christmas Day\, 25 December\,
+ e\, checked 3 December 2026): WINDRUSH LINE: Christmas Day\, 25 December\,
   no service throughout the line. Services resume on Boxing Day morning to 
  a revised Sunday timetable.\n\nSource: TfL planned track closures\, correc
  t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
@@ -2949,7 +2939,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Boxing Day Saturday 26 until Wednesday 30 Dec
  ember\, the London Cable Car will operate between 09:00 - 21:00\n\nFrom Tf
- L's live status (Planned Closure)\, checked 2 December 2026.\n\nPlans can 
+ L's live status (Planned Closure)\, checked 3 December 2026.\n\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
  orsed by Transport for London.
@@ -2966,7 +2956,7 @@ UID:f66ce9d3603ae2c4cbd1@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 2 December 2026): ELIZABETH LINE: Christmas Day\, 25 Decem
+ osure\, checked 3 December 2026): ELIZABETH LINE: Christmas Day\, 25 Decem
  ber\, and Boxing Day\, 26 December\, no service throughout the network. Se
  rvices resume on Sunday 27 December to a revised Sunday timetable.\n\nSour
  ce: TfL planned track closures\, correct at Monday 16 November 2026. https
@@ -2987,7 +2977,7 @@ UID:c2088a0cbe274b15f465@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 2 December 2026): LIBERTY LINE: Christmas Day\, 25 Decembe
+ osure\, checked 3 December 2026): LIBERTY LINE: Christmas Day\, 25 Decembe
  r\, and Boxing Day\, 26 December\, no service on the line. Services resume
   on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL plann
  ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
@@ -3008,7 +2998,7 @@ UID:48fb1ca62c500a664814@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 2 December 2026): LIONESS LINE: Christmas Day\, 25 Decembe
+ osure\, checked 3 December 2026): LIONESS LINE: Christmas Day\, 25 Decembe
  r\, and Boxing Day\, 26 December\, no service on the line. Services resume
   on Sunday 27 December to a revised Sunday timetable. On Boxing Day\, use 
  BAKERLOO LINE services between Queens Park and Harrow & Wealdstone.\n\nSou
@@ -3030,7 +3020,7 @@ UID:2f30a163f6540e7af3c3@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 2 December 2026): SUFFRAGETTE LINE: Christmas Day\, 25 Dec
+ osure\, checked 3 December 2026): SUFFRAGETTE LINE: Christmas Day\, 25 Dec
  ember\, and Boxing Day\, 26 December\, no service on the line. Services re
  sume on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL p
  lanned track closures\, correct at Monday 16 November 2026. https://tfl.go
@@ -3051,7 +3041,7 @@ UID:144230676b718508b9b6@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 2 December 2026): WEAVER LINE: Christmas Day\, 25 December
+ osure\, checked 3 December 2026): WEAVER LINE: Christmas Day\, 25 December
  \, and Boxing Day\, 26 December\, no service on the line. Services resume 
  on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL planne
  d track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/
@@ -3075,7 +3065,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWATERLOO & CITY LINE: Boxing Day\, 26 December\, Sunday 27 and 
  Monday 28 December\, no service on the line.\n\nFrom TfL's live status (Pl
- anned Closure)\, checked 2 December 2026.\n\nPlans can change. Check befor
+ anned Closure)\, checked 3 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -3092,7 +3082,7 @@ UID:1fc3a45f9f7955ed4993@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
  and Northolt\nDates as listed by TfL: Saturday 26 December 2026\n\nTfL liv
- e status (Part Closure\, checked 2 December 2026): CENTRAL LINE: Boxing Da
+ e status (Part Closure\, checked 3 December 2026): CENTRAL LINE: Boxing Da
  y\, 26 December\, no service between White City and Ealing Broadway / Nort
  holt. Replacement bus services operate.\n\nSource: TfL planned track closu
  res\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/
@@ -3116,9 +3106,9 @@ DESCRIPTION:🚧 Part of the line closed\n\nEast Ham to Barking\, eastboun
  d\nUpney to East Ham\, westbound\nDates as listed by TfL: Saturday 26 Dece
  mber to Tuesday 29 December 2026\nTfL's PDF lists this closure in more tha
  n one week\; it's shown here as one event.\n\nTfL live status (Part Closur
- e\, checked 2 December 2026): DISTRICT LINE: Boxing Day\, 26 December to N
+ e\, checked 3 December 2026): DISTRICT LINE: Boxing Day\, 26 December to N
  ew Years Day\, 1 January\, no service between Earls Court and Kensington O
- lympia.\nTfL live status (Part Closure\, checked 2 December 2026): DISTRIC
+ lympia.\nTfL live status (Part Closure\, checked 3 December 2026): DISTRIC
  T LINE: Boxing Day\, 26 December to Tuesday 29 December\, no westbound ser
  vice from Upney to East Ham\, and no eastbound service from East Ham to Ba
  rking. There will also be no HAMMERSMITH & CITY LINE services between Moor
@@ -3147,7 +3137,7 @@ DESCRIPTION:🚧 Part of the line closed\n\nLiverpool Street (National Rai
  l) and Stratford to Romford\nDates as listed by TfL: Saturday 26 December 
  to Sunday 3 January 2027\nTfL's PDF lists this closure in more than one we
  ek\; it's shown here as one event.\n\nTfL live status (Part Closure\, chec
- ked 2 December 2026): ELIZABETH LINE: From Sunday 27 December until Sunday
+ ked 3 December 2026): ELIZABETH LINE: From Sunday 27 December until Sunday
   3 January\, no service between Stratford and Romford. The limited service
  s to/from Liverpool Street National Rail station will also not operate. Th
  ere will also be no GREATER ANGLIA services between Liverpool Street and S
@@ -3157,12 +3147,12 @@ DESCRIPTION:🚧 Part of the line closed\n\nLiverpool Street (National Rai
  oad) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connect
  ing non-stop replacement bus services between Newbury Park (for Central li
  ne) and Shenfield / Ingatestone.\nTfL live status (Part Closure\, checked 
- 2 December 2026): ELIZABETH LINE: Thursday 31 December\, New Years Day 1 J
+ 3 December 2026): ELIZABETH LINE: Thursday 31 December\, New Years Day 1 J
  anuary and Saturday 2 January\, no service between West Drayton and Readin
  g. Use GWR services between Slough and Reading. There will also be no GWR 
  services between Paddington and Slough / Greenford\, with some long distan
  ce services diverted to/from Euston\, not serving Reading. Replacement bus
- es operate.\nTfL live status (Part Closure\, checked 2 December 2026): ELI
+ es operate.\nTfL live status (Part Closure\, checked 3 December 2026): ELI
  ZABETH LINE: Sunday 3 January\, no service between West Drayton and Readin
  g. Use GWR services between Maidenhead and Reading. There will also be no 
  GWR services between Paddington and Maidenhead\, with some long distance s
@@ -3187,7 +3177,7 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nPaddington to Heathrow and Slo
  ugh\nDates as listed by TfL: Saturday 26 December to Wednesday 30 December
   2026\nTfL's PDF lists this closure in more than one week\; it's shown her
- e as one event.\n\nTfL live status (Part Closure\, checked 2 December 2026
+ e as one event.\n\nTfL live status (Part Closure\, checked 3 December 2026
  ): ELIZABETH LINE: From Sunday 27 December until Sunday 3 January\, no ser
  vice between Stratford and Romford. The limited services to/from Liverpool
   Street National Rail station will also not operate. There will also be no
@@ -3197,11 +3187,11 @@ DESCRIPTION:🚧 Part of the line closed\n\nPaddington to Heathrow and Slo
  omford Road)\, Ilford\, Seven Kings\, Goodmayes (High Road) and Chadwell H
  eath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replac
  ement bus services between Newbury Park (for Central line) and Shenfield /
-  Ingatestone.\nTfL live status (Planned Closure\, checked 2 December 2026)
+  Ingatestone.\nTfL live status (Planned Closure\, checked 3 December 2026)
  : ELIZABETH LINE: Christmas Day\, 25 December\, and Boxing Day\, 26 Decemb
  er\, no service throughout the network. Services resume on Sunday 27 Decem
  ber to a revised Sunday timetable.\nTfL live status (Part Closure\, checke
- d 2 December 2026): ELIZABETH LINE: Sunday 27 to Wednesday 30 December\, n
+ d 3 December 2026): ELIZABETH LINE: Sunday 27 to Wednesday 30 December\, n
  o service between Paddington and Heathrow (all terminals) / Reading. Use G
  WR services between Slough and Reading. There will also be no HEATHROW EXP
  RESS services\, or GWR services between Paddington and Slough / Greenford
@@ -3227,7 +3217,7 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nMoorgate to Barking\nDates as 
  listed by TfL: Saturday 26 December to Tuesday 29 December 2026\nTfL's PDF
   lists this closure in more than one week\; it's shown here as one event.
- \n\nTfL live status (Part Closure\, checked 2 December 2026): HAMMERSMITH 
+ \n\nTfL live status (Part Closure\, checked 3 December 2026): HAMMERSMITH 
  & CITY LINE: Boxing Day\, 26 December to Tuesday 29 December\, no service 
  between Moorgate and Barking. There will also be no DISTRICT LINE service 
  between East Ham and Barking / Upney. c2c services will not operate on Box
@@ -3254,7 +3244,7 @@ UID:4eac2429121c34a04a11@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWillesden Junction to Richmond
   and Shepherd's Bush\nDates as listed by TfL: Saturday 26 December 2026\n
- \nTfL live status (Part Closure\, checked 2 December 2026): MILDMAY LINE: 
+ \nTfL live status (Part Closure\, checked 3 December 2026): MILDMAY LINE: 
  Boxing Day\, 26 December\, no service between Willesden Junction and Richm
  ond / Shepherds Bush. Please use local London Buses services\, and DISTRIC
  T LINE services between Gunnersbury\, Kew Gardens and Richmond.\n\nSource:
@@ -3277,10 +3267,10 @@ UID:ac9deaa76f662c9e88d2@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to New Cross and 
  Clapham Junction\nSydenham to Crystal Palace\nDates as listed by TfL: Satu
- rday 26 December 2026\n\nTfL live status (Part Closure\, checked 2 Decembe
+ rday 26 December 2026\n\nTfL live status (Part Closure\, checked 3 Decembe
  r 2026): WINDRUSH LINE: Boxing Day\, 26 December\, no service between Surr
  ey Quays and Battersea Park / Clapham Junction / New Cross.\nTfL live stat
- us (Part Closure\, checked 2 December 2026): WINDRUSH LINE: Boxing Day\, 2
+ us (Part Closure\, checked 3 December 2026): WINDRUSH LINE: Boxing Day\, 2
  6 December\, no service between Sydenham and Crystal Palace.\n\nSource: Tf
  L planned track closures\, correct at Monday 16 November 2026. https://tfl
  .gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3
@@ -3303,7 +3293,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Boxing Day Saturday 26 until Wednesday 30 Dec
  ember\, the London Cable Car will operate between 09:00 - 21:00\n\nFrom Tf
- L's live status (Planned Closure)\, checked 2 December 2026.\n\nPlans can 
+ L's live status (Planned Closure)\, checked 3 December 2026.\n\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
  orsed by Transport for London.
@@ -3324,7 +3314,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWINDRUSH LINE: Sunday 27 December\, no service between Surrey Q
  uays and New Cross. Customers should use Windrush Line services to New Cro
  ss Gate and then walk or use local bus routes 53\, 177 or 453.\n\nFrom TfL
- 's live status (Part Closure)\, checked 2 December 2026.\n\nPlans can chan
+ 's live status (Part Closure)\, checked 3 December 2026.\n\nPlans can chan
  ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
  /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
  d by Transport for London.
@@ -3342,12 +3332,12 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWoodgrange Park to Barking Riv
  erside\nDates as listed by TfL: Sunday 27 December to Tuesday 29 December 
  2026\nTfL's PDF lists this closure in more than one week\; it's shown here
-  as one event.\n\nTfL live status (Part Closure\, checked 2 December 2026)
+  as one event.\n\nTfL live status (Part Closure\, checked 3 December 2026)
  : SUFFRAGETTE LINE: Sunday 27\, Monday 28 and Tuesday 29 December\, no ser
  vice between Woodgrange Park and Barking Riverside. Replacement bus servic
  e T operates between Woodgrange Park\, East Ham and Barking\, use local Lo
  ndon Buses services for Barking Riverside.\nTfL live status (Reduced Servi
- ce\, checked 2 December 2026): SUFFRAGETTE LINE: Sunday 27\, Monday 28 and
+ ce\, checked 3 December 2026): SUFFRAGETTE LINE: Sunday 27\, Monday 28 and
   Tuesday 29 December\, a reduced service operates between Gospel Oak and W
  oodgrange Park. Trains operate every 20 minutes. In addition\, on Monday o
  nly\, the 0543 and 0557 first trains from Woodgrange Park to Gospel Oak wi
@@ -3375,7 +3365,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  ston to Watford Junction will start from Willesden Junction at 0700. Custo
  mers from Euston and intermediate stations should use the Bakerloo line. T
  he 1000 train from Watford Junction to Euston will start from Willesden Ju
- nction at 1034\n\nFrom TfL's live status (Part Closure)\, checked 2 Decemb
+ nction at 1034\n\nFrom TfL's live status (Part Closure)\, checked 3 Decemb
  er 2026.\n\nPlans can change. Check before you travel: https://tfl.gov.uk/
  tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
  \, not produced or endorsed by Transport for London.
@@ -3395,7 +3385,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Boxing Day Saturday 26 until Wednesday 30 Dec
  ember\, the London Cable Car will operate between 09:00 - 21:00\n\nFrom Tf
- L's live status (Planned Closure)\, checked 2 December 2026.\n\nPlans can 
+ L's live status (Planned Closure)\, checked 3 December 2026.\n\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
  orsed by Transport for London.
@@ -3415,7 +3405,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Boxing Day Saturday 26 until Wednesday 30 Dec
  ember\, the London Cable Car will operate between 09:00 - 21:00\n\nFrom Tf
- L's live status (Planned Closure)\, checked 2 December 2026.\n\nPlans can 
+ L's live status (Planned Closure)\, checked 3 December 2026.\n\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
  orsed by Transport for London.
@@ -3435,7 +3425,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Boxing Day Saturday 26 until Wednesday 30 Dec
  ember\, the London Cable Car will operate between 09:00 - 21:00\n\nFrom Tf
- L's live status (Planned Closure)\, checked 2 December 2026.\n\nPlans can 
+ L's live status (Planned Closure)\, checked 3 December 2026.\n\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
  orsed by Transport for London.
@@ -3455,7 +3445,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: Boxing Day Saturday 26 until Wednesday 30 Dec
  ember\, the London Cable Car will operate between 09:00 - 21:00\n\nFrom Tf
- L's live status (Planned Closure)\, checked 2 December 2026.\n\nPlans can 
+ L's live status (Planned Closure)\, checked 3 December 2026.\n\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
  orsed by Transport for London.
@@ -3475,7 +3465,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: New Year's Eve Thursday 31 December\, the Lon
  don Cable Car will operate between 09:00 - 22:30\n\nFrom TfL's live status
-  (Planned Closure)\, checked 2 December 2026.\n\nPlans can change. Check b
+  (Planned Closure)\, checked 3 December 2026.\n\nPlans can change. Check b
  efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
  by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
  ort for London.
@@ -3495,7 +3485,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January
  \, no service on the line.\n\nFrom TfL's live status (Planned Closure)\, c
- hecked 2 December 2026.\n\nPlans can change. Check before you travel: http
+ hecked 3 December 2026.\n\nPlans can change. Check before you travel: http
  s://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnof
  ficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -3511,7 +3501,7 @@ UID:8b83ea159036ec324e09@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWest Drayton to Slough\nDates 
  as listed by TfL: Thursday 31 December to Sunday 3 January 2027\n\nTfL liv
- e status (Part Closure\, checked 2 December 2026): ELIZABETH LINE: From Su
+ e status (Part Closure\, checked 3 December 2026): ELIZABETH LINE: From Su
  nday 27 December until Sunday 3 January\, no service between Stratford and
   Romford. The limited services to/from Liverpool Street National Rail stat
  ion will also not operate. There will also be no GREATER ANGLIA services b
@@ -3521,13 +3511,13 @@ DESCRIPTION:🚧 Part of the line closed\n\nWest Drayton to Slough\nDates
  ven Kings\, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATE
  R ANGLIA also operate connecting non-stop replacement bus services between
   Newbury Park (for Central line) and Shenfield / Ingatestone.\nTfL live st
- atus (Part Closure\, checked 2 December 2026): ELIZABETH LINE: Thursday 31
+ atus (Part Closure\, checked 3 December 2026): ELIZABETH LINE: Thursday 31
   December\, New Years Day 1 January and Saturday 2 January\, no service be
  tween West Drayton and Reading. Use GWR services between Slough and Readin
  g. There will also be no GWR services between Paddington and Slough / Gree
  nford\, with some long distance services diverted to/from Euston\, not ser
  ving Reading. Replacement buses operate.\nTfL live status (Part Closure\, 
- checked 2 December 2026): ELIZABETH LINE: Sunday 3 January\, no service be
+ checked 3 December 2026): ELIZABETH LINE: Sunday 3 January\, no service be
  tween West Drayton and Reading. Use GWR services between Maidenhead and Re
  ading. There will also be no GWR services between Paddington and Maidenhea
  d\, with some long distance services diverted to/from Euston\, not serving
@@ -3555,7 +3545,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  ars Day 1 January\, no service between Surrey Quays and New Cross. Custome
  rs should use Windrush Line services to New Cross Gate and then walk or us
  e local bus routes 53\, 177 or 453.\n\nFrom TfL's live status (Part Closur
- e)\, checked 2 December 2026.\n\nPlans can change. Check before you travel
+ e)\, checked 3 December 2026.\n\nPlans can change. Check before you travel
  : https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -3574,7 +3564,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: New Year's Eve Thursday 31 December\, the Lon
  don Cable Car will operate between 09:00 - 22:30\n\nFrom TfL's live status
-  (Planned Closure)\, checked 2 December 2026.\n\nPlans can change. Check b
+  (Planned Closure)\, checked 3 December 2026.\n\nPlans can change. Check b
  efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
  by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
  ort for London.
@@ -3594,7 +3584,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: New Year's Day\, Friday 1 January 2027 \, the
   London Cable Car will operate between 09:00 - 21:00\n\nFrom TfL's live st
- atus (Planned Closure)\, checked 2 December 2026.\n\nPlans can change. Che
+ atus (Planned Closure)\, checked 3 December 2026.\n\nPlans can change. Che
  ck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowe
  red by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tr
  ansport for London.
@@ -3615,7 +3605,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nMETROPOLITAN LINE: New Years Day\, 1 January\, between 0200 and
   0900\, no service between Baker Street and Aldgate. Use CIRCLE and HAMMER
  SMITH & CITY LINE services instead.\n\nFrom TfL's live status (Part Closur
- e)\, checked 2 December 2026.\n\nPlans can change. Check before you travel
+ e)\, checked 3 December 2026.\n\nPlans can change. Check before you travel
  : https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -3634,7 +3624,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nLondon Cable Car: New Year's Day\, Friday 1 January 2027 \, the
   London Cable Car will operate between 09:00 - 21:00\n\nFrom TfL's live st
- atus (Planned Closure)\, checked 2 December 2026.\n\nPlans can change. Che
+ atus (Planned Closure)\, checked 3 December 2026.\n\nPlans can change. Che
  ck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowe
  red by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tr
  ansport for London.
@@ -3653,12 +3643,12 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
  rch to Ealing Broadway during Saturday Night Tube only\nDates as listed by
   TfL: Saturday 2 January to Sunday 3 January 2027\n\nTfL live status (Part
-  Closure\, checked 2 December 2026): CENTRAL LINE: Sunday 3 January\, betw
+  Closure\, checked 3 December 2026): CENTRAL LINE: Sunday 3 January\, betw
  een 0215 and 0445\, no service between Marble Arch and Ealing Broadway. Re
  placement bus service CL1 operates between Marble Arch and Ealing Broadway
   via Lancaster Gate\, Queensway\, Notting Hill Gate\, Holland Park\, Sheph
  erds Bush\, White City\, East Acton\, North Acton\, West Acton and Ealing 
- Common.\nTfL live status (Part Closure\, checked 2 December 2026): CENTRAL
+ Common.\nTfL live status (Part Closure\, checked 3 December 2026): CENTRAL
   LINE: Sunday 3 January\, from 0445\, no service between White City and Ea
  ling Broadway / West Ruislip. Replacement bus services operate.\n\nSource:
   TfL planned track closures\, correct at Monday 16 November 2026. https://
@@ -3681,7 +3671,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nActon Main Line\, Hanwell and West Ealing stations: Trains will not st
  op\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL live status (Part
-  Closure\, checked 2 December 2026): ELIZABETH LINE: From Sunday 27 Decemb
+  Closure\, checked 3 December 2026): ELIZABETH LINE: From Sunday 27 Decemb
  er until Sunday 3 January\, no service between Stratford and Romford. The 
  limited services to/from Liverpool Street National Rail station will also 
  not operate. There will also be no GREATER ANGLIA services between Liverpo
@@ -3691,7 +3681,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  odmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also 
  operate connecting non-stop replacement bus services between Newbury Park 
  (for Central line) and Shenfield / Ingatestone.\nTfL live status (Part Clo
- sure\, checked 2 December 2026): ELIZABETH LINE: Sunday 3 January\, no ser
+ sure\, checked 3 December 2026): ELIZABETH LINE: Sunday 3 January\, no ser
  vice between West Drayton and Reading. Use GWR services between Maidenhead
   and Reading. There will also be no GWR services between Paddington and Ma
  idenhead\, with some long distance services diverted to/from Euston\, not 
@@ -3714,7 +3704,7 @@ UID:f5cbb8f4b9b51249e79b@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\, until
   10:15\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL live status (
- Part Closure\, checked 2 December 2026): WEAVER LINE: Sunday 3 January\, u
+ Part Closure\, checked 3 December 2026): WEAVER LINE: Sunday 3 January\, u
  ntil 1015\, no service between Liverpool Street and Cheshunt / Chingford /
   Enfield Town. Use local London Buses and London Underground connections b
  etween Central London and Hackney Downs / Seven Sisters. Replacement buses
@@ -3737,12 +3727,12 @@ UID:9c6eedca91c9204b1310@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
  and West Ruislip\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL liv
- e status (Part Closure\, checked 2 December 2026): CENTRAL LINE: Sunday 3 
+ e status (Part Closure\, checked 3 December 2026): CENTRAL LINE: Sunday 3 
  January\, between 0215 and 0445\, no service between Marble Arch and Ealin
  g Broadway. Replacement bus service CL1 operates between Marble Arch and E
  aling Broadway via Lancaster Gate\, Queensway\, Notting Hill Gate\, Hollan
  d Park\, Shepherds Bush\, White City\, East Acton\, North Acton\, West Act
- on and Ealing Common.\nTfL live status (Part Closure\, checked 2 December 
+ on and Ealing Common.\nTfL live status (Part Closure\, checked 3 December 
  2026): CENTRAL LINE: Sunday 3 January\, from 0445\, no service between Whi
  te City and Ealing Broadway / West Ruislip. Replacement bus services opera
  te.\n\nSource: TfL planned track closures\, correct at Monday 16 November 
@@ -3768,7 +3758,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3789,7 +3779,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3810,7 +3800,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3831,7 +3821,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3853,7 +3843,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3874,7 +3864,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3895,7 +3885,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3916,7 +3906,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3937,7 +3927,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3958,7 +3948,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3979,7 +3969,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 2 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 3 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -3998,7 +3988,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 2 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
+ ure\, checked 3 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
  hursday 7 January\, after 2245 each evening\, no service between Hackney D
  owns and Cheshunt / Enfield Town. Use London Underground connections betwe
  en Central London and Seven Sisters\, and for Rectory Road and Stoke Newin
@@ -4028,7 +4018,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4049,7 +4039,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4070,7 +4060,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4091,7 +4081,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4113,7 +4103,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4134,7 +4124,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4155,7 +4145,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4176,7 +4166,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4197,7 +4187,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4218,7 +4208,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4239,7 +4229,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 2 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 3 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -4258,7 +4248,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 2 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
+ ure\, checked 3 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
  hursday 7 January\, after 2245 each evening\, no service between Hackney D
  owns and Cheshunt / Enfield Town. Use London Underground connections betwe
  en Central London and Seven Sisters\, and for Rectory Road and Stoke Newin
@@ -4286,7 +4276,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 2 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
+ ure\, checked 3 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
  hursday 7 January\, after 2245 each evening\, no service between Hackney D
  owns and Cheshunt / Enfield Town. Use London Underground connections betwe
  en Central London and Seven Sisters\, and for Rectory Road and Stoke Newin
@@ -4314,13 +4304,13 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nReduced service between Paddington and Maidenhead and at Heathrow Term
  inal 4\nDates as listed by TfL: Saturday 9 January 2027\n\nTfL live status
-  (Part Closure\, checked 2 December 2026): ELIZABETH LINE: Saturday 9 and 
+  (Part Closure\, checked 3 December 2026): ELIZABETH LINE: Saturday 9 and 
  Sunday 10 January\, no service between Whitechapel and Shenfield. The limi
  ted services to/from Liverpool Street National Rail Station will also not 
  operate. There will be no GREATER ANGLIA service between Liverpool Street 
  and Shenfield on Saturday\, and no service between Liverpool Street and Be
  aulieu Park / Billericay on Sunday\nTfL live status (Reduced Service\, che
- cked 2 December 2026): ELIZABETH LINE: Saturday 9 January\, a reduced serv
+ cked 3 December 2026): ELIZABETH LINE: Saturday 9 January\, a reduced serv
  ice operates between Hayes & Harlington and Maidenhead. Two trains an hour
   serve West Drayton\, Langley\, Slough\, Burnham and Maidenhead.\n\nSource
  : TfL planned track closures\, correct at Monday 16 November 2026. https:/
@@ -4343,16 +4333,16 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nLiverpool Street (National rai
  l platforms) and Whitechapel to Shenfield\nDates as listed by TfL: Saturda
  y 9 January to Sunday 10 January 2027\n\nTfL live status (Part Closure\, c
- hecked 2 December 2026): ELIZABETH LINE: Saturday 9 and Sunday 10 January
+ hecked 3 December 2026): ELIZABETH LINE: Saturday 9 and Sunday 10 January
  \, no service between Whitechapel and Shenfield. The limited services to/f
  rom Liverpool Street National Rail Station will also not operate. There wi
  ll be no GREATER ANGLIA service between Liverpool Street and Shenfield on 
  Saturday\, and no service between Liverpool Street and Beaulieu Park / Bil
- lericay on Sunday\nTfL live status (Part Closure\, checked 2 December 2026
+ lericay on Sunday\nTfL live status (Part Closure\, checked 3 December 2026
  ): ELIZABETH LINE: Sunday 10 January\, until 2100\, no service between Wes
  t Drayton and Slough. Replacement bus service W2 operates between Hayes & 
  Harlington and Slough via West Drayton and Langley (for Iver)\nTfL live st
- atus (Reduced Service\, checked 2 December 2026): ELIZABETH LINE: Saturday
+ atus (Reduced Service\, checked 3 December 2026): ELIZABETH LINE: Saturday
   9 January\, a reduced service operates between Hayes & Harlington and Mai
  denhead. Two trains an hour serve West Drayton\, Langley\, Slough\, Burnha
  m and Maidenhead.\n\nSource: TfL planned track closures\, correct at Monda
@@ -4374,7 +4364,7 @@ UID:c0f18e9f3083a099d96a@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRomford to Upminster\nDates as
   listed by TfL: Saturday 9 January to Sunday 10 January 2027\n\nTfL live s
- tatus (Planned Closure\, checked 2 December 2026): LIBERTY LINE: Saturday 
+ tatus (Planned Closure\, checked 3 December 2026): LIBERTY LINE: Saturday 
  9 and Sunday 10 January\, no service between Romford and Upminster. Use lo
  cal London Buses services 165 248 and 370 instead.\n\nSource: TfL planned 
  track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/ap
@@ -4395,18 +4385,18 @@ UID:db30c019f3d374c53334@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nCamden Road to Stratford\nDate
  s as listed by TfL: Saturday 9 January to Sunday 10 January 2027\n\nTfL li
- ve status (Part Closure\, checked 2 December 2026): MILDMAY LINE: Saturday
+ ve status (Part Closure\, checked 3 December 2026): MILDMAY LINE: Saturday
   9 and Sunday 10 January\, no service between Camden Road and Stratford. W
  INDRUSH LINE services operate between Highbury & Islington and Dalston Jun
  ction. Replacement bus service S operates between Camden Road and Stratfor
  d via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Cale
  donian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (f
  or Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.\nTfL 
- live status (Part Closure\, checked 2 December 2026): MILDMAY LINE: Sunday
+ live status (Part Closure\, checked 3 December 2026): MILDMAY LINE: Sunday
   10 January\, no service between Willesden Junction and Clapham Junction. 
  There will also be no SOUTHERN services between Watford Junction and Claph
  am Junction. Please use local London Buses services.\nTfL live status (Red
- uced Service\, checked 2 December 2026): MILDMAY LINE: Saturday 9 and Sund
+ uced Service\, checked 3 December 2026): MILDMAY LINE: Saturday 9 and Sund
  ay 10 January\, a reduced service operates between Camden Road and Willesd
  en Junction. Trains operate every 15 minutes.\n\nSource: TfL planned track
   closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/doc
@@ -4429,7 +4419,7 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nKennington to Morden\, includi
  ng during Friday and Saturday Night Tube\nDates as listed by TfL: Saturday
   9 January to Sunday 10 January 2027\n\nTfL live status (Part Closure\, ch
- ecked 2 December 2026): NORTHERN LINE: From 0130 Saturday 9 and all day Su
+ ecked 3 December 2026): NORTHERN LINE: From 0130 Saturday 9 and all day Su
  nday 10 January\, including Friday and Saturday Night Tube\, no service be
  tween Kennington and Morden. Replacement bus services operate during the d
  ay. During Night Tube hours\, please use Night Bus Route N155.\n\nSource: 
@@ -4452,7 +4442,7 @@ UID:88521eb02c1e2bbee1a5@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nEast Ham to Barking\, eastboun
  d\nUpney to East Ham\, westbound\nDates as listed by TfL: Sunday 10 Januar
- y 2027\n\nTfL live status (Part Closure\, checked 2 December 2026): DISTRI
+ y 2027\n\nTfL live status (Part Closure\, checked 3 December 2026): DISTRI
  CT LINE: Sunday 10 January\, no westbound service from Upney to East Ham\,
   and no eastbound service from East Ham to Barking. There will also be no 
  HAMMERSMITH & CITY LINE services between Moorgate and Barking. c2c service
@@ -4477,12 +4467,12 @@ UID:9a1bc65b343911079ff0@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWest Drayton to Slough\nDates 
  as listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Closure
- \, checked 2 December 2026): ELIZABETH LINE: Saturday 9 and Sunday 10 Janu
+ \, checked 3 December 2026): ELIZABETH LINE: Saturday 9 and Sunday 10 Janu
  ary\, no service between Whitechapel and Shenfield. The limited services t
  o/from Liverpool Street National Rail Station will also not operate. There
   will be no GREATER ANGLIA service between Liverpool Street and Shenfield 
  on Saturday\, and no service between Liverpool Street and Beaulieu Park / 
- Billericay on Sunday\nTfL live status (Part Closure\, checked 2 December 2
+ Billericay on Sunday\nTfL live status (Part Closure\, checked 3 December 2
  026): ELIZABETH LINE: Sunday 10 January\, until 2100\, no service between 
  West Drayton and Slough. Replacement bus service W2 operates between Hayes
   & Harlington and Slough via West Drayton and Langley (for Iver)\n\nSource
@@ -4504,7 +4494,7 @@ UID:fa72245bea2f760fa092@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nMoorgate to Barking\nDates as 
  listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Closure\, c
- hecked 2 December 2026): HAMMERSMITH & CITY LINE: Sunday 10 January\, no s
+ hecked 3 December 2026): HAMMERSMITH & CITY LINE: Sunday 10 January\, no s
  ervice between Moorgate and Barking. There will also be no DISTRICT LINE s
  ervice between East Ham and Barking / Upney. c2c services operate between 
  Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster on other d
@@ -4528,18 +4518,18 @@ UID:7e0241f31dfc5d1a1c0e@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWillesden Junction to Clapham 
  Junction\nDates as listed by TfL: Sunday 10 January 2027\n\nTfL live statu
- s (Part Closure\, checked 2 December 2026): MILDMAY LINE: Saturday 9 and S
+ s (Part Closure\, checked 3 December 2026): MILDMAY LINE: Saturday 9 and S
  unday 10 January\, no service between Camden Road and Stratford. WINDRUSH 
  LINE services operate between Highbury & Islington and Dalston Junction. R
  eplacement bus service S operates between Camden Road and Stratford via Ho
  lloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian R
  oad & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalst
  on Kingsland)\, Hackney Central\, Homerton and Hackney Wick.\nTfL live sta
- tus (Part Closure\, checked 2 December 2026): MILDMAY LINE: Sunday 10 Janu
+ tus (Part Closure\, checked 3 December 2026): MILDMAY LINE: Sunday 10 Janu
  ary\, no service between Willesden Junction and Clapham Junction. There wi
  ll also be no SOUTHERN services between Watford Junction and Clapham Junct
  ion. Please use local London Buses services.\nTfL live status (Reduced Ser
- vice\, checked 2 December 2026): MILDMAY LINE: Saturday 9 and Sunday 10 Ja
+ vice\, checked 3 December 2026): MILDMAY LINE: Saturday 9 and Sunday 10 Ja
  nuary\, a reduced service operates between Camden Road and Willesden Junct
  ion. Trains operate every 15 minutes.\n\nSource: TfL planned track closure
  s\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/pl
@@ -4560,7 +4550,7 @@ UID:045f6a546ae30252eaba@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nBarking to Barking Riverside\n
  Dates as listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Cl
- osure\, checked 2 December 2026): SUFFRAGETTE LINE: Sunday 10 January\, no
+ osure\, checked 3 December 2026): SUFFRAGETTE LINE: Sunday 10 January\, no
   service between Barking and Barking Riverside. Trains to/from Gospel Oak 
  use Platform 1 at Barking. Use local London Buses services for Barking Riv
  erside.\n\nSource: TfL planned track closures\, correct at Monday 16 Novem
@@ -4582,7 +4572,7 @@ UID:85be7758c55088b735c2@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSydenham to Crystal Palace\nDa
  tes as listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Clos
- ure\, checked 2 December 2026): WINDRUSH LINE: Sunday 10 January\, no serv
+ ure\, checked 3 December 2026): WINDRUSH LINE: Sunday 10 January\, no serv
  ice between Sydenham and Crystal Palace. Please use London Buses connectio
  ns between Anerley and Crystal Palace.\n\nSource: TfL planned track closur
  es\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/p
@@ -4605,7 +4595,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nReduced service Paddington to Maidenhead and Heathrow T4 after 22:00\n
  Dates as listed by TfL: Monday 11 January to Wednesday 13 January 2027\n\n
- TfL live status (Reduced Service\, checked 2 December 2026): ELIZABETH LIN
+ TfL live status (Reduced Service\, checked 3 December 2026): ELIZABETH LIN
  E: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 221
  7 Abbey Wood to Reading train will terminate at Maidenhead. Customers trav
  elling to Twyford and Reading should change at Maidenhead to the 2338 GWR 
@@ -4638,7 +4628,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nTrains will not stop at Acton Main Line\, Hanwell and West Ealing afte
  r 22:30\nDates as listed by TfL: Monday 11 January to Wednesday 13 January
-  2027\n\nTfL live status (Reduced Service\, checked 2 December 2026): ELIZ
+  2027\n\nTfL live status (Reduced Service\, checked 3 December 2026): ELIZ
  ABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January
  \, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Cust
  omers travelling to Twyford and Reading should change at Maidenhead to the
@@ -4671,7 +4661,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nReduced service Paddington to Maidenhead and Heathrow T4 after 22:00\n
  Dates as listed by TfL: Monday 11 January to Wednesday 13 January 2027\n\n
- TfL live status (Reduced Service\, checked 2 December 2026): ELIZABETH LIN
+ TfL live status (Reduced Service\, checked 3 December 2026): ELIZABETH LIN
  E: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 221
  7 Abbey Wood to Reading train will terminate at Maidenhead. Customers trav
  elling to Twyford and Reading should change at Maidenhead to the 2338 GWR 
@@ -4683,7 +4673,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \, and allow extra time for your journey. The 2317 Reading to Paddington t
  rain is revised to start at Maidenhead at 2333\, a later GWR service opera
  tes at 2350 from Reading to Paddington calling at Twyford\, Reading and Sl
- ough\nTfL live status (Reduced Service\, checked 2 December 2026): ELIZABE
+ ough\nTfL live status (Reduced Service\, checked 3 December 2026): ELIZABE
  TH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each evening\, a
   reduced service operates between Paddington and Heathrow Terminal 4 / Mai
  denhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Lan
@@ -4711,7 +4701,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nTrains will not stop at Acton Main Line\, Hanwell and West Ealing afte
  r 22:30\nDates as listed by TfL: Monday 11 January to Wednesday 13 January
-  2027\n\nTfL live status (Reduced Service\, checked 2 December 2026): ELIZ
+  2027\n\nTfL live status (Reduced Service\, checked 3 December 2026): ELIZ
  ABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January
  \, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Cust
  omers travelling to Twyford and Reading should change at Maidenhead to the
@@ -4723,7 +4713,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  platform 1\, and allow extra time for your journey. The 2317 Reading to Pa
  ddington train is revised to start at Maidenhead at 2333\, a later GWR ser
  vice operates at 2350 from Reading to Paddington calling at Twyford\, Read
- ing and Slough\nTfL live status (Reduced Service\, checked 2 December 2026
+ ing and Slough\nTfL live status (Reduced Service\, checked 3 December 2026
  ): ELIZABETH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each e
  vening\, a reduced service operates between Paddington and Heathrow Termin
  al 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Dra
@@ -4751,12 +4741,31 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nReduced service Paddington to Maidenhead and Heathrow T4 after 22:00\n
  Dates as listed by TfL: Monday 11 January to Wednesday 13 January 2027\n\n
- Source: TfL planned track closures\, correct at Monday 16 November 2026. h
- ttps://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-4
- 7b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before you tr
- avel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open 
- Data\nUnofficial calendar\, not produced or endorsed by Transport for Lond
- on.
+ TfL live status (Reduced Service\, checked 3 December 2026): ELIZABETH LIN
+ E: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 221
+ 7 Abbey Wood to Reading train will terminate at Maidenhead. Customers trav
+ elling to Twyford and Reading should change at Maidenhead to the 2338 GWR 
+ service to Twyford and Reading. At Maidenhead\, connecting westbound GWR t
+ rains to Twyford and Reading use Platform 1. For step-free interchange fro
+ m platform 3 to platform 1\, please use the lift to the main entrance\, an
+ d then continue at street level under the railway bridge and up Shoppenhan
+ gers Road to the car park. Please ask staff to open the gate to platform 1
+ \, and allow extra time for your journey. The 2317 Reading to Paddington t
+ rain is revised to start at Maidenhead at 2333\, a later GWR service opera
+ tes at 2350 from Reading to Paddington calling at Twyford\, Reading and Sl
+ ough\nTfL live status (Reduced Service\, checked 3 December 2026): ELIZABE
+ TH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each evening\, a
+  reduced service operates between Paddington and Heathrow Terminal 4 / Mai
+ denhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Lan
+ gley\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow
+  Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall an
+ d Hayes & Harlington. After 2300\, trains will not call at Acton Main Line
+ \, West Ealing and Hanwell.\n\nSource: TfL planned track closures\, correc
+ t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
+ closures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans 
+ can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
+ d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
+  endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -4772,12 +4781,31 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nTrains will not stop at Acton Main Line\, Hanwell and West Ealing afte
  r 22:30\nDates as listed by TfL: Monday 11 January to Wednesday 13 January
-  2027\n\nSource: TfL planned track closures\, correct at Monday 16 Novembe
- r 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98
- cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check befo
- re you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by 
- TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transport
-  for London.
+  2027\n\nTfL live status (Reduced Service\, checked 3 December 2026): ELIZ
+ ABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January
+ \, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Cust
+ omers travelling to Twyford and Reading should change at Maidenhead to the
+  2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westb
+ ound GWR trains to Twyford and Reading use Platform 1. For step-free inter
+ change from platform 3 to platform 1\, please use the lift to the main ent
+ rance\, and then continue at street level under the railway bridge and up 
+ Shoppenhangers Road to the car park. Please ask staff to open the gate to 
+ platform 1\, and allow extra time for your journey. The 2317 Reading to Pa
+ ddington train is revised to start at Maidenhead at 2333\, a later GWR ser
+ vice operates at 2350 from Reading to Paddington calling at Twyford\, Read
+ ing and Slough\nTfL live status (Reduced Service\, checked 3 December 2026
+ ): ELIZABETH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each e
+ vening\, a reduced service operates between Paddington and Heathrow Termin
+ al 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Dra
+ yton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serv
+ e Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, S
+ outhall and Hayes & Harlington. After 2300\, trains will not call at Acton
+  Main Line\, West Ealing and Hanwell.\n\nSource: TfL planned track closure
+ s\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/pl
+ annedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=docume
+ nt\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr
+ -overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not p
+ roduced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

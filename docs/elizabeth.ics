@@ -89,6 +89,26 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:📢 Elizabeth line: No service between Whitechapel and Shenfield 
+ while we fix a track fault at Stratford
+DTSTART;TZID=Europe/London:20261203T051017
+DTEND;TZID=Europe/London:20261203T081821
+DTSTAMP:20261116T000000Z
+UID:b2c90951a74facd608d4@tfl-closures
+CATEGORIES:Update from TfL's live status (not in the planned closures list
+ )
+DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
+ s list)\n\nNo service between Whitechapel and Shenfield while we fix a tra
+ ck fault at Stratford. GOOD SERVICE on the rest of the line.\n\nFrom TfL's
+  live status (Part Suspended)\, checked 3 December 2026.\n\nPlans can chan
+ ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
+ /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
+ d by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🚧 Elizabeth line: West Drayton to Slough until 09:00
 DTSTART;TZID=Europe/London:20261206T043000
 DTEND;TZID=Europe/London:20261206T090000
@@ -97,7 +117,7 @@ UID:5669c9d1f29d8b42ab1f@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWest Drayton to Slough until 0
  9:00\nDates as listed by TfL: Sunday 6 December 2026\n\nTfL live status (P
- art Closure\, checked 2 December 2026): ELIZABETH LINE: Sunday 6 December
+ art Closure\, checked 3 December 2026): ELIZABETH LINE: Sunday 6 December
  \, until 0900\, no service between West Drayton and Slough. Replacement bu
  s service W1 operates between Hayes & Harlington and Slough via West Drayt
  on and Langley (not serving Iver).\n\nSource: TfL planned track closures\,
@@ -122,7 +142,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nActon Main Line\, Hanwell and West Ealing: Trains will not stop after 
  23:00 on Saturday and until 09:00 on Sunday\nDates as listed by TfL: Satur
  day 12 December to Sunday 13 December 2026\n\nTfL live status (Reduced Ser
- vice\, checked 2 December 2026): ELIZABETH LINE: Sunday 13 December\, a re
+ vice\, checked 3 December 2026): ELIZABETH LINE: Sunday 13 December\, a re
  duced service operates between Paddington and Heathrow Terminal 4 / Maiden
  head. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Langle
  y\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow Te
@@ -149,7 +169,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nReduced service between Paddington and Maidenhead and at Heathrow Term
  inal 4\nDates as listed by TfL: Sunday 13 December 2026\n\nTfL live status
-  (Reduced Service\, checked 2 December 2026): ELIZABETH LINE: Sunday 13 De
+  (Reduced Service\, checked 3 December 2026): ELIZABETH LINE: Sunday 13 De
  cember\, a reduced service operates between Paddington and Heathrow Termin
  al 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Dra
  yton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serv
@@ -194,7 +214,7 @@ UID:47d2ca06bc49bc13498f@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 2 December 2026): ELIZABETH LINE: Christmas Day\, 25 December
+ e\, checked 3 December 2026): ELIZABETH LINE: Christmas Day\, 25 December
  \, and Boxing Day\, 26 December\, no service throughout the network. Servi
  ces resume on Sunday 27 December to a revised Sunday timetable.\n\nSource:
   TfL planned track closures\, correct at Monday 16 November 2026. https://
@@ -215,7 +235,7 @@ UID:f66ce9d3603ae2c4cbd1@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 2 December 2026): ELIZABETH LINE: Christmas Day\, 25 Decem
+ osure\, checked 3 December 2026): ELIZABETH LINE: Christmas Day\, 25 Decem
  ber\, and Boxing Day\, 26 December\, no service throughout the network. Se
  rvices resume on Sunday 27 December to a revised Sunday timetable.\n\nSour
  ce: TfL planned track closures\, correct at Monday 16 November 2026. https
@@ -239,7 +259,7 @@ DESCRIPTION:🚧 Part of the line closed\n\nLiverpool Street (National Rai
  l) and Stratford to Romford\nDates as listed by TfL: Saturday 26 December 
  to Sunday 3 January 2027\nTfL's PDF lists this closure in more than one we
  ek\; it's shown here as one event.\n\nTfL live status (Part Closure\, chec
- ked 2 December 2026): ELIZABETH LINE: From Sunday 27 December until Sunday
+ ked 3 December 2026): ELIZABETH LINE: From Sunday 27 December until Sunday
   3 January\, no service between Stratford and Romford. The limited service
  s to/from Liverpool Street National Rail station will also not operate. Th
  ere will also be no GREATER ANGLIA services between Liverpool Street and S
@@ -249,12 +269,12 @@ DESCRIPTION:🚧 Part of the line closed\n\nLiverpool Street (National Rai
  oad) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connect
  ing non-stop replacement bus services between Newbury Park (for Central li
  ne) and Shenfield / Ingatestone.\nTfL live status (Part Closure\, checked 
- 2 December 2026): ELIZABETH LINE: Thursday 31 December\, New Years Day 1 J
+ 3 December 2026): ELIZABETH LINE: Thursday 31 December\, New Years Day 1 J
  anuary and Saturday 2 January\, no service between West Drayton and Readin
  g. Use GWR services between Slough and Reading. There will also be no GWR 
  services between Paddington and Slough / Greenford\, with some long distan
  ce services diverted to/from Euston\, not serving Reading. Replacement bus
- es operate.\nTfL live status (Part Closure\, checked 2 December 2026): ELI
+ es operate.\nTfL live status (Part Closure\, checked 3 December 2026): ELI
  ZABETH LINE: Sunday 3 January\, no service between West Drayton and Readin
  g. Use GWR services between Maidenhead and Reading. There will also be no 
  GWR services between Paddington and Maidenhead\, with some long distance s
@@ -279,7 +299,7 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nPaddington to Heathrow and Slo
  ugh\nDates as listed by TfL: Saturday 26 December to Wednesday 30 December
   2026\nTfL's PDF lists this closure in more than one week\; it's shown her
- e as one event.\n\nTfL live status (Part Closure\, checked 2 December 2026
+ e as one event.\n\nTfL live status (Part Closure\, checked 3 December 2026
  ): ELIZABETH LINE: From Sunday 27 December until Sunday 3 January\, no ser
  vice between Stratford and Romford. The limited services to/from Liverpool
   Street National Rail station will also not operate. There will also be no
@@ -289,11 +309,11 @@ DESCRIPTION:🚧 Part of the line closed\n\nPaddington to Heathrow and Slo
  omford Road)\, Ilford\, Seven Kings\, Goodmayes (High Road) and Chadwell H
  eath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replac
  ement bus services between Newbury Park (for Central line) and Shenfield /
-  Ingatestone.\nTfL live status (Planned Closure\, checked 2 December 2026)
+  Ingatestone.\nTfL live status (Planned Closure\, checked 3 December 2026)
  : ELIZABETH LINE: Christmas Day\, 25 December\, and Boxing Day\, 26 Decemb
  er\, no service throughout the network. Services resume on Sunday 27 Decem
  ber to a revised Sunday timetable.\nTfL live status (Part Closure\, checke
- d 2 December 2026): ELIZABETH LINE: Sunday 27 to Wednesday 30 December\, n
+ d 3 December 2026): ELIZABETH LINE: Sunday 27 to Wednesday 30 December\, n
  o service between Paddington and Heathrow (all terminals) / Reading. Use G
  WR services between Slough and Reading. There will also be no HEATHROW EXP
  RESS services\, or GWR services between Paddington and Slough / Greenford
@@ -318,7 +338,7 @@ UID:8b83ea159036ec324e09@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWest Drayton to Slough\nDates 
  as listed by TfL: Thursday 31 December to Sunday 3 January 2027\n\nTfL liv
- e status (Part Closure\, checked 2 December 2026): ELIZABETH LINE: From Su
+ e status (Part Closure\, checked 3 December 2026): ELIZABETH LINE: From Su
  nday 27 December until Sunday 3 January\, no service between Stratford and
   Romford. The limited services to/from Liverpool Street National Rail stat
  ion will also not operate. There will also be no GREATER ANGLIA services b
@@ -328,13 +348,13 @@ DESCRIPTION:🚧 Part of the line closed\n\nWest Drayton to Slough\nDates
  ven Kings\, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATE
  R ANGLIA also operate connecting non-stop replacement bus services between
   Newbury Park (for Central line) and Shenfield / Ingatestone.\nTfL live st
- atus (Part Closure\, checked 2 December 2026): ELIZABETH LINE: Thursday 31
+ atus (Part Closure\, checked 3 December 2026): ELIZABETH LINE: Thursday 31
   December\, New Years Day 1 January and Saturday 2 January\, no service be
  tween West Drayton and Reading. Use GWR services between Slough and Readin
  g. There will also be no GWR services between Paddington and Slough / Gree
  nford\, with some long distance services diverted to/from Euston\, not ser
  ving Reading. Replacement buses operate.\nTfL live status (Part Closure\, 
- checked 2 December 2026): ELIZABETH LINE: Sunday 3 January\, no service be
+ checked 3 December 2026): ELIZABETH LINE: Sunday 3 January\, no service be
  tween West Drayton and Reading. Use GWR services between Maidenhead and Re
  ading. There will also be no GWR services between Paddington and Maidenhea
  d\, with some long distance services diverted to/from Euston\, not serving
@@ -359,7 +379,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nActon Main Line\, Hanwell and West Ealing stations: Trains will not st
  op\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL live status (Part
-  Closure\, checked 2 December 2026): ELIZABETH LINE: From Sunday 27 Decemb
+  Closure\, checked 3 December 2026): ELIZABETH LINE: From Sunday 27 Decemb
  er until Sunday 3 January\, no service between Stratford and Romford. The 
  limited services to/from Liverpool Street National Rail station will also 
  not operate. There will also be no GREATER ANGLIA services between Liverpo
@@ -369,7 +389,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  odmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also 
  operate connecting non-stop replacement bus services between Newbury Park 
  (for Central line) and Shenfield / Ingatestone.\nTfL live status (Part Clo
- sure\, checked 2 December 2026): ELIZABETH LINE: Sunday 3 January\, no ser
+ sure\, checked 3 December 2026): ELIZABETH LINE: Sunday 3 January\, no ser
  vice between West Drayton and Reading. Use GWR services between Maidenhead
   and Reading. There will also be no GWR services between Paddington and Ma
  idenhead\, with some long distance services diverted to/from Euston\, not 
@@ -394,13 +414,13 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nReduced service between Paddington and Maidenhead and at Heathrow Term
  inal 4\nDates as listed by TfL: Saturday 9 January 2027\n\nTfL live status
-  (Part Closure\, checked 2 December 2026): ELIZABETH LINE: Saturday 9 and 
+  (Part Closure\, checked 3 December 2026): ELIZABETH LINE: Saturday 9 and 
  Sunday 10 January\, no service between Whitechapel and Shenfield. The limi
  ted services to/from Liverpool Street National Rail Station will also not 
  operate. There will be no GREATER ANGLIA service between Liverpool Street 
  and Shenfield on Saturday\, and no service between Liverpool Street and Be
  aulieu Park / Billericay on Sunday\nTfL live status (Reduced Service\, che
- cked 2 December 2026): ELIZABETH LINE: Saturday 9 January\, a reduced serv
+ cked 3 December 2026): ELIZABETH LINE: Saturday 9 January\, a reduced serv
  ice operates between Hayes & Harlington and Maidenhead. Two trains an hour
   serve West Drayton\, Langley\, Slough\, Burnham and Maidenhead.\n\nSource
  : TfL planned track closures\, correct at Monday 16 November 2026. https:/
@@ -423,16 +443,16 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nLiverpool Street (National rai
  l platforms) and Whitechapel to Shenfield\nDates as listed by TfL: Saturda
  y 9 January to Sunday 10 January 2027\n\nTfL live status (Part Closure\, c
- hecked 2 December 2026): ELIZABETH LINE: Saturday 9 and Sunday 10 January
+ hecked 3 December 2026): ELIZABETH LINE: Saturday 9 and Sunday 10 January
  \, no service between Whitechapel and Shenfield. The limited services to/f
  rom Liverpool Street National Rail Station will also not operate. There wi
  ll be no GREATER ANGLIA service between Liverpool Street and Shenfield on 
  Saturday\, and no service between Liverpool Street and Beaulieu Park / Bil
- lericay on Sunday\nTfL live status (Part Closure\, checked 2 December 2026
+ lericay on Sunday\nTfL live status (Part Closure\, checked 3 December 2026
  ): ELIZABETH LINE: Sunday 10 January\, until 2100\, no service between Wes
  t Drayton and Slough. Replacement bus service W2 operates between Hayes & 
  Harlington and Slough via West Drayton and Langley (for Iver)\nTfL live st
- atus (Reduced Service\, checked 2 December 2026): ELIZABETH LINE: Saturday
+ atus (Reduced Service\, checked 3 December 2026): ELIZABETH LINE: Saturday
   9 January\, a reduced service operates between Hayes & Harlington and Mai
  denhead. Two trains an hour serve West Drayton\, Langley\, Slough\, Burnha
  m and Maidenhead.\n\nSource: TfL planned track closures\, correct at Monda
@@ -454,12 +474,12 @@ UID:9a1bc65b343911079ff0@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWest Drayton to Slough\nDates 
  as listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Closure
- \, checked 2 December 2026): ELIZABETH LINE: Saturday 9 and Sunday 10 Janu
+ \, checked 3 December 2026): ELIZABETH LINE: Saturday 9 and Sunday 10 Janu
  ary\, no service between Whitechapel and Shenfield. The limited services t
  o/from Liverpool Street National Rail Station will also not operate. There
   will be no GREATER ANGLIA service between Liverpool Street and Shenfield 
  on Saturday\, and no service between Liverpool Street and Beaulieu Park / 
- Billericay on Sunday\nTfL live status (Part Closure\, checked 2 December 2
+ Billericay on Sunday\nTfL live status (Part Closure\, checked 3 December 2
  026): ELIZABETH LINE: Sunday 10 January\, until 2100\, no service between 
  West Drayton and Slough. Replacement bus service W2 operates between Hayes
   & Harlington and Slough via West Drayton and Langley (for Iver)\n\nSource
@@ -483,7 +503,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nReduced service Paddington to Maidenhead and Heathrow T4 after 22:00\n
  Dates as listed by TfL: Monday 11 January to Wednesday 13 January 2027\n\n
- TfL live status (Reduced Service\, checked 2 December 2026): ELIZABETH LIN
+ TfL live status (Reduced Service\, checked 3 December 2026): ELIZABETH LIN
  E: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 221
  7 Abbey Wood to Reading train will terminate at Maidenhead. Customers trav
  elling to Twyford and Reading should change at Maidenhead to the 2338 GWR 
@@ -516,7 +536,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nTrains will not stop at Acton Main Line\, Hanwell and West Ealing afte
  r 22:30\nDates as listed by TfL: Monday 11 January to Wednesday 13 January
-  2027\n\nTfL live status (Reduced Service\, checked 2 December 2026): ELIZ
+  2027\n\nTfL live status (Reduced Service\, checked 3 December 2026): ELIZ
  ABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January
  \, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Cust
  omers travelling to Twyford and Reading should change at Maidenhead to the
@@ -549,7 +569,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nReduced service Paddington to Maidenhead and Heathrow T4 after 22:00\n
  Dates as listed by TfL: Monday 11 January to Wednesday 13 January 2027\n\n
- TfL live status (Reduced Service\, checked 2 December 2026): ELIZABETH LIN
+ TfL live status (Reduced Service\, checked 3 December 2026): ELIZABETH LIN
  E: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 221
  7 Abbey Wood to Reading train will terminate at Maidenhead. Customers trav
  elling to Twyford and Reading should change at Maidenhead to the 2338 GWR 
@@ -561,7 +581,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \, and allow extra time for your journey. The 2317 Reading to Paddington t
  rain is revised to start at Maidenhead at 2333\, a later GWR service opera
  tes at 2350 from Reading to Paddington calling at Twyford\, Reading and Sl
- ough\nTfL live status (Reduced Service\, checked 2 December 2026): ELIZABE
+ ough\nTfL live status (Reduced Service\, checked 3 December 2026): ELIZABE
  TH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each evening\, a
   reduced service operates between Paddington and Heathrow Terminal 4 / Mai
  denhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Lan
@@ -589,7 +609,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nTrains will not stop at Acton Main Line\, Hanwell and West Ealing afte
  r 22:30\nDates as listed by TfL: Monday 11 January to Wednesday 13 January
-  2027\n\nTfL live status (Reduced Service\, checked 2 December 2026): ELIZ
+  2027\n\nTfL live status (Reduced Service\, checked 3 December 2026): ELIZ
  ABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January
  \, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Cust
  omers travelling to Twyford and Reading should change at Maidenhead to the
@@ -601,7 +621,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  platform 1\, and allow extra time for your journey. The 2317 Reading to Pa
  ddington train is revised to start at Maidenhead at 2333\, a later GWR ser
  vice operates at 2350 from Reading to Paddington calling at Twyford\, Read
- ing and Slough\nTfL live status (Reduced Service\, checked 2 December 2026
+ ing and Slough\nTfL live status (Reduced Service\, checked 3 December 2026
  ): ELIZABETH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each e
  vening\, a reduced service operates between Paddington and Heathrow Termin
  al 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Dra
@@ -629,12 +649,31 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nReduced service Paddington to Maidenhead and Heathrow T4 after 22:00\n
  Dates as listed by TfL: Monday 11 January to Wednesday 13 January 2027\n\n
- Source: TfL planned track closures\, correct at Monday 16 November 2026. h
- ttps://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-4
- 7b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before you tr
- avel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open 
- Data\nUnofficial calendar\, not produced or endorsed by Transport for Lond
- on.
+ TfL live status (Reduced Service\, checked 3 December 2026): ELIZABETH LIN
+ E: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 221
+ 7 Abbey Wood to Reading train will terminate at Maidenhead. Customers trav
+ elling to Twyford and Reading should change at Maidenhead to the 2338 GWR 
+ service to Twyford and Reading. At Maidenhead\, connecting westbound GWR t
+ rains to Twyford and Reading use Platform 1. For step-free interchange fro
+ m platform 3 to platform 1\, please use the lift to the main entrance\, an
+ d then continue at street level under the railway bridge and up Shoppenhan
+ gers Road to the car park. Please ask staff to open the gate to platform 1
+ \, and allow extra time for your journey. The 2317 Reading to Paddington t
+ rain is revised to start at Maidenhead at 2333\, a later GWR service opera
+ tes at 2350 from Reading to Paddington calling at Twyford\, Reading and Sl
+ ough\nTfL live status (Reduced Service\, checked 3 December 2026): ELIZABE
+ TH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each evening\, a
+  reduced service operates between Paddington and Heathrow Terminal 4 / Mai
+ denhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Lan
+ gley\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow
+  Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall an
+ d Hayes & Harlington. After 2300\, trains will not call at Acton Main Line
+ \, West Ealing and Hanwell.\n\nSource: TfL planned track closures\, correc
+ t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
+ closures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans 
+ can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
+ d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
+  endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -650,12 +689,31 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nTrains will not stop at Acton Main Line\, Hanwell and West Ealing afte
  r 22:30\nDates as listed by TfL: Monday 11 January to Wednesday 13 January
-  2027\n\nSource: TfL planned track closures\, correct at Monday 16 Novembe
- r 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98
- cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check befo
- re you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by 
- TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transport
-  for London.
+  2027\n\nTfL live status (Reduced Service\, checked 3 December 2026): ELIZ
+ ABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January
+ \, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Cust
+ omers travelling to Twyford and Reading should change at Maidenhead to the
+  2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westb
+ ound GWR trains to Twyford and Reading use Platform 1. For step-free inter
+ change from platform 3 to platform 1\, please use the lift to the main ent
+ rance\, and then continue at street level under the railway bridge and up 
+ Shoppenhangers Road to the car park. Please ask staff to open the gate to 
+ platform 1\, and allow extra time for your journey. The 2317 Reading to Pa
+ ddington train is revised to start at Maidenhead at 2333\, a later GWR ser
+ vice operates at 2350 from Reading to Paddington calling at Twyford\, Read
+ ing and Slough\nTfL live status (Reduced Service\, checked 3 December 2026
+ ): ELIZABETH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each e
+ vening\, a reduced service operates between Paddington and Heathrow Termin
+ al 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Dra
+ yton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serv
+ e Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, S
+ outhall and Hayes & Harlington. After 2300\, trains will not call at Acton
+  Main Line\, West Ealing and Hanwell.\n\nSource: TfL planned track closure
+ s\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/pl
+ annedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=docume
+ nt\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr
+ -overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not p
+ roduced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
