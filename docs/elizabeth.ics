@@ -89,26 +89,6 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:📢 Elizabeth line: No service between Whitechapel and Shenfield 
- while we fix a track fault at Stratford
-DTSTART;TZID=Europe/London:20261203T051017
-DTEND;TZID=Europe/London:20261203T081821
-DTSTAMP:20261116T000000Z
-UID:b2c90951a74facd608d4@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nNo service between Whitechapel and Shenfield while we fix a tra
- ck fault at Stratford. GOOD SERVICE on the rest of the line.\n\nFrom TfL's
-  live status (Part Suspended)\, checked 3 December 2026.\n\nPlans can chan
- ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
- /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
- d by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🚧 Elizabeth line: West Drayton to Slough until 09:00
 DTSTART;TZID=Europe/London:20261206T043000
 DTEND;TZID=Europe/London:20261206T090000
@@ -259,32 +239,34 @@ DESCRIPTION:🚧 Part of the line closed\n\nLiverpool Street (National Rai
  l) and Stratford to Romford\nDates as listed by TfL: Saturday 26 December 
  to Sunday 3 January 2027\nTfL's PDF lists this closure in more than one we
  ek\; it's shown here as one event.\n\nTfL live status (Part Closure\, chec
- ked 3 December 2026): ELIZABETH LINE: From Sunday 27 December until Sunday
-  3 January\, no service between Stratford and Romford. The limited service
- s to/from Liverpool Street National Rail station will also not operate. Th
- ere will also be no GREATER ANGLIA services between Liverpool Street and S
- henfield. Replacement bus service C operates between Stratford City Bus St
- ation (for Stratford and Maryland) and Romford via Forest Gate (Romford Ro
- ad)\, Manor Park (Romford Road)\, Ilford\, Seven Kings\, Goodmayes (High R
- oad) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connect
- ing non-stop replacement bus services between Newbury Park (for Central li
- ne) and Shenfield / Ingatestone.\nTfL live status (Part Closure\, checked 
- 3 December 2026): ELIZABETH LINE: Thursday 31 December\, New Years Day 1 J
- anuary and Saturday 2 January\, no service between West Drayton and Readin
- g. Use GWR services between Slough and Reading. There will also be no GWR 
- services between Paddington and Slough / Greenford\, with some long distan
- ce services diverted to/from Euston\, not serving Reading. Replacement bus
- es operate.\nTfL live status (Part Closure\, checked 3 December 2026): ELI
- ZABETH LINE: Sunday 3 January\, no service between West Drayton and Readin
- g. Use GWR services between Maidenhead and Reading. There will also be no 
- GWR services between Paddington and Maidenhead\, with some long distance s
- ervices diverted to/from Euston\, not serving Reading. Replacement buses o
- perate.\n\nSource: TfL planned track closures\, correct at Monday 16 Novem
- ber 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc
- 98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check be
- fore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered b
- y TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transpo
- rt for London.
+ ked 3 December 2026): ELIZABETH LINE: Sunday 27 to Wednesday 30 December\,
+  no service between Paddington and Heathrow (all terminals) / Reading. Use
+  GWR services between Slough and Reading. There will also be no HEATHROW E
+ XPRESS services\, or GWR services between Paddington and Slough / Greenfor
+ d\, with some long distance services diverted to/from Euston not serving R
+ eading. Use PICCADILLY LINE services between Central London and Heathrow\,
+  and between Heathrow terminals. Replacement buses operate.\nTfL live stat
+ us (Part Closure\, checked 3 December 2026): ELIZABETH LINE: From Sunday 2
+ 7 December until Sunday 3 January\, no service between Stratford and Romfo
+ rd. The limited services to/from Liverpool Street National Rail station wi
+ ll also not operate. There will also be no GREATER ANGLIA services between
+  Liverpool Street and Shenfield. Replacement bus service C operates betwee
+ n Stratford City Bus Station (for Stratford and Maryland) and Romford via 
+ Forest Gate (Romford Road)\, Manor Park (Romford Road)\, Ilford\, Seven Ki
+ ngs\, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGL
+ IA also operate connecting non-stop replacement bus services between Newbu
+ ry Park (for Central line) and Shenfield / Ingatestone.\nTfL live status (
+ Part Closure\, checked 3 December 2026): ELIZABETH LINE: Thursday 31 Decem
+ ber\, New Years Day 1 January and Saturday 2 January\, no service between 
+ West Drayton and Reading. Use GWR services between Slough and Reading. The
+ re will also be no GWR services between Paddington and Slough / Greenford
+ \, with some long distance services diverted to/from Euston\, not serving 
+ Reading. Replacement buses operate.\n\nSource: TfL planned track closures
+ \, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/pla
+ nnedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=documen
+ t\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-
+ overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not pr
+ oduced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -300,31 +282,31 @@ DESCRIPTION:🚧 Part of the line closed\n\nPaddington to Heathrow and Slo
  ugh\nDates as listed by TfL: Saturday 26 December to Wednesday 30 December
   2026\nTfL's PDF lists this closure in more than one week\; it's shown her
  e as one event.\n\nTfL live status (Part Closure\, checked 3 December 2026
- ): ELIZABETH LINE: From Sunday 27 December until Sunday 3 January\, no ser
- vice between Stratford and Romford. The limited services to/from Liverpool
-  Street National Rail station will also not operate. There will also be no
-  GREATER ANGLIA services between Liverpool Street and Shenfield. Replaceme
- nt bus service C operates between Stratford City Bus Station (for Stratfor
- d and Maryland) and Romford via Forest Gate (Romford Road)\, Manor Park (R
- omford Road)\, Ilford\, Seven Kings\, Goodmayes (High Road) and Chadwell H
- eath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replac
- ement bus services between Newbury Park (for Central line) and Shenfield /
-  Ingatestone.\nTfL live status (Planned Closure\, checked 3 December 2026)
- : ELIZABETH LINE: Christmas Day\, 25 December\, and Boxing Day\, 26 Decemb
- er\, no service throughout the network. Services resume on Sunday 27 Decem
- ber to a revised Sunday timetable.\nTfL live status (Part Closure\, checke
- d 3 December 2026): ELIZABETH LINE: Sunday 27 to Wednesday 30 December\, n
- o service between Paddington and Heathrow (all terminals) / Reading. Use G
- WR services between Slough and Reading. There will also be no HEATHROW EXP
- RESS services\, or GWR services between Paddington and Slough / Greenford
- \, with some long distance services diverted to/from Euston not serving Re
- ading. Use PICCADILLY LINE services between Central London and Heathrow\, 
- and between Heathrow terminals. Replacement buses operate.\n\nSource: TfL 
- planned track closures\, correct at Monday 16 November 2026. https://tfl.g
- ov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de
- 08a097b8f&type=document\nPlans can change. Check before you travel: https:
- //tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffi
- cial calendar\, not produced or endorsed by Transport for London.
+ ): ELIZABETH LINE: Sunday 27 to Wednesday 30 December\, no service between
+  Paddington and Heathrow (all terminals) / Reading. Use GWR services betwe
+ en Slough and Reading. There will also be no HEATHROW EXPRESS services\, o
+ r GWR services between Paddington and Slough / Greenford\, with some long 
+ distance services diverted to/from Euston not serving Reading. Use PICCADI
+ LLY LINE services between Central London and Heathrow\, and between Heathr
+ ow terminals. Replacement buses operate.\nTfL live status (Part Closure\, 
+ checked 3 December 2026): ELIZABETH LINE: From Sunday 27 December until Su
+ nday 3 January\, no service between Stratford and Romford. The limited ser
+ vices to/from Liverpool Street National Rail station will also not operate
+ . There will also be no GREATER ANGLIA services between Liverpool Street a
+ nd Shenfield. Replacement bus service C operates between Stratford City Bu
+ s Station (for Stratford and Maryland) and Romford via Forest Gate (Romfor
+ d Road)\, Manor Park (Romford Road)\, Ilford\, Seven Kings\, Goodmayes (Hi
+ gh Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate con
+ necting non-stop replacement bus services between Newbury Park (for Centra
+ l line) and Shenfield / Ingatestone.\nTfL live status (Planned Closure\, c
+ hecked 3 December 2026): ELIZABETH LINE: Christmas Day\, 25 December\, and
+  Boxing Day\, 26 December\, no service throughout the network. Services re
+ sume on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL p
+ lanned track closures\, correct at Monday 16 November 2026. https://tfl.go
+ v.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de0
+ 8a097b8f&type=document\nPlans can change. Check before you travel: https:/
+ /tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffic
+ ial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
