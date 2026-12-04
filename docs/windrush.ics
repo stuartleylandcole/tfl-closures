@@ -73,34 +73,6 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:📢 Windrush line: Monday 30 November\, Tuesday 1\, Wednesday 2 a
- nd Thursday 3 December\, after 2215 each…
-DTSTART;TZID=Europe/London:20261203T221500
-DTEND;TZID=Europe/London:20261204T012900
-DTSTAMP:20261116T000000Z
-UID:a03669f94c00ca1b06f9@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nWINDRUSH LINE: Monday 30 November\, Tuesday 1\, Wednesday 2 and
-  Thursday 3 December\, after 2215 each evening\, no service between Sydenh
- am and West Croydon. West Croydon trains will divert to and depart from Cr
- ystal Palace. Use local buses via any reasonable route or Southern Railway
-  trains between Sydenham and Norwood Junction. Tickets will also be accept
- ed on Southern Railway trains between Crystal Palace and East Croydon (via
-  Norwood Junction)\, and on two Southern Railway rail replacement buses de
- parting Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (a
- nd onward to Sutton). Last through trains: Highbury & Islington to West Cr
- oydon 2147\; West Croydon to Highbury & Islington 2246\n\nFrom TfL's live 
- status (Part Closure)\, checked 3 December 2026.\n\nPlans can change. Chec
- k before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPower
- ed by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tra
- nsport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Highbury & Islington to New Cross Gate\, durin
  g Night Overground hours only
 DTSTART;TZID=Europe/London:20261205T003000
@@ -111,13 +83,13 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
   & Islington to New Cross Gate\, during Night Overground hours only\nDates
   as listed by TfL: Friday 4 December to Saturday 5 December 2026\n\nTfL li
- ve status (Part Closure\, checked 3 December 2026): WINDRUSH LINE: From 01
+ ve status (Part Closure\, checked 4 December 2026): WINDRUSH LINE: From 01
  00 Saturday 5 and all day Sunday 6 December\, including Friday and Saturda
  y Night Overground\, no service between Highbury & Islington and Battersea
   Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE se
  rvices between Highbury & Islington\, Canonbury and Dalston Kingsland. Rep
  lacement bus services operate.\nTfL live status (Reduced Service\, checked
-  3 December 2026): WINDRUSH LINE: Saturday 5 and Sunday 6 December\, a red
+  4 December 2026): WINDRUSH LINE: Saturday 5 and Sunday 6 December\, a red
  uced service operates between New Cross Gate and Crystal Palace / West Cro
  ydon.\n\nSource: TfL planned track closures\, correct at Monday 16 Novembe
  r 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98
@@ -141,13 +113,13 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHighbury & Islington to Clapha
  m Junction\, New Cross and New Cross Gate\, including during Saturday Nigh
  t Overground service\nDates as listed by TfL: Saturday 5 December to Sunda
- y 6 December 2026\n\nTfL live status (Part Closure\, checked 3 December 20
+ y 6 December 2026\n\nTfL live status (Part Closure\, checked 4 December 20
  26): WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December\, i
  ncluding Friday and Saturday Night Overground\, no service between Highbur
  y & Islington and Battersea Park / Clapham Junction / New Cross / New Cros
  s Gate. Use MILDMAY LINE services between Highbury & Islington\, Canonbury
   and Dalston Kingsland. Replacement bus services operate.\nTfL live status
-  (Reduced Service\, checked 3 December 2026): WINDRUSH LINE: Saturday 5 an
+  (Reduced Service\, checked 4 December 2026): WINDRUSH LINE: Saturday 5 an
  d Sunday 6 December\, a reduced service operates between New Cross Gate an
  d Crystal Palace / West Croydon.\n\nSource: TfL planned track closures\, c
  orrect at Monday 16 November 2026. https://tfl.gov.uk/api/document/planned
@@ -170,7 +142,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 7 December to Thursday 10 December 2026\n\nTfL live status (
- Part Closure\, checked 3 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
+ Part Closure\, checked 4 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
   8\, Wednesday 9 and Thursday 10 November\, after 2330 each evening\, no s
  ervice between New Cross Gate and West Croydon / Crystal Palace. Rail repl
  acement buses will run as follows: The bus for Crystal Palace will depart 
@@ -204,7 +176,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 7 December to Thursday 10 December 2026\n\nTfL live status (
- Part Closure\, checked 3 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
+ Part Closure\, checked 4 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
   8\, Wednesday 9 and Thursday 10 November\, after 2330 each evening\, no s
  ervice between New Cross Gate and West Croydon / Crystal Palace. Rail repl
  acement buses will run as follows: The bus for Crystal Palace will depart 
@@ -238,7 +210,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 7 December to Thursday 10 December 2026\n\nTfL live status (
- Part Closure\, checked 3 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
+ Part Closure\, checked 4 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
   8\, Wednesday 9 and Thursday 10 November\, after 2330 each evening\, no s
  ervice between New Cross Gate and West Croydon / Crystal Palace. Rail repl
  acement buses will run as follows: The bus for Crystal Palace will depart 
@@ -272,7 +244,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 7 December to Thursday 10 December 2026\n\nTfL live status (
- Part Closure\, checked 3 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
+ Part Closure\, checked 4 December 2026): WINDRUSH LINE: Monday 7\, Tuesday
   8\, Wednesday 9 and Thursday 10 November\, after 2330 each evening\, no s
  ervice between New Cross Gate and West Croydon / Crystal Palace. Rail repl
  acement buses will run as follows: The bus for Crystal Palace will depart 
@@ -304,7 +276,7 @@ UID:8acf0d0993d4e441bf4c@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
  uays to New Cross\, after 22:00\nDates as listed by TfL: Sunday 13 Decembe
- r 2026\n\nTfL live status (Part Closure\, checked 3 December 2026): WINDRU
+ r 2026\n\nTfL live status (Part Closure\, checked 4 December 2026): WINDRU
  SH LINE: Sunday 13 December\, after 2215\, no service between Highbury & I
  slington and Dalston Junction. Rail replacement buses will run as follows:
   Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Ju
@@ -312,7 +284,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
  n\, Canonbury and Dalston. Last through trains: Highbury & Islington to Da
  lston Junction 2219\; Dalston Junction to Highbury & Islington 2210 (A lat
  er train runs from Dalston Kingsland to Highbury & Islington at 2218)\nTfL
-  live status (Part Closure\, checked 3 December 2026): WINDRUSH LINE: Sund
+  live status (Part Closure\, checked 4 December 2026): WINDRUSH LINE: Sund
  ay 13 December\, from 2200\, no service between Surrey Quays and New Cross
  . Customers should use Windrush Line services to New Cross Gate and then w
  alk or use local bus routes 53\, 177 or 453.\n\nSource: TfL planned track 
@@ -335,7 +307,7 @@ UID:4d6a2ad477930d9098a9@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
   & Islington to Dalston Junction\, after 22:15\nDates as listed by TfL: Su
- nday 13 December 2026\n\nTfL live status (Part Closure\, checked 3 Decembe
+ nday 13 December 2026\n\nTfL live status (Part Closure\, checked 4 Decembe
  r 2026): WINDRUSH LINE: Sunday 13 December\, after 2215\, no service betwe
  en Highbury & Islington and Dalston Junction. Rail replacement buses will 
  run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Roa
@@ -343,7 +315,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
  bury & Islington\, Canonbury and Dalston. Last through trains: Highbury & 
  Islington to Dalston Junction 2219\; Dalston Junction to Highbury & Isling
  ton 2210 (A later train runs from Dalston Kingsland to Highbury & Islingto
- n at 2218)\nTfL live status (Part Closure\, checked 3 December 2026): WIND
+ n at 2218)\nTfL live status (Part Closure\, checked 4 December 2026): WIND
  RUSH LINE: Sunday 13 December\, from 2200\, no service between Surrey Quay
  s and New Cross. Customers should use Windrush Line services to New Cross 
  Gate and then walk or use local bus routes 53\, 177 or 453.\n\nSource: TfL
@@ -385,7 +357,7 @@ UID:9a9a76d37a7e5d0307d1@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 3 December 2026): WINDRUSH LINE: Christmas Day\, 25 December\,
+ e\, checked 4 December 2026): WINDRUSH LINE: Christmas Day\, 25 December\,
   no service throughout the line. Services resume on Boxing Day morning to 
  a revised Sunday timetable.\n\nSource: TfL planned track closures\, correc
  t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
@@ -407,10 +379,10 @@ UID:ac9deaa76f662c9e88d2@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to New Cross and 
  Clapham Junction\nSydenham to Crystal Palace\nDates as listed by TfL: Satu
- rday 26 December 2026\n\nTfL live status (Part Closure\, checked 3 Decembe
+ rday 26 December 2026\n\nTfL live status (Part Closure\, checked 4 Decembe
  r 2026): WINDRUSH LINE: Boxing Day\, 26 December\, no service between Surr
  ey Quays and Battersea Park / Clapham Junction / New Cross.\nTfL live stat
- us (Part Closure\, checked 3 December 2026): WINDRUSH LINE: Boxing Day\, 2
+ us (Part Closure\, checked 4 December 2026): WINDRUSH LINE: Boxing Day\, 2
  6 December\, no service between Sydenham and Crystal Palace.\n\nSource: Tf
  L planned track closures\, correct at Monday 16 November 2026. https://tfl
  .gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3
@@ -434,7 +406,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWINDRUSH LINE: Sunday 27 December\, no service between Surrey Q
  uays and New Cross. Customers should use Windrush Line services to New Cro
  ss Gate and then walk or use local bus routes 53\, 177 or 453.\n\nFrom TfL
- 's live status (Part Closure)\, checked 3 December 2026.\n\nPlans can chan
+ 's live status (Part Closure)\, checked 4 December 2026.\n\nPlans can chan
  ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
  /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
  d by Transport for London.
@@ -456,7 +428,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  ars Day 1 January\, no service between Surrey Quays and New Cross. Custome
  rs should use Windrush Line services to New Cross Gate and then walk or us
  e local bus routes 53\, 177 or 453.\n\nFrom TfL's live status (Part Closur
- e)\, checked 3 December 2026.\n\nPlans can change. Check before you travel
+ e)\, checked 4 December 2026.\n\nPlans can change. Check before you travel
  : https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -472,7 +444,7 @@ UID:85be7758c55088b735c2@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSydenham to Crystal Palace\nDa
  tes as listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Clos
- ure\, checked 3 December 2026): WINDRUSH LINE: Sunday 10 January\, no serv
+ ure\, checked 4 December 2026): WINDRUSH LINE: Sunday 10 January\, no serv
  ice between Sydenham and Crystal Palace. Please use London Buses connectio
  ns between Anerley and Crystal Palace.\n\nSource: TfL planned track closur
  es\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/p

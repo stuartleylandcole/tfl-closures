@@ -24,10 +24,10 @@
     "mildmay": 80,
     "suffragette": 14,
     "weaver": 42,
-    "windrush": 56,
+    "windrush": 55,
     "tram": 3,
     "london-cable-car": 18,
-    "all": 457
+    "all": 456
   },
   "date_warnings": [
     "p12 Central: TfL's PDF says 'Sunday 30 January', but 30 January 2027 is a Saturday. Assumed Sunday 31 January.",
@@ -103,7 +103,6 @@
     "Live only: Waterloo & City: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Waterloo & City: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
     "Live only: Waterloo & City: Some London Underground Tube drivers are planning to take strike action from 12:00… (Wed 6 Jan 12:00)",
-    "Live only: Windrush line: Monday 30 November, Tuesday 1, Wednesday 2 and Thursday 3 December, after 2215 each… (Thu 3 Dec 22:15)",
     "Live only: Windrush line: Sunday 27 December, no service between Surrey Quays and New Cross (Sun 27 Dec 04:30)",
     "Live only: Windrush line: From 2045 Thursday 31 December until 1030 New Years Day 1 January, no service between… (Thu 31 Dec 20:45)"
   ]
