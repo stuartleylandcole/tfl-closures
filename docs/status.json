@@ -7,7 +7,7 @@
   "live_status_used": true,
   "events_per_feed": {
     "bakerloo": 11,
-    "central": 19,
+    "central": 18,
     "circle": 10,
     "district": 20,
     "hammersmith-city": 12,
@@ -17,17 +17,17 @@
     "piccadilly": 21,
     "victoria": 6,
     "waterloo-city": 8,
-    "elizabeth": 70,
+    "elizabeth": 69,
     "dlr": 13,
     "liberty": 9,
     "lioness": 14,
     "mildmay": 80,
     "suffragette": 14,
-    "weaver": 42,
+    "weaver": 41,
     "windrush": 55,
     "tram": 3,
     "london-cable-car": 18,
-    "all": 457
+    "all": 454
   },
   "date_warnings": [
     "p12 Central: TfL's PDF says 'Sunday 30 January', but 30 January 2027 is a Saturday. Assumed Sunday 31 January.",
@@ -38,7 +38,6 @@
   ],
   "unreadable_rows": [],
   "live_report": [
-    "Not in live status: 🚧 Elizabeth line: West Drayton to Slough until 09:00 (Sun 6 Dec)",
     "Live only: Bakerloo: Some London Underground Tube drivers are planning to take strike action from 12:00… (Thu 17 Dec 12:00)",
     "Live only: Bakerloo: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Bakerloo: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
@@ -47,7 +46,6 @@
     "Live only: Central: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Central: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
     "Live only: Central: Some London Underground Tube drivers are planning to take strike action from 12:00… (Wed 6 Jan 12:00)",
-    "Live only: Central: Central Line: For the rest of the day, no service between White City and Woodford /… (Sun 6 Dec 22:15)",
     "Live only: Circle: Some London Underground Tube drivers are planning to take strike action from 12:00… (Thu 17 Dec 12:00)",
     "Live only: Circle: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Circle: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
