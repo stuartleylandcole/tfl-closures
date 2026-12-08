@@ -49,6 +49,27 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:📢 Metropolitan: Metropolitan Line: No service between Wembley P
+ ark and Aldgate while we fix a points…
+DTSTART;TZID=Europe/London:20261208T053848
+DTEND;TZID=Europe/London:20261208T084020
+DTSTAMP:20261116T000000Z
+UID:50167d5dcf592f87cbdf@tfl-closures
+CATEGORIES:Update from TfL's live status (not in the planned closures list
+ )
+DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
+ s list)\n\nMetropolitan Line: No service between Wembley Park and Aldgate 
+ while we fix a points failure at Neasden. Tickets are being accepted on Lo
+ ndon Buses and Thameslink. GOOD SERVICE on the rest of the line.\n\nFrom T
+ fL's live status (Part Suspended)\, checked 8 December 2026.\n\nPlans can 
+ change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
+ atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
+ orsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:📢 Metropolitan: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261218T115900
@@ -61,7 +82,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 7 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 8 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -82,7 +103,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 7 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 8 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -119,7 +140,7 @@ UID:6e8e74242517c3ee4794@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 7 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
+ e\, checked 8 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
  ber\, no service on any line. Services resume on Boxing Day morning to a r
  evised Sunday timetable. No Night Tube services operate on Christmas Eve o
  r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
@@ -145,7 +166,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nMETROPOLITAN LINE: New Years Day\, 1 January\, between 0200 and
   0900\, no service between Baker Street and Aldgate. Use CIRCLE and HAMMER
  SMITH & CITY LINE services instead.\n\nFrom TfL's live status (Part Closur
- e)\, checked 7 December 2026.\n\nPlans can change. Check before you travel
+ e)\, checked 8 December 2026.\n\nPlans can change. Check before you travel
  : https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -165,7 +186,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 7 December 2026.\n\nPlans can change. Check before you
+  Service)\, checked 8 December 2026.\n\nPlans can change. Check before you
   travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
  en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
  ondon.
@@ -186,7 +207,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 7 December 2026.\n\nPlans can change. Check before
+ cial Service)\, checked 8 December 2026.\n\nPlans can change. Check before
   you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
  L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
  or London.
@@ -203,7 +224,7 @@ UID:fa822b7ba436aef26838@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHarrow-on-the-Hill to Uxbridge
  \nDates as listed by TfL: Saturday 16 January to Sunday 17 January 2027\n
- \nTfL live status (Part Closure\, checked 7 December 2026): METROPOLITAN L
+ \nTfL live status (Part Closure\, checked 8 December 2026): METROPOLITAN L
  INE: Saturday 16 and Sunday 17 January\, no service between Harrow-on-the-
  Hill and Uxbridge. There will also be no PICCADILLY LINE service between A
  cton Town and Uxbridge. Replacement buses operate.\n\nSource: TfL planned 
