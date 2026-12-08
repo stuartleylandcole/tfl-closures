@@ -31,27 +31,6 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:📢 Jubilee: Jubilee Line: No service between Willesden Green and
-  Stanmore while we fix a points…
-DTSTART;TZID=Europe/London:20261208T053944
-DTEND;TZID=Europe/London:20261208T084020
-DTSTAMP:20261116T000000Z
-UID:8c7f20f8cfdecc332b59@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nJubilee Line: No service between Willesden Green and Stanmore w
- hile we fix a points failure at Neasden. Tickets are being accepted on Lon
- don Buses and Thameslink. SEVERE DELAYS on the rest of the line.\n\nFrom T
- fL's live status (Part Suspended)\, checked 8 December 2026.\n\nPlans can 
- change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
- atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
- orsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:📢 Jubilee: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261218T115900

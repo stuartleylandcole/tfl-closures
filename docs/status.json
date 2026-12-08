@@ -11,8 +11,8 @@
     "circle": 10,
     "district": 20,
     "hammersmith-city": 12,
-    "jubilee": 12,
-    "metropolitan": 13,
+    "jubilee": 11,
+    "metropolitan": 12,
     "northern": 9,
     "piccadilly": 21,
     "victoria": 6,
@@ -27,7 +27,7 @@
     "windrush": 55,
     "tram": 3,
     "london-cable-car": 18,
-    "all": 450
+    "all": 448
   },
   "date_warnings": [
     "p12 Central: TfL's PDF says 'Sunday 30 January', but 30 January 2027 is a Saturday. Assumed Sunday 31 January.",
@@ -62,7 +62,6 @@
     "Live only: Jubilee: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Jubilee: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
     "Live only: Jubilee: Some London Underground Tube drivers are planning to take strike action from 12:00… (Wed 6 Jan 12:00)",
-    "Live only: Jubilee: Jubilee Line: No service between Willesden Green and Stanmore while we fix a points… (Tue 8 Dec 05:39)",
     "Live only: Lioness line: Sunday 27 December, the 0645 first train from Euston to Watford Junction will start from… (Sun 27 Dec 06:45)",
     "Live only: IFS Cloud Cable Car: London Cable Car: Monday 21 until Wednesday 23 December, the London Cable Car will… (Mon 21 Dec 00:00)",
     "Live only: IFS Cloud Cable Car: London Cable Car: Monday 21 until Wednesday 23 December, the London Cable Car will… (Mon 21 Dec 21:00)",
@@ -86,7 +85,6 @@
     "Live only: Metropolitan: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Metropolitan: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
     "Live only: Metropolitan: Some London Underground Tube drivers are planning to take strike action from 12:00… (Wed 6 Jan 12:00)",
-    "Live only: Metropolitan: Metropolitan Line: No service between Wembley Park and Aldgate while we fix a points… (Tue 8 Dec 05:38)",
     "Live only: Northern: Some London Underground Tube drivers are planning to take strike action from 12:00… (Thu 17 Dec 12:00)",
     "Live only: Northern: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Northern: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
