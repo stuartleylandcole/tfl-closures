@@ -33,26 +33,6 @@ END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
-DTSTART;TZID=Europe/London:20261123T224500
-DTEND;TZID=Europe/London:20261124T013000
-DTSTAMP:20261116T000000Z
-UID:3e31037b13573dddc4c5@tfl-closures
-CATEGORIES:Closure in the late evening or overnight only
-DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
- Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
- Monday 23 November to Thursday 26 November 2026\n\nSource: TfL planned tra
- ck closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/d
- ocument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&t
- ype=document\nPlans can change. Check before you travel: https://tfl.gov.u
- k/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calend
- ar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
- er 22:45
 DTSTART;TZID=Europe/London:20261124T224500
 DTEND;TZID=Europe/London:20261125T013000
 DTSTAMP:20261116T000000Z
@@ -119,7 +99,7 @@ UID:3fb80fcb68a977ed4743@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 21 December
-  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 8 
+  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 9 
  December 2026): WEAVER LINE: Monday 21 and Tuesday 22 December\, after 224
  5 each evening\, no service between Hackney Downs and Chingford. Last thro
  ugh trains operate at 2231 from Liverpool Street and at 2253 from Chingfor
@@ -146,7 +126,7 @@ UID:f8609cbd6446a8b4516d@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 21 December
-  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 8 
+  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 9 
  December 2026): WEAVER LINE: Monday 21 and Tuesday 22 December\, after 224
  5 each evening\, no service between Hackney Downs and Chingford. Last thro
  ugh trains operate at 2231 from Liverpool Street and at 2253 from Chingfor
@@ -193,7 +173,7 @@ UID:cb24a271f9de14381cd5@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 8 December 2026): WEAVER LINE: Christmas Day\, 25 December\, a
+ e\, checked 9 December 2026): WEAVER LINE: Christmas Day\, 25 December\, a
  nd Boxing Day\, 26 December\, no service on the line. Services resume on S
  unday 27 December to a revised Sunday timetable.\n\nSource: TfL planned tr
  ack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/
@@ -214,7 +194,7 @@ UID:144230676b718508b9b6@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 8 December 2026): WEAVER LINE: Christmas Day\, 25 December
+ osure\, checked 9 December 2026): WEAVER LINE: Christmas Day\, 25 December
  \, and Boxing Day\, 26 December\, no service on the line. Services resume 
  on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL planne
  d track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/
@@ -235,7 +215,7 @@ UID:f5cbb8f4b9b51249e79b@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\, until
   10:15\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL live status (
- Part Closure\, checked 8 December 2026): WEAVER LINE: Sunday 3 January\, u
+ Part Closure\, checked 9 December 2026): WEAVER LINE: Sunday 3 January\, u
  ntil 1015\, no service between Liverpool Street and Cheshunt / Chingford /
   Enfield Town. Use local London Buses and London Underground connections b
  etween Central London and Hackney Downs / Seven Sisters. Replacement buses
@@ -260,7 +240,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 8 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
+ ure\, checked 9 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
  hursday 7 January\, after 2245 each evening\, no service between Hackney D
  owns and Cheshunt / Enfield Town. Use London Underground connections betwe
  en Central London and Seven Sisters\, and for Rectory Road and Stoke Newin
@@ -288,7 +268,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 8 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
+ ure\, checked 9 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
  hursday 7 January\, after 2245 each evening\, no service between Hackney D
  owns and Cheshunt / Enfield Town. Use London Underground connections betwe
  en Central London and Seven Sisters\, and for Rectory Road and Stoke Newin
@@ -316,7 +296,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 8 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
+ ure\, checked 9 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
  hursday 7 January\, after 2245 each evening\, no service between Hackney D
  owns and Cheshunt / Enfield Town. Use London Underground connections betwe
  en Central London and Seven Sisters\, and for Rectory Road and Stoke Newin
