@@ -31,6 +31,25 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+SUMMARY:📢 IFS Cloud Cable Car: London Cable Car: Thursday 10 December\,
+  no service on the London Cable Car due to…
+DTSTART;TZID=Europe/London:20261210T073100
+DTEND;TZID=Europe/London:20261211T012900
+DTSTAMP:20261116T000000Z
+UID:7c8478f8c20fd1a85174@tfl-closures
+CATEGORIES:Update from TfL's live status (not in the planned closures list
+ )
+DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
+ s list)\n\nLondon Cable Car: Thursday 10 December\, no service on the Lond
+ on Cable Car due to maintenance work\n\nFrom TfL's live status (No Service
+ )\, checked 10 December 2026.\n\nPlans can change. Check before you travel
+ : https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
+ \nUnofficial calendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:📢 IFS Cloud Cable Car: London Cable Car: Monday 21 until Wednes
  day 23 December\, the London Cable Car will…
 DTSTART;TZID=Europe/London:20261221T000000

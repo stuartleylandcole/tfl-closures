@@ -9,7 +9,7 @@
     "bakerloo": 10,
     "central": 18,
     "circle": 10,
-    "district": 21,
+    "district": 20,
     "hammersmith-city": 12,
     "jubilee": 11,
     "metropolitan": 12,
@@ -26,7 +26,7 @@
     "weaver": 39,
     "windrush": 55,
     "tram": 3,
-    "london-cable-car": 18,
+    "london-cable-car": 19,
     "all": 448
   },
   "date_warnings": [
@@ -54,7 +54,6 @@
     "Live only: District: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: District: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
     "Live only: District: Some London Underground Tube drivers are planning to take strike action from 12:00… (Wed 6 Jan 12:00)",
-    "Live only: District: District Line: No service between Parsons Green and Wimbledon while we fix a signal… (Thu 10 Dec 06:29)",
     "Live only: Hammersmith & City: Some London Underground Tube drivers are planning to take strike action from 12:00… (Thu 17 Dec 12:00)",
     "Live only: Hammersmith & City: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Hammersmith & City: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
@@ -81,6 +80,7 @@
     "Live only: IFS Cloud Cable Car: London Cable Car: New Year's Day, Friday 1 January 2027 , the London Cable Car will… (Fri 1 Jan 00:00)",
     "Live only: IFS Cloud Cable Car: London Cable Car: New Year's Day, Friday 1 January 2027 , the London Cable Car will… (Fri 1 Jan 21:00)",
     "Live only: IFS Cloud Cable Car: London Cable Car: Christmas Day, Friday 25 December, there will be no service on the… (Fri 25 Dec 03:30)",
+    "Live only: IFS Cloud Cable Car: London Cable Car: Thursday 10 December, no service on the London Cable Car due to… (Thu 10 Dec 07:31)",
     "Live only: Metropolitan: New Years Day, 1 January, between 0200 and 0900, no service between Baker Street and… (Fri 1 Jan 02:00)",
     "Live only: Metropolitan: Some London Underground Tube drivers are planning to take strike action from 12:00… (Thu 17 Dec 12:00)",
     "Live only: Metropolitan: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
