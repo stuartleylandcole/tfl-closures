@@ -68,6 +68,29 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:📢 District: District Line: No service between Parsons Green and
+  Wimbledon while we fix a signal…
+DTSTART;TZID=Europe/London:20261210T062934
+DTEND;TZID=Europe/London:20261210T095554
+DTSTAMP:20261116T000000Z
+UID:c82d256f40be40062616@tfl-closures
+CATEGORIES:Update from TfL's live status (not in the planned closures list
+ )
+DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
+ s list)\n\nDistrict Line: No service between Parsons Green and Wimbledon w
+ hile we fix a signal failure at Wimbledon. SEVERE DELAYS between Whitechap
+ el and Upminster eastbound only and MINDOR DELAYS between Earl's Court and
+  Ealing Broadway / Richmond / Parsons Green due to train cancellations. GO
+ OD SERVICE on the rest of the line. Tickets are being accepted on London B
+ uses\, and Mildmay Line.\n\nFrom TfL's live status (Part Suspended)\, chec
+ ked 10 December 2026.\n\nPlans can change. Check before you travel: https:
+ //tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffi
+ cial calendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:📢 District: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261218T115900
@@ -80,10 +103,10 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 9 December 2026.\n\nPlans can change. Check before
-  you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
- L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
- or London.
+ cial Service)\, checked 10 December 2026.\n\nPlans can change. Check befor
+ e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
+ fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
+ for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -101,10 +124,10 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 9 December 2026.\n\nPlans can change. Check before
-  you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
- L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
- or London.
+ cial Service)\, checked 10 December 2026.\n\nPlans can change. Check befor
+ e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
+ fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
+ for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -119,14 +142,14 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
- e for last train/tram times\n\nTfL live status (Part Closure\, checked 9 D
- ecember 2026): DISTRICT LINE: Christmas Eve\, 24 December\, no service bet
- ween Earls Court and Kensington Olympia.\n\nSource: TfL planned track clos
- ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
- /plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=doc
- ument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-
- dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, no
- t produced or endorsed by Transport for London.
+ e for last train/tram times\n\nTfL live status (Part Closure\, checked 10 
+ December 2026): DISTRICT LINE: Christmas Eve\, 24 December\, no service be
+ tween Earls Court and Kensington Olympia.\n\nSource: TfL planned track clo
+ sures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/documen
+ t/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=do
+ cument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube
+ -dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, n
+ ot produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -140,15 +163,15 @@ UID:2bf830a95f1868481fa2@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 9 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Decem
- ber\, no service on any line. Services resume on Boxing Day morning to a r
- evised Sunday timetable. No Night Tube services operate on Christmas Eve o
- r Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 16
-  November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?i
- d=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Ch
- eck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPow
- ered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by T
- ransport for London.
+ e\, checked 10 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ mber\, no service on any line. Services resume on Boxing Day morning to a 
+ revised Sunday timetable. No Night Tube services operate on Christmas Eve 
+ or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
+ 6 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
+ id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. C
+ heck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPo
+ wered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by 
+ Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -165,21 +188,21 @@ DESCRIPTION:🚧 Part of the line closed\n\nEast Ham to Barking\, eastboun
  d\nUpney to East Ham\, westbound\nDates as listed by TfL: Saturday 26 Dece
  mber to Tuesday 29 December 2026\nTfL's PDF lists this closure in more tha
  n one week\; it's shown here as one event.\n\nTfL live status (Part Closur
- e\, checked 9 December 2026): DISTRICT LINE: Boxing Day\, 26 December to N
- ew Years Day\, 1 January\, no service between Earls Court and Kensington O
- lympia.\nTfL live status (Part Closure\, checked 9 December 2026): DISTRIC
- T LINE: Boxing Day\, 26 December to Tuesday 29 December\, no westbound ser
- vice from Upney to East Ham\, and no eastbound service from East Ham to Ba
- rking. There will also be no HAMMERSMITH & CITY LINE services between Moor
- gate and Barking. c2c services will not operate on Boxing Day but operate 
- between Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster on
-  other days (no trains to/from Liverpool Street). Replacement bus service 
- DL7 operates between East Ham\, Barking and Upney.\n\nSource: TfL planned 
- track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/ap
- i/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8
- f&type=document\nPlans can change. Check before you travel: https://tfl.go
- v.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cal
- endar\, not produced or endorsed by Transport for London.
+ e\, checked 10 December 2026): DISTRICT LINE: Boxing Day\, 26 December to 
+ New Years Day\, 1 January\, no service between Earls Court and Kensington 
+ Olympia.\nTfL live status (Part Closure\, checked 10 December 2026): DISTR
+ ICT LINE: Boxing Day\, 26 December to Tuesday 29 December\, no westbound s
+ ervice from Upney to East Ham\, and no eastbound service from East Ham to 
+ Barking. There will also be no HAMMERSMITH & CITY LINE services between Mo
+ orgate and Barking. c2c services will not operate on Boxing Day but operat
+ e between Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster 
+ on other days (no trains to/from Liverpool Street). Replacement bus servic
+ e DL7 operates between East Ham\, Barking and Upney.\n\nSource: TfL planne
+ d track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/
+ api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097
+ b8f&type=document\nPlans can change. Check before you travel: https://tfl.
+ gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial c
+ alendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -197,10 +220,10 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 9 December 2026.\n\nPlans can change. Check before you
-  travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Op
- en Data\nUnofficial calendar\, not produced or endorsed by Transport for L
- ondon.
+  Service)\, checked 10 December 2026.\n\nPlans can change. Check before yo
+ u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
+ pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
+ London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -218,10 +241,10 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 9 December 2026.\n\nPlans can change. Check before
-  you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by Tf
- L Open Data\nUnofficial calendar\, not produced or endorsed by Transport f
- or London.
+ cial Service)\, checked 10 December 2026.\n\nPlans can change. Check befor
+ e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
+ fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
+ for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -236,18 +259,18 @@ UID:88521eb02c1e2bbee1a5@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nEast Ham to Barking\, eastboun
  d\nUpney to East Ham\, westbound\nDates as listed by TfL: Sunday 10 Januar
- y 2027\n\nTfL live status (Part Closure\, checked 9 December 2026): DISTRI
- CT LINE: Sunday 10 January\, no westbound service from Upney to East Ham\,
-  and no eastbound service from East Ham to Barking. There will also be no 
- HAMMERSMITH & CITY LINE services between Moorgate and Barking. c2c service
- s operate between Fenchurch Street\, Limehouse\, West Ham\, Barking and Up
- minster (no trains to/from Liverpool Street). Replacement bus service DL7 
- operates between East Ham\, Barking and Upney.\n\nSource: TfL planned trac
- k closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/do
- cument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&ty
- pe=document\nPlans can change. Check before you travel: https://tfl.gov.uk
- /tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calenda
- r\, not produced or endorsed by Transport for London.
+ y 2027\n\nTfL live status (Part Closure\, checked 10 December 2026): DISTR
+ ICT LINE: Sunday 10 January\, no westbound service from Upney to East Ham
+ \, and no eastbound service from East Ham to Barking. There will also be n
+ o HAMMERSMITH & CITY LINE services between Moorgate and Barking. c2c servi
+ ces operate between Fenchurch Street\, Limehouse\, West Ham\, Barking and 
+ Upminster (no trains to/from Liverpool Street). Replacement bus service DL
+ 7 operates between East Ham\, Barking and Upney.\n\nSource: TfL planned tr
+ ack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/
+ document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&
+ type=document\nPlans can change. Check before you travel: https://tfl.gov.
+ uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calen
+ dar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -261,13 +284,13 @@ UID:8f356ecb72f3dba6744a@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nTurnham Green to Richmond\nDat
  es as listed by TfL: Saturday 16 January to Sunday 17 January 2027\n\nTfL 
- live status (Part Closure\, checked 9 December 2026): DISTRICT LINE: Satur
- day 16 and Sunday 17 January\, no service between Turnham Green and Richmo
- nd. There will also be no MILDMAY LINE service between South Acton and Ric
- hmond. Replacement bus service R operates between Willesden Junction and a
- nd Richmond via Acton Central (The Vale)\, South Acton (Acton Lane)\, Turn
- ham Green Station\, Chiswick Park (Chiswick High Road)\, Gunnersbury and K
- ew Gardens (Royal Botanic Gardens).\n\nSource: TfL planned track closures
+ live status (Part Closure\, checked 10 December 2026): DISTRICT LINE: Satu
+ rday 16 and Sunday 17 January\, no service between Turnham Green and Richm
+ ond. There will also be no MILDMAY LINE service between South Acton and Ri
+ chmond. Replacement bus service R operates between Willesden Junction and 
+ and Richmond via Acton Central (The Vale)\, South Acton (Acton Lane)\, Tur
+ nham Green Station\, Chiswick Park (Chiswick High Road)\, Gunnersbury and 
+ Kew Gardens (Royal Botanic Gardens).\n\nSource: TfL planned track closures
  \, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/pla
  nnedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=documen
  t\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-

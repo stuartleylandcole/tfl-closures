@@ -33,26 +33,6 @@ END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
-DTSTART;TZID=Europe/London:20261124T224500
-DTEND;TZID=Europe/London:20261125T013000
-DTSTAMP:20261116T000000Z
-UID:0469fb08e641ba48faa0@tfl-closures
-CATEGORIES:Closure in the late evening or overnight only
-DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
- Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
- Monday 23 November to Thursday 26 November 2026\n\nSource: TfL planned tra
- ck closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/d
- ocument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&t
- ype=document\nPlans can change. Check before you travel: https://tfl.gov.u
- k/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calend
- ar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
- er 22:45
 DTSTART;TZID=Europe/London:20261125T224500
 DTEND;TZID=Europe/London:20261126T013000
 DTSTAMP:20261116T000000Z
@@ -99,20 +79,20 @@ UID:3fb80fcb68a977ed4743@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 21 December
-  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 9 
- December 2026): WEAVER LINE: Monday 21 and Tuesday 22 December\, after 224
- 5 each evening\, no service between Hackney Downs and Chingford. Last thro
- ugh trains operate at 2231 from Liverpool Street and at 2253 from Chingfor
- d. Replacement bus service L3 operates between Hackney Downs and Chingford
-  via Clapton\, St James Street\, Walthamstow Central\, Wood Street and Hig
- hams Park. The last three northbound buses operate from Liverpool Street a
- t 0014 0044 and 0114 and also call at Bethnal Green\, Cambridge Heath and 
- London Fields (Mare Street)\n\nSource: TfL planned track closures\, correc
- t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
- closures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans 
- can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
- d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
-  endorsed by Transport for London.
+  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 10
+  December 2026): WEAVER LINE: Monday 21 and Tuesday 22 December\, after 22
+ 45 each evening\, no service between Hackney Downs and Chingford. Last thr
+ ough trains operate at 2231 from Liverpool Street and at 2253 from Chingfo
+ rd. Replacement bus service L3 operates between Hackney Downs and Chingfor
+ d via Clapton\, St James Street\, Walthamstow Central\, Wood Street and Hi
+ ghams Park. The last three northbound buses operate from Liverpool Street 
+ at 0014 0044 and 0114 and also call at Bethnal Green\, Cambridge Heath and
+  London Fields (Mare Street)\n\nSource: TfL planned track closures\, corre
+ ct at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrac
+ kclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans
+  can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgrou
+ nd/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced o
+ r endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -126,20 +106,20 @@ UID:f8609cbd6446a8b4516d@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 21 December
-  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 9 
- December 2026): WEAVER LINE: Monday 21 and Tuesday 22 December\, after 224
- 5 each evening\, no service between Hackney Downs and Chingford. Last thro
- ugh trains operate at 2231 from Liverpool Street and at 2253 from Chingfor
- d. Replacement bus service L3 operates between Hackney Downs and Chingford
-  via Clapton\, St James Street\, Walthamstow Central\, Wood Street and Hig
- hams Park. The last three northbound buses operate from Liverpool Street a
- t 0014 0044 and 0114 and also call at Bethnal Green\, Cambridge Heath and 
- London Fields (Mare Street)\n\nSource: TfL planned track closures\, correc
- t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
- closures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans 
- can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
- d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
-  endorsed by Transport for London.
+  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 10
+  December 2026): WEAVER LINE: Monday 21 and Tuesday 22 December\, after 22
+ 45 each evening\, no service between Hackney Downs and Chingford. Last thr
+ ough trains operate at 2231 from Liverpool Street and at 2253 from Chingfo
+ rd. Replacement bus service L3 operates between Hackney Downs and Chingfor
+ d via Clapton\, St James Street\, Walthamstow Central\, Wood Street and Hi
+ ghams Park. The last three northbound buses operate from Liverpool Street 
+ at 0014 0044 and 0114 and also call at Bethnal Green\, Cambridge Heath and
+  London Fields (Mare Street)\n\nSource: TfL planned track closures\, corre
+ ct at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrac
+ kclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans
+  can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgrou
+ nd/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced o
+ r endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -173,14 +153,14 @@ UID:cb24a271f9de14381cd5@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 9 December 2026): WEAVER LINE: Christmas Day\, 25 December\, a
- nd Boxing Day\, 26 December\, no service on the line. Services resume on S
- unday 27 December to a revised Sunday timetable.\n\nSource: TfL planned tr
- ack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/
- document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&
- type=document\nPlans can change. Check before you travel: https://tfl.gov.
- uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calen
- dar\, not produced or endorsed by Transport for London.
+ e\, checked 10 December 2026): WEAVER LINE: Christmas Day\, 25 December\, 
+ and Boxing Day\, 26 December\, no service on the line. Services resume on 
+ Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL planned t
+ rack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api
+ /document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f
+ &type=document\nPlans can change. Check before you travel: https://tfl.gov
+ .uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cale
+ ndar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -194,14 +174,14 @@ UID:144230676b718508b9b6@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 9 December 2026): WEAVER LINE: Christmas Day\, 25 December
- \, and Boxing Day\, 26 December\, no service on the line. Services resume 
- on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL planne
- d track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/
- api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097
- b8f&type=document\nPlans can change. Check before you travel: https://tfl.
- gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial c
- alendar\, not produced or endorsed by Transport for London.
+ osure\, checked 10 December 2026): WEAVER LINE: Christmas Day\, 25 Decembe
+ r\, and Boxing Day\, 26 December\, no service on the line. Services resume
+  on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL plann
+ ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
+ /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
+ 7b8f&type=document\nPlans can change. Check before you travel: https://tfl
+ .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
+ calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -215,16 +195,16 @@ UID:f5cbb8f4b9b51249e79b@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\, until
   10:15\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL live status (
- Part Closure\, checked 9 December 2026): WEAVER LINE: Sunday 3 January\, u
- ntil 1015\, no service between Liverpool Street and Cheshunt / Chingford /
-  Enfield Town. Use local London Buses and London Underground connections b
- etween Central London and Hackney Downs / Seven Sisters. Replacement buses
-  operate.\n\nSource: TfL planned track closures\, correct at Monday 16 Nov
- ember 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=ac
- cc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check 
- before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered
-  by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Trans
- port for London.
+ Part Closure\, checked 10 December 2026): WEAVER LINE: Sunday 3 January\, 
+ until 1015\, no service between Liverpool Street and Cheshunt / Chingford 
+ / Enfield Town. Use local London Buses and London Underground connections 
+ between Central London and Hackney Downs / Seven Sisters. Replacement buse
+ s operate.\n\nSource: TfL planned track closures\, correct at Monday 16 No
+ vember 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=a
+ ccc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check
+  before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowere
+ d by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tran
+ sport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -240,19 +220,19 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 9 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
- hursday 7 January\, after 2245 each evening\, no service between Hackney D
- owns and Cheshunt / Enfield Town. Use London Underground connections betwe
- en Central London and Seven Sisters\, and for Rectory Road and Stoke Newin
- gton\, use Clapton station. Last trains operate at 2245 from Liverpool Str
- eet to Cheshunt\, 2300 from Enfield Town to Liverpool Street\, 2253 from L
- iverpool Street to Enfield Town and 2302 from Cheshunt to Liverpool Street
- . Replacement buses operate.\n\nSource: TfL planned track closures\, corre
- ct at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrac
- kclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans
-  can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgrou
- nd/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced o
- r endorsed by Transport for London.
+ ure\, checked 10 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and 
+ Thursday 7 January\, after 2245 each evening\, no service between Hackney 
+ Downs and Cheshunt / Enfield Town. Use London Underground connections betw
+ een Central London and Seven Sisters\, and for Rectory Road and Stoke Newi
+ ngton\, use Clapton station. Last trains operate at 2245 from Liverpool St
+ reet to Cheshunt\, 2300 from Enfield Town to Liverpool Street\, 2253 from 
+ Liverpool Street to Enfield Town and 2302 from Cheshunt to Liverpool Stree
+ t. Replacement buses operate.\n\nSource: TfL planned track closures\, corr
+ ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
+ s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
+ und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
+ or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -268,19 +248,19 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 9 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
- hursday 7 January\, after 2245 each evening\, no service between Hackney D
- owns and Cheshunt / Enfield Town. Use London Underground connections betwe
- en Central London and Seven Sisters\, and for Rectory Road and Stoke Newin
- gton\, use Clapton station. Last trains operate at 2245 from Liverpool Str
- eet to Cheshunt\, 2300 from Enfield Town to Liverpool Street\, 2253 from L
- iverpool Street to Enfield Town and 2302 from Cheshunt to Liverpool Street
- . Replacement buses operate.\n\nSource: TfL planned track closures\, corre
- ct at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrac
- kclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans
-  can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgrou
- nd/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced o
- r endorsed by Transport for London.
+ ure\, checked 10 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and 
+ Thursday 7 January\, after 2245 each evening\, no service between Hackney 
+ Downs and Cheshunt / Enfield Town. Use London Underground connections betw
+ een Central London and Seven Sisters\, and for Rectory Road and Stoke Newi
+ ngton\, use Clapton station. Last trains operate at 2245 from Liverpool St
+ reet to Cheshunt\, 2300 from Enfield Town to Liverpool Street\, 2253 from 
+ Liverpool Street to Enfield Town and 2302 from Cheshunt to Liverpool Stree
+ t. Replacement buses operate.\n\nSource: TfL planned track closures\, corr
+ ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
+ s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
+ und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
+ or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -296,19 +276,19 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 9 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and T
- hursday 7 January\, after 2245 each evening\, no service between Hackney D
- owns and Cheshunt / Enfield Town. Use London Underground connections betwe
- en Central London and Seven Sisters\, and for Rectory Road and Stoke Newin
- gton\, use Clapton station. Last trains operate at 2245 from Liverpool Str
- eet to Cheshunt\, 2300 from Enfield Town to Liverpool Street\, 2253 from L
- iverpool Street to Enfield Town and 2302 from Cheshunt to Liverpool Street
- . Replacement buses operate.\n\nSource: TfL planned track closures\, corre
- ct at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrac
- kclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans
-  can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgrou
- nd/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced o
- r endorsed by Transport for London.
+ ure\, checked 10 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and 
+ Thursday 7 January\, after 2245 each evening\, no service between Hackney 
+ Downs and Cheshunt / Enfield Town. Use London Underground connections betw
+ een Central London and Seven Sisters\, and for Rectory Road and Stoke Newi
+ ngton\, use Clapton station. Last trains operate at 2245 from Liverpool St
+ reet to Cheshunt\, 2300 from Enfield Town to Liverpool Street\, 2253 from 
+ Liverpool Street to Enfield Town and 2302 from Cheshunt to Liverpool Stree
+ t. Replacement buses operate.\n\nSource: TfL planned track closures\, corr
+ ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
+ s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
+ und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
+ or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
