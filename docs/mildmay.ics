@@ -149,6 +149,27 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:📢 Mildmay line: Mildmay Line: No service between Richmond and S
+ tratford\, and SEVERE DELAYS on the rest…
+DTSTART;TZID=Europe/London:20261211T220036
+DTEND;TZID=Europe/London:20261212T010850
+DTSTAMP:20261116T000000Z
+UID:914a75cedb0afba76189@tfl-closures
+CATEGORIES:Update from TfL's live status (not in the planned closures list
+ )
+DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
+ s list)\n\nMildmay Line: No service between Richmond and Stratford\, and S
+ EVERE DELAYS on the rest of the line due to train cancellations. London Un
+ derground and London Buses are accepting tickets via any reasonable route.
+ \n\nFrom TfL's live status (Part Suspended)\, checked 11 December 2026.\n
+ \nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-o
+ verground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not pro
+ duced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🌙 Mildmay line: Camden Road to Stratford\, after 22:15
 DTSTART;TZID=Europe/London:20261213T221500
 DTEND;TZID=Europe/London:20261214T013000
