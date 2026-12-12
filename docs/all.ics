@@ -518,6 +518,25 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:📢 Suffragette line: Suffragette Line: No service due to a signa
+ l system failure
+DTSTART;TZID=Europe/London:20261212T173724
+DTEND;TZID=Europe/London:20261212T235323
+DTSTAMP:20261116T000000Z
+UID:f0f190bc4a199e48673d@tfl-closures
+CATEGORIES:Update from TfL's live status (not in the planned closures list
+ )
+DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
+ s list)\n\nSuffragette Line: No service due to a signal system failure.\n
+ \nFrom TfL's live status (Suspended)\, checked 12 December 2026.\n\nPlans 
+ can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
+ d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
+  endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚠️ Elizabeth line: Acton Main Line\, Hanwell and West Ealing: 
  Trains will not stop after 23:00 on Saturday and until 09:00 on Sunday
 DTSTART;TZID=Europe/London:20261212T230000
@@ -535,14 +554,12 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  ey\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow T
  erminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and 
  Hayes & Harlington. Acton Main Line\, Hanwell and West Ealing stations are
-  CLOSED.\nTfL live status (Severe Delays\, checked 12 December 2026): Seve
- re delays between Paddington and Heathrow Airport / Reading while we fix a
-  signal system failure. GOOD SERVICE on the rest of the line.\n\nSource: T
- fL planned track closures\, correct at Monday 16 November 2026. https://tf
- l.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-
- 3de08a097b8f&type=document\nPlans can change. Check before you travel: htt
- ps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUno
- fficial calendar\, not produced or endorsed by Transport for London.
+  CLOSED.\n\nSource: TfL planned track closures\, correct at Monday 16 Nove
+ mber 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=acc
+ c98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check b
+ efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
+ by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
+ ort for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -563,15 +580,15 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
   Arch and Ealing Broadway. Replacement bus service CL1 operates between Ma
  rble Arch and Ealing Broadway via Lancaster Gate\, Queensway\, Notting Hil
  l Gate\, Holland Park\, Shepherds Bush\, White City\, East Acton\, North A
- cton and West Acton.\nTfL live status (Minor Delays\, checked 12 December 
- 2026): Central Line: Minor delays between North Acton and Ealing Broadway/
- West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park 
- due to train cancellations. GOOD SERVICE on the rest of the line.\n\nSourc
- e: TfL planned track closures\, correct at Monday 16 November 2026. https:
- //tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a
- 43b-3de08a097b8f&type=document\nPlans can change. Check before you travel:
-  https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
- \nUnofficial calendar\, not produced or endorsed by Transport for London.
+ cton and West Acton.\nTfL live status (Severe Delays\, checked 12 December
+  2026): Central Line: Severe delays between North Acton and Ealing Broadwa
+ y/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Par
+ k due to train cancellations. MINOR DELAYS on the rest of the line.\n\nSou
+ rce: TfL planned track closures\, correct at Monday 16 November 2026. http
+ s://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3
+ -a43b-3de08a097b8f&type=document\nPlans can change. Check before you trave
+ l: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Dat
+ a\nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

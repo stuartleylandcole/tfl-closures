@@ -86,14 +86,12 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  ey\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow T
  erminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and 
  Hayes & Harlington. Acton Main Line\, Hanwell and West Ealing stations are
-  CLOSED.\nTfL live status (Severe Delays\, checked 12 December 2026): Seve
- re delays between Paddington and Heathrow Airport / Reading while we fix a
-  signal system failure. GOOD SERVICE on the rest of the line.\n\nSource: T
- fL planned track closures\, correct at Monday 16 November 2026. https://tf
- l.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-
- 3de08a097b8f&type=document\nPlans can change. Check before you travel: htt
- ps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUno
- fficial calendar\, not produced or endorsed by Transport for London.
+  CLOSED.\n\nSource: TfL planned track closures\, correct at Monday 16 Nove
+ mber 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=acc
+ c98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check b
+ efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
+ by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
+ ort for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
