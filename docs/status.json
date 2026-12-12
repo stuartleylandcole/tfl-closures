@@ -21,13 +21,13 @@
     "dlr": 12,
     "liberty": 9,
     "lioness": 13,
-    "mildmay": 79,
+    "mildmay": 78,
     "suffragette": 14,
-    "weaver": 38,
+    "weaver": 37,
     "windrush": 55,
     "tram": 3,
     "london-cable-car": 19,
-    "all": 447
+    "all": 445
   },
   "date_warnings": [
     "p12 Central: TfL's PDF says 'Sunday 30 January', but 30 January 2027 is a Saturday. Assumed Sunday 31 January.",
@@ -86,7 +86,6 @@
     "Live only: Metropolitan: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Metropolitan: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
     "Live only: Metropolitan: Some London Underground Tube drivers are planning to take strike action from 12:00… (Wed 6 Jan 12:00)",
-    "Live only: Mildmay line: Mildmay Line: No service between Richmond and Stratford, and SEVERE DELAYS on the rest… (Fri 11 Dec 22:00)",
     "Live only: Northern: Some London Underground Tube drivers are planning to take strike action from 12:00… (Thu 17 Dec 12:00)",
     "Live only: Northern: Some London Underground Tube drivers are planning to take strike action from 12:00… (Sat 19 Dec 12:00)",
     "Live only: Northern: Some London Underground Tube drivers are planning to take strike action from 12:00… (Mon 4 Jan 12:00)",
