@@ -33,10 +33,10 @@ END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:📢 Piccadilly: Piccadilly Line: No service between Rayners Lane 
  and Uxbridge due to shortage of…
-DTSTART;TZID=Europe/London:20261213T043027
-DTEND;TZID=Europe/London:20261213T095307
+DTSTART;TZID=Europe/London:20261213T115430
+DTEND;TZID=Europe/London:20261213T230512
 DTSTAMP:20261116T000000Z
-UID:83ea2b7b8315412438e3@tfl-closures
+UID:9b2e546d23272c5ef999@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
