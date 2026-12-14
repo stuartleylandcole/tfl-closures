@@ -31,6 +31,27 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+SUMMARY:📢 London Trams: London Tramlink: No service between Sandilands 
+ and Elmers End / Beckenham Junction for…
+DTSTART;TZID=Europe/London:20261214T211710
+DTEND;TZID=Europe/London:20261215T015803
+DTSTAMP:20261116T000000Z
+UID:b1d104f746b577405581@tfl-closures
+CATEGORIES:Update from TfL's live status (not in the planned closures list
+ )
+DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
+ s list)\n\nLondon Tramlink: No service between Sandilands and Elmers End /
+  Beckenham Junction for the rest of the day whilst emergency services resp
+ ond to a road traffic collision. GOOD SERVICE on the rest of the line.\n\n
+ From TfL's live status (Part Suspended)\, checked 14 December 2026.\n\nPla
+ ns can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgr
+ ound/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced
+  or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚠️ London Trams: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225

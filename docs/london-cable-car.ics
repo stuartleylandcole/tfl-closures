@@ -34,9 +34,9 @@ BEGIN:VEVENT
 SUMMARY:📢 IFS Cloud Cable Car: No service due to essential maintenance 
  work
 DTSTART;TZID=Europe/London:20261210T073100
-DTEND;TZID=Europe/London:20261216T080000
+DTEND;TZID=Europe/London:20261223T080000
 DTSTAMP:20261116T000000Z
-UID:6889737974c39362dac1@tfl-closures
+UID:53f9d8201e0199cb1fd3@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
