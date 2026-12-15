@@ -31,48 +31,6 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:📢 Central: Strike planned\, services may be disrupted
-DTSTART;TZID=Europe/London:20261217T120000
-DTEND;TZID=Europe/London:20261218T115900
-DTSTAMP:20261214T000000Z
-UID:1a74eeb76541136af586@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nTUBE STRIKE: Some London Underground Tube drivers are planning 
- to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
- r. There is likely to be some disruption across all Underground lines\, bu
- t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
- e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
- fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
- for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:📢 Central: Strike planned\, services may be disrupted
-DTSTART;TZID=Europe/London:20261219T120000
-DTEND;TZID=Europe/London:20261220T115900
-DTSTAMP:20261214T000000Z
-UID:b6ea52b5bf667eca22c4@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nTUBE STRIKE: Some London Underground Tube drivers are planning 
- to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
- r. There is likely to be some disruption across all Underground lines\, bu
- t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
- e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
- fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
- for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚠️ Central: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
@@ -208,48 +166,6 @@ DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway
  re you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by 
  TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transport
   for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:📢 Central: Strike planned\, services may be disrupted
-DTSTART;TZID=Europe/London:20270104T120000
-DTEND;TZID=Europe/London:20270105T115900
-DTSTAMP:20261214T000000Z
-UID:7bb39e729f97ad0a8b3c@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nTUBE STRIKE: Some London Underground Tube drivers are planning 
- to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
- here is likely to be some disruption across all Underground lines\, but tr
- ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 15 December 2026.\n\nPlans can change. Check before yo
- u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
- pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
- London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:📢 Central: Strike planned\, services may be disrupted
-DTSTART;TZID=Europe/London:20270106T120000
-DTEND;TZID=Europe/London:20270107T115900
-DTSTAMP:20261214T000000Z
-UID:cddc2c0241538eb85a85@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nTUBE STRIKE: Some London Underground Tube drivers are planning 
- to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
- y. There is likely to be some disruption across all Underground lines\, bu
- t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
- e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
- fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
- for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
