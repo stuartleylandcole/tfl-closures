@@ -3,19 +3,19 @@
   "pdf_url": "https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document",
   "pdf_sha256": "8a58217730556d4d87b5109b0176625a2fafde870810c29c8e4aa70ec18c49a3",
   "pdf_rows": 254,
-  "pdf_event_count": 404,
+  "pdf_event_count": 409,
   "live_status_used": true,
   "events_per_feed": {
     "bakerloo": 10,
-    "central": 19,
+    "central": 20,
     "circle": 10,
     "district": 22,
     "hammersmith-city": 13,
-    "jubilee": 12,
+    "jubilee": 13,
     "metropolitan": 12,
-    "northern": 9,
-    "piccadilly": 21,
-    "victoria": 6,
+    "northern": 10,
+    "piccadilly": 22,
+    "victoria": 7,
     "waterloo-city": 8,
     "elizabeth": 72,
     "dlr": 13,
@@ -27,19 +27,16 @@
     "windrush": 57,
     "tram": 4,
     "london-cable-car": 19,
-    "all": 472
+    "all": 477
   },
   "date_warnings": [
-    "p4 London Underground Night Tube: Unknown line name 'London Underground Night Tube'",
     "p8 Central: TfL's PDF says 'Sunday 30 January', but 30 January 2027 is a Saturday. Assumed Sunday 31 January.",
     "p8 Piccadilly: TfL's PDF says 'Sunday 30 January', but 30 January 2027 is a Saturday. Assumed Sunday 31 January.",
     "p10 Circle: TfL's PDF says 'Sunday 6 February', but 6 February 2027 is a Saturday. Assumed Saturday 6 February.",
     "p10 District: TfL's PDF says 'Sunday 6 February', but 6 February 2027 is a Saturday. Assumed Saturday 6 February.",
     "p10 Hammersmith & City: TfL's PDF says 'Sunday 6 February', but 6 February 2027 is a Saturday. Assumed Saturday 6 February."
   ],
-  "unreadable_rows": [
-    "p4: 'London Underground Night Tube' 'Friday 1 January' 'No Night Tube service will operate on any Tube lines during Friday night'"
-  ],
+  "unreadable_rows": [],
   "live_report": [
     "Not in live status: ⚠️ Elizabeth line: Reduced service between West Drayton and Maidenhead (Sat 19 Dec)",
     "Not in live status: ⚠️ Bakerloo: Services will finish earlier than normal (Thu 24 Dec)",

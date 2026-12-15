@@ -117,6 +117,26 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🌙 Jubilee: No Night Tube service will operate on any Tube lines
+  during Friday night
+DTSTART;TZID=Europe/London:20270102T003000
+DTEND;TZID=Europe/London:20270102T053000
+DTSTAMP:20261214T000000Z
+UID:9ae8c60cfec9fb07389d@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNo Night
+  Tube service will operate on any Tube lines during Friday night\nDates as
+  listed by TfL: Friday 1 January to Saturday 2 January 2027\n\nSource: TfL
+  planned track closures\, correct at Monday 14 December 2026. https://tfl.
+ gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3d
+ e08a097b8f&type=document\nPlans can change. Check before you travel: https
+ ://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoff
+ icial calendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:📢 Jubilee: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270104T120000
 DTEND;TZID=Europe/London:20270105T115900

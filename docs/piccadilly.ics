@@ -147,6 +147,29 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🌙 Piccadilly: No Night Tube service will operate on any Tube li
+ nes during Friday night
+DTSTART;TZID=Europe/London:20270102T003000
+DTEND;TZID=Europe/London:20270102T053000
+DTSTAMP:20261214T000000Z
+UID:6f80477d5d4e499cb4bd@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNo Night
+  Tube service will operate on any Tube lines during Friday night\nDates as
+  listed by TfL: Friday 1 January to Saturday 2 January 2027\n\nTfL live st
+ atus (Part Closure\, checked 15 December 2026): PICCADILLY LINE: Boxing Da
+ y\, 26 December to Sunday 3 January\, no service between Rayners Lane and 
+ Uxbridge. Please use METROPOLITAN LINE services instead.\n\nSource: TfL pl
+ anned track closures\, correct at Monday 14 December 2026. https://tfl.gov
+ .uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08
+ a097b8f&type=document\nPlans can change. Check before you travel: https://
+ tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffici
+ al calendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:📢 Piccadilly: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270104T120000
 DTEND;TZID=Europe/London:20270105T115900
