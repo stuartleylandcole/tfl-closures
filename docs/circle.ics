@@ -31,30 +31,10 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:🚧 Circle: Hammersmith to Tower Hill\; Edgware Road to High Stre
- et Kensington
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-DTSTAMP:20261116T000000Z
-UID:5623c0ec8fe42f06ead8@tfl-closures
-CATEGORIES:Part of the line closed
-DESCRIPTION:🚧 Part of the line closed\n\nHammersmith to Tower Hill\nEdg
- ware Road to High Street Kensington\nDates as listed by TfL: Saturday 28 N
- ovember to Sunday 29 November 2026\n\nSource: TfL planned track closures\,
-  correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/plann
- edtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document
- \nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-o
- verground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not pro
- duced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:📢 Circle: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261218T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:86bbfab3cc7f298a1d39@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -63,7 +43,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -75,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Circle: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261219T120000
 DTEND;TZID=Europe/London:20261220T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:8706c367550a316c1762@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -84,7 +64,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -96,16 +76,16 @@ BEGIN:VEVENT
 SUMMARY:⚠️ Circle: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:59503cadcd9aa6a76070@tfl-closures
 CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 14 December 2026. It may have been cancelled or not yet added\, so chec
+ of 15 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -118,16 +98,16 @@ BEGIN:VEVENT
 SUMMARY:⛔ Circle: No service on Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:d111721548f2f4e5ea62@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 14 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 15 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
  or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
- 6 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
+ 4 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
  id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. C
  heck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPo
  wered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by 
@@ -140,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Circle: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270104T120000
 DTEND;TZID=Europe/London:20270105T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6db3c2484bd2f6ed2f83@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -149,7 +129,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 14 December 2026.\n\nPlans can change. Check before yo
+  Service)\, checked 15 December 2026.\n\nPlans can change. Check before yo
  u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
  pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
  London.
@@ -161,7 +141,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Circle: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270106T120000
 DTEND;TZID=Europe/London:20270107T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:b8931369d791c368b5eb@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -170,7 +150,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -182,14 +162,14 @@ BEGIN:VEVENT
 SUMMARY:🚧 Circle: Edgware Road to Aldgate\, via Victoria
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:51343ff1d44db2c67b89@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nEdgware Road to Aldgate\, via 
  Victoria\nDates as listed by TfL: Saturday 6 February to Sunday 7 February
   2027\n\n⚠️ TfL's PDF says 'Sunday 6 February'\, but 6 February 2027 i
  s a Saturday. Assumed Saturday 6 February.\n\nSource: TfL planned track cl
- osures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/docume
+ osures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/docume
  nt/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=d
  ocument\nPlans can change. Check before you travel: https://tfl.gov.uk/tub
  e-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, 
@@ -203,13 +183,13 @@ SUMMARY:🚧 Circle: Hammersmith to Tower Hill\; Edgware Road to High Stre
  et Kensington
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:71b9e25ea48f241cd980@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHammersmith to Tower Hill\nEdg
  ware Road to High Street Kensington\nDates as listed by TfL: Saturday 13 M
  arch to Sunday 14 March 2027\n\nSource: TfL planned track closures\, corre
- ct at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrac
+ ct at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrac
  kclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans
   can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgrou
  nd/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced o
@@ -219,15 +199,33 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:⛔ Circle: No service on the entire line until 10:30
+DTSTART;TZID=Europe/London:20270403T043000
+DTEND;TZID=Europe/London:20270403T103000
+DTSTAMP:20261214T000000Z
+UID:59768b4fa9958fc647cd@tfl-closures
+CATEGORIES:Whole line closed
+DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line until 1
+ 0:30\nDates as listed by TfL: Saturday 3 April 2027\n\nSource: TfL planned
+  track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/a
+ pi/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b
+ 8f&type=document\nPlans can change. Check before you travel: https://tfl.g
+ ov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial ca
+ lendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🚧 Circle: Edgware Road to Tower Hill via Victoria
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270419
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6e2bb1a88803accd1549@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nEdgware Road to Tower Hill via
   Victoria\nDates as listed by TfL: Saturday 17 April to Sunday 18 April 20
- 27\n\nSource: TfL planned track closures\, correct at Monday 16 November 2
+ 27\n\nSource: TfL planned track closures\, correct at Monday 14 December 2
  026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-
  e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before 
  you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL

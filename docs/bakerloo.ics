@@ -31,28 +31,10 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:🚧 Bakerloo: Queen's Park to Harrow & Wealdstone
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DTSTAMP:20261116T000000Z
-UID:ea4839fd2a027c61db75@tfl-closures
-CATEGORIES:Part of the line closed
-DESCRIPTION:🚧 Part of the line closed\n\nQueen's Park to Harrow & Weald
- stone\nDates as listed by TfL: Sunday 6 December 2026\n\nSource: TfL plann
- ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
- /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
- 7b8f&type=document\nPlans can change. Check before you travel: https://tfl
- .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
- calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:📢 Bakerloo: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261218T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:b085a9474ec70665a764@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -61,7 +43,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -73,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Bakerloo: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261219T120000
 DTEND;TZID=Europe/London:20261220T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:77993bf24b02831ad285@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -82,7 +64,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -94,16 +76,16 @@ BEGIN:VEVENT
 SUMMARY:⚠️ Bakerloo: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:24b2601c0b5631ab5f63@tfl-closures
 CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 14 December 2026. It may have been cancelled or not yet added\, so chec
+ of 15 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -116,16 +98,16 @@ BEGIN:VEVENT
 SUMMARY:⛔ Bakerloo: No service on Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:7608fa7a3db4ea6b8161@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 14 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 15 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
  or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
- 6 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
+ 4 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
  id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. C
  heck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPo
  wered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by 
@@ -138,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Bakerloo: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270104T120000
 DTEND;TZID=Europe/London:20270105T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:7f9a96115ac24f89295b@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -147,7 +129,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 14 December 2026.\n\nPlans can change. Check before yo
+  Service)\, checked 15 December 2026.\n\nPlans can change. Check before yo
  u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
  pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
  London.
@@ -159,7 +141,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Bakerloo: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270106T120000
 DTEND;TZID=Europe/London:20270107T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:03f295d77de330e31d1f@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -168,7 +150,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -180,19 +162,19 @@ BEGIN:VEVENT
 SUMMARY:🚧 Bakerloo: Queen's Park to Harrow & Wealdstone
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:a952d8aa25369ee40a29@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nQueen's Park to Harrow & Weald
  stone\nDates as listed by TfL: Saturday 23 January to Sunday 24 January 20
- 27\n\nTfL live status (Part Closure\, checked 14 December 2026): BAKERLOO 
+ 27\n\nTfL live status (Part Closure\, checked 15 December 2026): BAKERLOO 
  LINE: Saturday 23 and Sunday 24 January\, no service between Queens Park a
  nd Harrow & Wealdstone. There will also be no LIONESS LINE service between
   Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue
   to serve Euston\, Harrow & Wealdstone\, Bushey and Watford Junction and S
  OUTHERN trains continue to serve Wembley Central\, Harrow & Wealdstone and
   Watford Junction. Special bus service 718 operates.\n\nSource: TfL planne
- d track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/
+ d track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/
  api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097
  b8f&type=document\nPlans can change. Check before you travel: https://tfl.
  gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial c
@@ -205,12 +187,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Bakerloo: Stonebridge Park to Harrow & Wealdstone
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270330
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:e534d271dbbebb727a77@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nStonebridge Park to Harrow & W
  ealdstone\nDates as listed by TfL: Friday 26 March to Monday 29 March 2027
- \n\nSource: TfL planned track closures\, correct at Monday 16 November 202
+ \n\nSource: TfL planned track closures\, correct at Monday 14 December 202
  6. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e7
  61-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before yo
  u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
@@ -224,17 +206,36 @@ BEGIN:VEVENT
 SUMMARY:🚧 Bakerloo: Stonebridge Park to Harrow & Wealdstone
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270504
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:2f370a6d17b545a297bf@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nStonebridge Park to Harrow & W
  ealdstone\nDates as listed by TfL: Saturday 1 May to Monday 3 May 2027\n\n
- Source: TfL planned track closures\, correct at Monday 16 November 2026. h
+ Source: TfL planned track closures\, correct at Monday 14 December 2026. h
  ttps://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-4
  7b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before you tr
  avel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open 
  Data\nUnofficial calendar\, not produced or endorsed by Transport for Lond
  on.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚧 Bakerloo: Queen's Park to Harrow & Wealdstone
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+DTSTAMP:20261214T000000Z
+UID:aecd640fba54063bcef1@tfl-closures
+CATEGORIES:Part of the line closed
+DESCRIPTION:🚧 Part of the line closed\n\nQueen's Park to Harrow & Weald
+ stone\nDates as listed by TfL: Saturday 5 June to Sunday 6 June 2027\n\nSo
+ urce: TfL planned track closures\, correct at Monday 14 December 2026. htt
+ ps://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b
+ 3-a43b-3de08a097b8f&type=document\nPlans can change. Check before you trav
+ el: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Da
+ ta\nUnofficial calendar\, not produced or endorsed by Transport for London
+ .
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

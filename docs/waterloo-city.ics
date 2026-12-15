@@ -34,7 +34,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Waterloo & City: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261218T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:0ba2210e4401c62eef1c@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -43,7 +43,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -55,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Waterloo & City: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261219T120000
 DTEND;TZID=Europe/London:20261220T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:7317c0793936731efda5@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -64,7 +64,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -76,16 +76,16 @@ BEGIN:VEVENT
 SUMMARY:⚠️ Waterloo & City: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:5b574693fbf1f2ec1e1b@tfl-closures
 CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 14 December 2026. It may have been cancelled or not yet added\, so chec
+ of 15 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -98,21 +98,21 @@ BEGIN:VEVENT
 SUMMARY:⛔ Waterloo & City: No service on Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:b01fe42e4172122e24d7@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 14 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 15 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
- or Boxing Day.\nTfL live status (Planned Closure\, checked 14 December 202
+ or Boxing Day.\nTfL live status (Planned Closure\, checked 15 December 202
  6): Waterloo & City line: service operates 0600 until 0030\, Monday to Fri
  day only. There is no service on Saturdays\, Sundays and on bank/public ho
  lidays. Services finish at around 2320 Christmas Eve. The line does not ru
  n from Christmas Day\, 25 December to Monday 28 December\, or on New Years
   Eve and New Years Day.\n\nSource: TfL planned track closures\, correct at
-  Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclos
+  Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclos
  ures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
@@ -126,14 +126,14 @@ SUMMARY:📢 Waterloo & City: Boxing Day\, 26 December\, Sunday 27 and Mon
  day 28 December\, no service on the line
 DTSTART;TZID=Europe/London:20261226T043000
 DTEND;TZID=Europe/London:20261229T012900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:0726746b116c63da470c@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWATERLOO & CITY LINE: Boxing Day\, 26 December\, Sunday 27 and 
  Monday 28 December\, no service on the line.\n\nFrom TfL's live status (Pl
- anned Closure)\, checked 14 December 2026.\n\nPlans can change. Check befo
+ anned Closure)\, checked 15 December 2026.\n\nPlans can change. Check befo
  re you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by 
  TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transport
   for London.
@@ -146,14 +146,14 @@ SUMMARY:📢 Waterloo & City: Thursday 31 December to Sunday 3 January\, n
  o service on the line
 DTSTART;TZID=Europe/London:20261231T043000
 DTEND;TZID=Europe/London:20270104T012900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:f908de0f40ae90fd6085@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January
  \, no service on the line.\n\nFrom TfL's live status (Planned Closure)\, c
- hecked 14 December 2026.\n\nPlans can change. Check before you travel: htt
+ hecked 15 December 2026.\n\nPlans can change. Check before you travel: htt
  ps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUno
  fficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -164,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Waterloo & City: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270104T120000
 DTEND;TZID=Europe/London:20270105T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:284d303633e1e38d4bd1@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -173,7 +173,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 14 December 2026.\n\nPlans can change. Check before yo
+  Service)\, checked 15 December 2026.\n\nPlans can change. Check before yo
  u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
  pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
  London.
@@ -185,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Waterloo & City: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270106T120000
 DTEND;TZID=Europe/London:20270107T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:88cde388513203e58879@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -194,7 +194,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.

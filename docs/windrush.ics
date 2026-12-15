@@ -31,202 +31,19 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:🚧 Windrush line: Highbury & Islington to Clapham Junction\, New
-  Cross and New Cross Gate\, including during Saturday Night Overground ser
- vice
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-DTSTAMP:20261116T000000Z
-UID:3984c623c9190478bb8c@tfl-closures
-CATEGORIES:Part of the line closed
-DESCRIPTION:🚧 Part of the line closed\n\nHighbury & Islington to Clapha
- m Junction\, New Cross and New Cross Gate\, including during Saturday Nigh
- t Overground service\nDates as listed by TfL: Saturday 28 November to Sund
- ay 29 November 2026\n\nSource: TfL planned track closures\, correct at Mon
- day 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
- .pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can chan
- ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
- /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
- d by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🌙 Windrush line: Highbury & Islington to New Cross Gate\, durin
- g Night Overground hours only
-DTSTART;TZID=Europe/London:20261205T003000
-DTEND;TZID=Europe/London:20261205T053000
-DTSTAMP:20261116T000000Z
-UID:0217195f3b612c8a7946@tfl-closures
-CATEGORIES:Closure in the late evening or overnight only
-DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
-  & Islington to New Cross Gate\, during Night Overground hours only\nDates
-  as listed by TfL: Friday 4 December to Saturday 5 December 2026\n\nSource
- : TfL planned track closures\, correct at Monday 16 November 2026. https:/
- /tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a4
- 3b-3de08a097b8f&type=document\nPlans can change. Check before you travel: 
- https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\n
- Unofficial calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🚧 Windrush line: Highbury & Islington to Clapham Junction\, New
-  Cross and New Cross Gate\, including during Saturday Night Overground ser
- vice
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-DTSTAMP:20261116T000000Z
-UID:df20bc72bf1526f70f5b@tfl-closures
-CATEGORIES:Part of the line closed
-DESCRIPTION:🚧 Part of the line closed\n\nHighbury & Islington to Clapha
- m Junction\, New Cross and New Cross Gate\, including during Saturday Nigh
- t Overground service\nDates as listed by TfL: Saturday 5 December to Sunda
- y 6 December 2026\n\nSource: TfL planned track closures\, correct at Monda
- y 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.p
- df?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change
- . Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status/
- \nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorsed
-  by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
- don\, after 23:30
-DTSTART;TZID=Europe/London:20261207T233000
-DTEND;TZID=Europe/London:20261208T013000
-DTSTAMP:20261116T000000Z
-UID:b909c6a44b0890d103b4@tfl-closures
-CATEGORIES:Closure in the late evening or overnight only
-DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
- s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
- y TfL: Monday 7 December to Thursday 10 December 2026\n\nSource: TfL plann
- ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
- /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
- 7b8f&type=document\nPlans can change. Check before you travel: https://tfl
- .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
- calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
- don\, after 23:30
-DTSTART;TZID=Europe/London:20261208T233000
-DTEND;TZID=Europe/London:20261209T013000
-DTSTAMP:20261116T000000Z
-UID:e51c46eeb30cdf61c454@tfl-closures
-CATEGORIES:Closure in the late evening or overnight only
-DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
- s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
- y TfL: Monday 7 December to Thursday 10 December 2026\n\nSource: TfL plann
- ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
- /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
- 7b8f&type=document\nPlans can change. Check before you travel: https://tfl
- .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
- calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
- don\, after 23:30
-DTSTART;TZID=Europe/London:20261209T233000
-DTEND;TZID=Europe/London:20261210T013000
-DTSTAMP:20261116T000000Z
-UID:971711bc1400c1f7c1a6@tfl-closures
-CATEGORIES:Closure in the late evening or overnight only
-DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
- s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
- y TfL: Monday 7 December to Thursday 10 December 2026\n\nSource: TfL plann
- ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
- /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
- 7b8f&type=document\nPlans can change. Check before you travel: https://tfl
- .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
- calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
- don\, after 23:30
-DTSTART;TZID=Europe/London:20261210T233000
-DTEND;TZID=Europe/London:20261211T013000
-DTSTAMP:20261116T000000Z
-UID:70bbd5366a6c5986e1da@tfl-closures
-CATEGORIES:Closure in the late evening or overnight only
-DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
- s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
- y TfL: Monday 7 December to Thursday 10 December 2026\n\nSource: TfL plann
- ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
- /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
- 7b8f&type=document\nPlans can change. Check before you travel: https://tfl
- .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
- calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🌙 Windrush line: Surrey Quays to New Cross\, after 22:00
-DTSTART;TZID=Europe/London:20261213T220000
-DTEND;TZID=Europe/London:20261214T013000
-DTSTAMP:20261116T000000Z
-UID:8acf0d0993d4e441bf4c@tfl-closures
-CATEGORIES:Closure in the late evening or overnight only
-DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
- uays to New Cross\, after 22:00\nDates as listed by TfL: Sunday 13 Decembe
- r 2026\n\nSource: TfL planned track closures\, correct at Monday 16 Novemb
- er 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc9
- 8cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check bef
- ore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by
-  TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transpor
- t for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🌙 Windrush line: Highbury & Islington to Dalston Junction\, aft
- er 22:15
-DTSTART;TZID=Europe/London:20261213T221500
-DTEND;TZID=Europe/London:20261214T013000
-DTSTAMP:20261116T000000Z
-UID:4d6a2ad477930d9098a9@tfl-closures
-CATEGORIES:Closure in the late evening or overnight only
-DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
-  & Islington to Dalston Junction\, after 22:15\nDates as listed by TfL: Su
- nday 13 December 2026\n\nSource: TfL planned track closures\, correct at M
- onday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosur
- es.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can ch
- ange. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/stat
- us/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endor
- sed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚠️ Windrush line: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:29f7c67b81c1bf9f7c50@tfl-closures
 CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 14 December 2026. It may have been cancelled or not yet added\, so chec
+ of 15 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -239,15 +56,15 @@ BEGIN:VEVENT
 SUMMARY:⛔ Windrush line: No service on Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:9a9a76d37a7e5d0307d1@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 14 December 2026): WINDRUSH LINE: Christmas Day\, 25 December
+ e\, checked 15 December 2026): WINDRUSH LINE: Christmas Day\, 25 December
  \, no service throughout the line. Services resume on Boxing Day morning t
  o a revised Sunday timetable.\n\nSource: TfL planned track closures\, corr
- ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
  ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
  s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
  und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
@@ -261,17 +78,17 @@ SUMMARY:🚧 Windrush line: Surrey Quays to New Cross and Clapham Junction
  \; Sydenham to Crystal Palace
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:ac9deaa76f662c9e88d2@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to New Cross and 
  Clapham Junction\nSydenham to Crystal Palace\nDates as listed by TfL: Satu
- rday 26 December 2026\n\nTfL live status (Part Closure\, checked 14 Decemb
+ rday 26 December 2026\n\nTfL live status (Part Closure\, checked 15 Decemb
  er 2026): WINDRUSH LINE: Boxing Day\, 26 December\, no service between Sur
  rey Quays and Battersea Park / Clapham Junction / New Cross.\nTfL live sta
- tus (Part Closure\, checked 14 December 2026): WINDRUSH LINE: Boxing Day\,
+ tus (Part Closure\, checked 15 December 2026): WINDRUSH LINE: Boxing Day\,
   26 December\, no service between Sydenham and Crystal Palace.\n\nSource: 
- TfL planned track closures\, correct at Monday 16 November 2026. https://t
+ TfL planned track closures\, correct at Monday 14 December 2026. https://t
  fl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b
  -3de08a097b8f&type=document\nPlans can change. Check before you travel: ht
  tps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUn
@@ -285,7 +102,7 @@ SUMMARY:📢 Windrush line: Sunday 27 December\, no service between Surrey
   Quays and New Cross
 DTSTART;TZID=Europe/London:20261227T043000
 DTEND;TZID=Europe/London:20261228T012900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:cc94745c9264a4c720e0@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -293,7 +110,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWINDRUSH LINE: Sunday 27 December\, no service between Surrey Q
  uays and New Cross. Customers should use Windrush Line services to New Cro
  ss Gate and then walk or use local bus routes 53\, 177 or 453.\n\nFrom TfL
- 's live status (Part Closure)\, checked 14 December 2026.\n\nPlans can cha
+ 's live status (Part Closure)\, checked 15 December 2026.\n\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
  ed by Transport for London.
@@ -306,7 +123,7 @@ SUMMARY:📢 Windrush line: From 2045 Thursday 31 December until 1030 New
  Years Day 1 January\, no service between…
 DTSTART;TZID=Europe/London:20261231T204500
 DTEND;TZID=Europe/London:20270101T103000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:d212f76014314c435373@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -315,7 +132,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  ars Day 1 January\, no service between Surrey Quays and New Cross. Custome
  rs should use Windrush Line services to New Cross Gate and then walk or us
  e local bus routes 53\, 177 or 453.\n\nFrom TfL's live status (Part Closur
- e)\, checked 14 December 2026.\n\nPlans can change. Check before you trave
+ e)\, checked 15 December 2026.\n\nPlans can change. Check before you trave
  l: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Dat
  a\nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -326,15 +143,15 @@ BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Sydenham to Crystal Palace
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:85be7758c55088b735c2@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSydenham to Crystal Palace\nDa
  tes as listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Clos
- ure\, checked 14 December 2026): WINDRUSH LINE: Sunday 10 January\, no ser
+ ure\, checked 15 December 2026): WINDRUSH LINE: Sunday 10 January\, no ser
  vice between Sydenham and Crystal Palace. Please use London Buses connecti
  ons between Anerley and Crystal Palace.\n\nSource: TfL planned track closu
- res\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/
+ res\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/
  plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=docu
  ment\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-d
  lr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not
@@ -348,13 +165,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:00
 DTSTART;TZID=Europe/London:20270118T230000
 DTEND;TZID=Europe/London:20270119T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:16393088bcbbfee9915a@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
  y TfL: Monday 18 January to Wednesday 20 January 2027\n\nTfL live status (
- Part Closure\, checked 14 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
+ Part Closure\, checked 15 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
  ay 19 and Wednesday 20 January\, after 2330 each evening\, no service betw
  een New Cross Gate and West Croydon / Crystal Palace. Rail replacement bus
  es will run as follows: The bus for Crystal Palace will depart London Brid
@@ -368,7 +185,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  reasonable route. The 2232 and 2247 trains from Highbury & Islington to We
  st Croydon will both divert to Crystal Palace. The 2338 train from Dalston
   Junction to New Cross Gate will not run\n\nSource: TfL planned track clos
- ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
+ ures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document
  /plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=doc
  ument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-
  dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, no
@@ -382,13 +199,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:00
 DTSTART;TZID=Europe/London:20270119T230000
 DTEND;TZID=Europe/London:20270120T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:f7dfa85ed5e0fa478264@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
  y TfL: Monday 18 January to Wednesday 20 January 2027\n\nTfL live status (
- Part Closure\, checked 14 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
+ Part Closure\, checked 15 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
  ay 19 and Wednesday 20 January\, after 2330 each evening\, no service betw
  een New Cross Gate and West Croydon / Crystal Palace. Rail replacement bus
  es will run as follows: The bus for Crystal Palace will depart London Brid
@@ -402,7 +219,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  reasonable route. The 2232 and 2247 trains from Highbury & Islington to We
  st Croydon will both divert to Crystal Palace. The 2338 train from Dalston
   Junction to New Cross Gate will not run\n\nSource: TfL planned track clos
- ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
+ ures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document
  /plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=doc
  ument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-
  dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, no
@@ -416,13 +233,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:00
 DTSTART;TZID=Europe/London:20270120T230000
 DTEND;TZID=Europe/London:20270121T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:87ccb1c8dac2b2981380@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
  y TfL: Monday 18 January to Wednesday 20 January 2027\n\nTfL live status (
- Part Closure\, checked 14 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
+ Part Closure\, checked 15 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
  ay 19 and Wednesday 20 January\, after 2330 each evening\, no service betw
  een New Cross Gate and West Croydon / Crystal Palace. Rail replacement bus
  es will run as follows: The bus for Crystal Palace will depart London Brid
@@ -436,7 +253,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  reasonable route. The 2232 and 2247 trains from Highbury & Islington to We
  st Croydon will both divert to Crystal Palace. The 2338 train from Dalston
   Junction to New Cross Gate will not run\n\nSource: TfL planned track clos
- ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
+ ures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document
  /plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=doc
  ument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-
  dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, no
@@ -449,12 +266,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Wandsworth Road to Clapham Junction
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:d7251cfa93b99d986f9f@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWandsworth Road to Clapham Jun
  ction\nDates as listed by TfL: Sunday 31 January 2027\n\nSource: TfL plann
- ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
+ ed track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk
  /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
  7b8f&type=document\nPlans can change. Check before you travel: https://tfl
  .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
@@ -467,12 +284,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Sydenham to West Croydon\, until 08:00
 DTSTART;TZID=Europe/London:20270207T043000
 DTEND;TZID=Europe/London:20270207T080000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:488961a6d4e6a033219c@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSydenham to West Croydon\, unt
  il 08:00\nDates as listed by TfL: Sunday 7 February 2027\n\nSource: TfL pl
- anned track closures\, correct at Monday 16 November 2026. https://tfl.gov
+ anned track closures\, correct at Monday 14 December 2026. https://tfl.gov
  .uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08
  a097b8f&type=document\nPlans can change. Check before you travel: https://
  tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffici
@@ -485,12 +302,12 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Surrey Quays to New Cross\, after 22:00
 DTSTART;TZID=Europe/London:20270207T220000
 DTEND;TZID=Europe/London:20270208T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6e9dc502d45d2e38e1aa@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
  uays to New Cross\, after 22:00\nDates as listed by TfL: Sunday 7 February
-  2027\n\nSource: TfL planned track closures\, correct at Monday 16 Novembe
+  2027\n\nSource: TfL planned track closures\, correct at Monday 14 Decembe
  r 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98
  cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check befo
  re you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by 
@@ -505,13 +322,13 @@ SUMMARY:🌙 Windrush line: Highbury & Islington to Dalston Junction\, aft
  er 22:15
 DTSTART;TZID=Europe/London:20270207T221500
 DTEND;TZID=Europe/London:20270208T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:ef2d16dc1cb27e921197@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
   & Islington to Dalston Junction\, after 22:15\nDates as listed by TfL: Su
  nday 7 February 2027\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -524,12 +341,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Surrey Quays to Clapham Junction
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:bf2c9f0528c743ebb69b@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to Clapham Juncti
  on\nDates as listed by TfL: Saturday 13 February 2027\n\nSource: TfL plann
- ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
+ ed track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk
  /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
  7b8f&type=document\nPlans can change. Check before you travel: https://tfl
  .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
@@ -542,13 +359,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Sydenham to West Croydon after 22:15
 DTSTART;TZID=Europe/London:20270222T221500
 DTEND;TZID=Europe/London:20270223T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:9d57f162c8bfbbd812a3@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSydenham
   to West Croydon after 22:15\nDates as listed by TfL: Monday 22 February t
  o Thursday 25 February 2027\n\nSource: TfL planned track closures\, correc
- t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
+ t at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrack
  closures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans 
  can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
  d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
@@ -561,13 +378,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Sydenham to West Croydon after 22:15
 DTSTART;TZID=Europe/London:20270223T221500
 DTEND;TZID=Europe/London:20270224T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:5623f562bd244db1398f@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSydenham
   to West Croydon after 22:15\nDates as listed by TfL: Monday 22 February t
  o Thursday 25 February 2027\n\nSource: TfL planned track closures\, correc
- t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
+ t at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrack
  closures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans 
  can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
  d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
@@ -580,13 +397,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Sydenham to West Croydon after 22:15
 DTSTART;TZID=Europe/London:20270224T221500
 DTEND;TZID=Europe/London:20270225T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:f00b12bb416021b2d767@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSydenham
   to West Croydon after 22:15\nDates as listed by TfL: Monday 22 February t
  o Thursday 25 February 2027\n\nSource: TfL planned track closures\, correc
- t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
+ t at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrack
  closures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans 
  can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
  d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
@@ -599,13 +416,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Sydenham to West Croydon after 22:15
 DTSTART;TZID=Europe/London:20270225T221500
 DTEND;TZID=Europe/London:20270226T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:5918e59e15d8ada3a9cb@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSydenham
   to West Croydon after 22:15\nDates as listed by TfL: Monday 22 February t
  o Thursday 25 February 2027\n\nSource: TfL planned track closures\, correc
- t at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrack
+ t at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrack
  closures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans 
  can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
  d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
@@ -619,13 +436,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:30
 DTSTART;TZID=Europe/London:20270301T233000
 DTEND;TZID=Europe/London:20270302T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:286b235f505f1c47a8a9@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 1 March to Thursday 4 March 2027\n\nSource: TfL planned trac
- k closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/do
+ k closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/do
  cument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&ty
  pe=document\nPlans can change. Check before you travel: https://tfl.gov.uk
  /tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calenda
@@ -639,13 +456,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:30
 DTSTART;TZID=Europe/London:20270302T233000
 DTEND;TZID=Europe/London:20270303T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:f405df49abc57742f242@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 1 March to Thursday 4 March 2027\n\nSource: TfL planned trac
- k closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/do
+ k closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/do
  cument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&ty
  pe=document\nPlans can change. Check before you travel: https://tfl.gov.uk
  /tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calenda
@@ -659,13 +476,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:30
 DTSTART;TZID=Europe/London:20270303T233000
 DTEND;TZID=Europe/London:20270304T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:808f52b8137d0e36b398@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 1 March to Thursday 4 March 2027\n\nSource: TfL planned trac
- k closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/do
+ k closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/do
  cument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&ty
  pe=document\nPlans can change. Check before you travel: https://tfl.gov.uk
  /tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calenda
@@ -679,13 +496,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:30
 DTSTART;TZID=Europe/London:20270304T233000
 DTEND;TZID=Europe/London:20270305T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:cff5cb49c5e8291faf22@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 1 March to Thursday 4 March 2027\n\nSource: TfL planned trac
- k closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/do
+ k closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/do
  cument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&ty
  pe=document\nPlans can change. Check before you travel: https://tfl.gov.uk
  /tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calenda
@@ -698,12 +515,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Surrey Quays to Clapham Junction
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:798f26ada8a3fabfad94@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to Clapham Juncti
  on\nDates as listed by TfL: Sunday 7 March 2027\n\nSource: TfL planned tra
- ck closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/d
+ ck closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/d
  ocument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&t
  ype=document\nPlans can change. Check before you travel: https://tfl.gov.u
  k/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calend
@@ -716,12 +533,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Wandsworth Road to Clapham Junction
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:37d1a7ea17f2b8f52085@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWandsworth Road to Clapham Jun
  ction\nDates as listed by TfL: Sunday 21 March 2027\n\nSource: TfL planned
-  track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/a
+  track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/a
  pi/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b
  8f&type=document\nPlans can change. Check before you travel: https://tfl.g
  ov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial ca
@@ -734,13 +551,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Surrey Quays to Clapham Junction\, after 23:15
 DTSTART;TZID=Europe/London:20270322T231500
 DTEND;TZID=Europe/London:20270323T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:94dddb8282d16c652f0f@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
  uays to Clapham Junction\, after 23:15\nDates as listed by TfL: Monday 22 
  March to Thursday 25 March 2027\n\nSource: TfL planned track closures\, co
- rrect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedt
+ rrect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedt
  rackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPl
  ans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overg
  round/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produce
@@ -753,13 +570,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Surrey Quays to Clapham Junction\, after 23:15
 DTSTART;TZID=Europe/London:20270323T231500
 DTEND;TZID=Europe/London:20270324T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:492c782ceab9446b1ddb@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
  uays to Clapham Junction\, after 23:15\nDates as listed by TfL: Monday 22 
  March to Thursday 25 March 2027\n\nSource: TfL planned track closures\, co
- rrect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedt
+ rrect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedt
  rackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPl
  ans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overg
  round/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produce
@@ -772,13 +589,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Surrey Quays to Clapham Junction\, after 23:15
 DTSTART;TZID=Europe/London:20270324T231500
 DTEND;TZID=Europe/London:20270325T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:9cf23f6df488f2f31c6b@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
  uays to Clapham Junction\, after 23:15\nDates as listed by TfL: Monday 22 
  March to Thursday 25 March 2027\n\nSource: TfL planned track closures\, co
- rrect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedt
+ rrect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedt
  rackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPl
  ans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overg
  round/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produce
@@ -791,13 +608,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Surrey Quays to Clapham Junction\, after 23:15
 DTSTART;TZID=Europe/London:20270325T231500
 DTEND;TZID=Europe/London:20270326T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:c5c20203d4291f5a4aa8@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
  uays to Clapham Junction\, after 23:15\nDates as listed by TfL: Monday 22 
  March to Thursday 25 March 2027\n\nSource: TfL planned track closures\, co
- rrect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedt
+ rrect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedt
  rackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPl
  ans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overg
  round/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produce
@@ -811,12 +628,12 @@ SUMMARY:🚧 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:78c1d34d2e02b46d21ab@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nNew Cross Gate to Crystal Pala
  ce and West Croydon\nDates as listed by TfL: Sunday 28 March 2027\n\nSourc
- e: TfL planned track closures\, correct at Monday 16 November 2026. https:
+ e: TfL planned track closures\, correct at Monday 14 December 2026. https:
  //tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a
  43b-3de08a097b8f&type=document\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
@@ -829,12 +646,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Surrey Quays to Clapham Junction
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:a7a0f23a2fe995b97927@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to Clapham Juncti
  on\nDates as listed by TfL: Sunday 4 April 2027\n\nSource: TfL planned tra
- ck closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/d
+ ck closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/d
  ocument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&t
  ype=document\nPlans can change. Check before you travel: https://tfl.gov.u
  k/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calend
@@ -848,13 +665,13 @@ SUMMARY:🌙 Windrush line: Highbury & Islington to Dalston Junction\, aft
  er 22:15
 DTSTART;TZID=Europe/London:20270404T221500
 DTEND;TZID=Europe/London:20270405T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:3c25ad881221a17f709c@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
   & Islington to Dalston Junction\, after 22:15\nDates as listed by TfL: Su
  nday 4 April 2027\n\nSource: TfL planned track closures\, correct at Monda
- y 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.p
+ y 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.p
  df?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change
  . Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status/
  \nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorsed
@@ -868,13 +685,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:30
 DTSTART;TZID=Europe/London:20270412T233000
 DTEND;TZID=Europe/London:20270413T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:302e3d609014d226ac91@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 12 April to Thursday 15 April 2027\n\nSource: TfL planned tr
- ack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/
+ ack closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/
  document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&
  type=document\nPlans can change. Check before you travel: https://tfl.gov.
  uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calen
@@ -888,13 +705,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:30
 DTSTART;TZID=Europe/London:20270413T233000
 DTEND;TZID=Europe/London:20270414T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:77d495bdd1b2f026c846@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 12 April to Thursday 15 April 2027\n\nSource: TfL planned tr
- ack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/
+ ack closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/
  document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&
  type=document\nPlans can change. Check before you travel: https://tfl.gov.
  uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calen
@@ -908,13 +725,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:30
 DTSTART;TZID=Europe/London:20270414T233000
 DTEND;TZID=Europe/London:20270415T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:2cf34670cfd1b7b79030@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 12 April to Thursday 15 April 2027\n\nSource: TfL planned tr
- ack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/
+ ack closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/
  document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&
  type=document\nPlans can change. Check before you travel: https://tfl.gov.
  uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calen
@@ -928,13 +745,13 @@ SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
  don\, after 23:30
 DTSTART;TZID=Europe/London:20270415T233000
 DTEND;TZID=Europe/London:20270416T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:9a14ae16e5acc7eb68a1@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:30\nDates as listed b
  y TfL: Monday 12 April to Thursday 15 April 2027\n\nSource: TfL planned tr
- ack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/
+ ack closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/
  document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&
  type=document\nPlans can change. Check before you travel: https://tfl.gov.
  uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calen
@@ -948,12 +765,12 @@ SUMMARY:🚧 Windrush line: Surrey Quays to Crystal Palace and West Croydo
  n
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270510
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:9bdc1893e7deb336bd1e@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to Crystal Palace
   and West Croydon\nDates as listed by TfL: Saturday 8 May to Sunday 9 May 
- 2027\n\nSource: TfL planned track closures\, correct at Monday 16 November
+ 2027\n\nSource: TfL planned track closures\, correct at Monday 14 December
   2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98c
  f-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
@@ -967,13 +784,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: No Night Overground service on Saturday night
 DTSTART;TZID=Europe/London:20270509T003000
 DTEND;TZID=Europe/London:20270509T053000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:ec9fa13c96eb0fd5bcc8@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNo Night
   Overground service on Saturday night\nDates as listed by TfL: Saturday 8 
  May to Sunday 9 May 2027\n\nSource: TfL planned track closures\, correct a
- t Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclo
+ t Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclo
  sures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can
   change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/s
  tatus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or en
@@ -986,12 +803,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Highbury & Islington to Dalston Junction
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:4943dee73fe0b0f57559@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHighbury & Islington to Dalsto
  n Junction\nDates as listed by TfL: Sunday 9 May 2027\n\nSource: TfL plann
- ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
+ ed track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk
  /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
  7b8f&type=document\nPlans can change. Check before you travel: https://tfl
  .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
@@ -1001,15 +818,36 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:⚠️ Windrush line: Canada Water station: Trains will not stop\,
+  including during Saturday Night Overground service
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+DTSTAMP:20261214T000000Z
+UID:f8ee1f5c916f6df1c4e7@tfl-closures
+CATEGORIES:Reduced service or trains not stopping at some stations
+DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
+ \n\nCanada Water station: Trains will not stop\, including during Saturday
+  Night Overground service\nDates as listed by TfL: Saturday 15 May to Sund
+ ay 16 May 2027\n\nSource: TfL planned track closures\, correct at Monday 1
+ 4 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
+ id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. C
+ heck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPo
+ wered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by 
+ Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Sydenham to West Croydon\, until 08:00
 DTSTART;TZID=Europe/London:20270516T043000
 DTEND;TZID=Europe/London:20270516T080000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:bf0a3357d7f0ee08cda7@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSydenham to West Croydon\, unt
  il 08:00\nDates as listed by TfL: Sunday 16 May 2027\n\nSource: TfL planne
- d track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/
+ d track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/
  api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097
  b8f&type=document\nPlans can change. Check before you travel: https://tfl.
  gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial c
@@ -1022,12 +860,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Wandsworth Road to Clapham Junction
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:7c84eacf79668db02d90@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWandsworth Road to Clapham Jun
  ction\nDates as listed by TfL: Sunday 16 May 2027\n\nSource: TfL planned t
- rack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api
+ rack closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api
  /document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f
  &type=document\nPlans can change. Check before you travel: https://tfl.gov
  .uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cale
@@ -1040,13 +878,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Sydenham to West Croydon\, after 22:15
 DTSTART;TZID=Europe/London:20270517T221500
 DTEND;TZID=Europe/London:20270518T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:c6139846aa725766b7a3@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSydenham
   to West Croydon\, after 22:15\nDates as listed by TfL: Monday 17 May to T
  hursday 20 May 2027\n\nSource: TfL planned track closures\, correct at Mon
- day 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
+ day 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
  .pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can chan
  ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
  /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
@@ -1059,13 +897,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Sydenham to West Croydon\, after 22:15
 DTSTART;TZID=Europe/London:20270518T221500
 DTEND;TZID=Europe/London:20270519T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:aab42622593b4a170bb7@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSydenham
   to West Croydon\, after 22:15\nDates as listed by TfL: Monday 17 May to T
  hursday 20 May 2027\n\nSource: TfL planned track closures\, correct at Mon
- day 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
+ day 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
  .pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can chan
  ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
  /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
@@ -1078,13 +916,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Sydenham to West Croydon\, after 22:15
 DTSTART;TZID=Europe/London:20270519T221500
 DTEND;TZID=Europe/London:20270520T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:793b0d156645798a0c9e@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSydenham
   to West Croydon\, after 22:15\nDates as listed by TfL: Monday 17 May to T
  hursday 20 May 2027\n\nSource: TfL planned track closures\, correct at Mon
- day 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
+ day 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
  .pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can chan
  ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
  /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
@@ -1097,13 +935,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Windrush line: Sydenham to West Croydon\, after 22:15
 DTSTART;TZID=Europe/London:20270520T221500
 DTEND;TZID=Europe/London:20270521T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:0217eabec4d8c4a7603e@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSydenham
   to West Croydon\, after 22:15\nDates as listed by TfL: Monday 17 May to T
  hursday 20 May 2027\n\nSource: TfL planned track closures\, correct at Mon
- day 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
+ day 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
  .pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can chan
  ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
  /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
@@ -1116,17 +954,227 @@ BEGIN:VEVENT
 SUMMARY:🚧 Windrush line: Wandsworth Road to Clapham Junction
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:7da73f3cccecd086a1a6@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWandsworth Road to Clapham Jun
  ction\nDates as listed by TfL: Saturday 22 May to Sunday 23 May 2027\n\nSo
- urce: TfL planned track closures\, correct at Monday 16 November 2026. htt
+ urce: TfL planned track closures\, correct at Monday 14 December 2026. htt
  ps://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b
  3-a43b-3de08a097b8f&type=document\nPlans can change. Check before you trav
  el: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Da
  ta\nUnofficial calendar\, not produced or endorsed by Transport for London
  .
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
+ don\, after 23:00
+DTSTART;TZID=Europe/London:20270524T230000
+DTEND;TZID=Europe/London:20270525T013000
+DTSTAMP:20261214T000000Z
+UID:16f8d9dbcd5d4e49c2bd@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
+ s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
+ y TfL: Monday 24 May to Thursday 27 May 2027\n\nSource: TfL planned track 
+ closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/docu
+ ment/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type
+ =document\nPlans can change. Check before you travel: https://tfl.gov.uk/t
+ ube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
+ \, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
+ don\, after 23:00
+DTSTART;TZID=Europe/London:20270525T230000
+DTEND;TZID=Europe/London:20270526T013000
+DTSTAMP:20261214T000000Z
+UID:bbd1eb3354c972377cfd@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
+ s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
+ y TfL: Monday 24 May to Thursday 27 May 2027\n\nSource: TfL planned track 
+ closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/docu
+ ment/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type
+ =document\nPlans can change. Check before you travel: https://tfl.gov.uk/t
+ ube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
+ \, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
+ don\, after 23:00
+DTSTART;TZID=Europe/London:20270526T230000
+DTEND;TZID=Europe/London:20270527T013000
+DTSTAMP:20261214T000000Z
+UID:5d37985839e0aec28b36@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
+ s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
+ y TfL: Monday 24 May to Thursday 27 May 2027\n\nSource: TfL planned track 
+ closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/docu
+ ment/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type
+ =document\nPlans can change. Check before you travel: https://tfl.gov.uk/t
+ ube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
+ \, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Windrush line: New Cross Gate to Crystal Palace and West Croy
+ don\, after 23:00
+DTSTART;TZID=Europe/London:20270527T230000
+DTEND;TZID=Europe/London:20270528T013000
+DTSTAMP:20261214T000000Z
+UID:311df50e8e1dd21aada3@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
+ s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
+ y TfL: Monday 24 May to Thursday 27 May 2027\n\nSource: TfL planned track 
+ closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/docu
+ ment/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type
+ =document\nPlans can change. Check before you travel: https://tfl.gov.uk/t
+ ube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
+ \, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚧 Windrush line: Surrey Quays to Clapham Junction
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+DTSTAMP:20261214T000000Z
+UID:6460ee2f2d2c51e85033@tfl-closures
+CATEGORIES:Part of the line closed
+DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to Clapham Juncti
+ on\nDates as listed by TfL: Sunday 30 May 2027\n\nSource: TfL planned trac
+ k closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/do
+ cument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&ty
+ pe=document\nPlans can change. Check before you travel: https://tfl.gov.uk
+ /tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calenda
+ r\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Windrush line: Highbury & Islington to Dalston Junction\, aft
+ er 22:15
+DTSTART;TZID=Europe/London:20270530T221500
+DTEND;TZID=Europe/London:20270531T013000
+DTSTAMP:20261214T000000Z
+UID:5368fac7fc76ff21e45b@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHighbury
+  & Islington to Dalston Junction\, after 22:15\nDates as listed by TfL: Su
+ nday 30 May 2027\n\nSource: TfL planned track closures\, correct at Monday
+  14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pd
+ f?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change.
+  Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\n
+ Powered by TfL Open Data\nUnofficial calendar\, not produced or endorsed b
+ y Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚧 Windrush line: Surrey Quays to Clapham Junction
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+DTSTAMP:20261214T000000Z
+UID:dbfd75c399975ec75ce7@tfl-closures
+CATEGORIES:Part of the line closed
+DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to Clapham Juncti
+ on\nDates as listed by TfL: Saturday 5 June to Sunday 6 June 2027\n\nSourc
+ e: TfL planned track closures\, correct at Monday 14 December 2026. https:
+ //tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a
+ 43b-3de08a097b8f&type=document\nPlans can change. Check before you travel:
+  https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
+ \nUnofficial calendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚧 Windrush line: Wandsworth Road to Clapham Junction
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+DTSTAMP:20261214T000000Z
+UID:dba4cd47bacd20bc6765@tfl-closures
+CATEGORIES:Part of the line closed
+DESCRIPTION:🚧 Part of the line closed\n\nWandsworth Road to Clapham Jun
+ ction\nDates as listed by TfL: Sunday 13 June 2027\n\nSource: TfL planned 
+ track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/ap
+ i/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8
+ f&type=document\nPlans can change. Check before you travel: https://tfl.go
+ v.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cal
+ endar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Windrush line: Surrey Quays to Clapham Junction after 23:15
+DTSTART;TZID=Europe/London:20270615T231500
+DTEND;TZID=Europe/London:20270616T013000
+DTSTAMP:20261214T000000Z
+UID:78d1e315777fd86eeac6@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
+ uays to Clapham Junction after 23:15\nDates as listed by TfL: Tuesday 15 J
+ une to Wednesday 16 June 2027\n\nSource: TfL planned track closures\, corr
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
+ ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
+ s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
+ und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
+ or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Windrush line: Surrey Quays to Clapham Junction after 23:15
+DTSTART;TZID=Europe/London:20270616T231500
+DTEND;TZID=Europe/London:20270617T013000
+DTSTAMP:20261214T000000Z
+UID:db63eb8c282d7f9c380e@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nSurrey Q
+ uays to Clapham Junction after 23:15\nDates as listed by TfL: Tuesday 15 J
+ une to Wednesday 16 June 2027\n\nSource: TfL planned track closures\, corr
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
+ ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
+ s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
+ und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
+ or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚧 Windrush line: Sydenham to Crystal Palace
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+DTSTAMP:20261214T000000Z
+UID:7465ae38322bb584aa0f@tfl-closures
+CATEGORIES:Part of the line closed
+DESCRIPTION:🚧 Part of the line closed\n\nSydenham to Crystal Palace\nDa
+ tes as listed by TfL: Sunday 20 June 2027\n\nSource: TfL planned track clo
+ sures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/documen
+ t/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=do
+ cument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube
+ -dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, n
+ ot produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

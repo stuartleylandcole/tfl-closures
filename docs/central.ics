@@ -31,48 +31,10 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:🌙 Central: Marble Arch to Ealing Broadway\, during Saturday Nig
- ht Tube only
-DTSTART;TZID=Europe/London:20261213T003000
-DTEND;TZID=Europe/London:20261213T053000
-DTSTAMP:20261116T000000Z
-UID:c8169cecc10a7aadbdc1@tfl-closures
-CATEGORIES:Closure in the late evening or overnight only
-DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
- rch to Ealing Broadway\, during Saturday Night Tube only\nDates as listed 
- by TfL: Saturday 12 December to Sunday 13 December 2026\n\nSource: TfL pla
- nned track closures\, correct at Monday 16 November 2026. https://tfl.gov.
- uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a
- 097b8f&type=document\nPlans can change. Check before you travel: https://t
- fl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficia
- l calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🚧 Central: White City to Ealing Broadway and Northolt
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DTSTAMP:20261116T000000Z
-UID:a9e95775250cfc9550b0@tfl-closures
-CATEGORIES:Part of the line closed
-DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
- and Northolt\nDates as listed by TfL: Sunday 13 December 2026\n\nSource: T
- fL planned track closures\, correct at Monday 16 November 2026. https://tf
- l.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-
- 3de08a097b8f&type=document\nPlans can change. Check before you travel: htt
- ps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUno
- fficial calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:📢 Central: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261218T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:1a74eeb76541136af586@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -81,7 +43,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -93,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Central: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261219T120000
 DTEND;TZID=Europe/London:20261220T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:b6ea52b5bf667eca22c4@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -102,7 +64,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -114,16 +76,16 @@ BEGIN:VEVENT
 SUMMARY:⚠️ Central: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:4da232e486b778f0e088@tfl-closures
 CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 14 December 2026. It may have been cancelled or not yet added\, so chec
+ of 15 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -136,16 +98,16 @@ BEGIN:VEVENT
 SUMMARY:⛔ Central: No service on Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:544e4d0f5049ad76b4f4@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 14 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 15 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
  or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
- 6 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
+ 4 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
  id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. C
  heck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPo
  wered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by 
@@ -158,15 +120,15 @@ BEGIN:VEVENT
 SUMMARY:🚧 Central: White City to Ealing Broadway and Northolt
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:1fc3a45f9f7955ed4993@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
  and Northolt\nDates as listed by TfL: Saturday 26 December 2026\n\nTfL liv
- e status (Part Closure\, checked 14 December 2026): CENTRAL LINE: Boxing D
+ e status (Part Closure\, checked 15 December 2026): CENTRAL LINE: Boxing D
  ay\, 26 December\, no service between White City and Ealing Broadway / Nor
  tholt. Replacement bus services operate.\n\nSource: TfL planned track clos
- ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
+ ures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document
  /plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=doc
  ument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-
  dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, no
@@ -180,21 +142,21 @@ SUMMARY:🌙 Central: Marble Arch to Ealing Broadway during Saturday Night
   Tube only
 DTSTART;TZID=Europe/London:20270103T003000
 DTEND;TZID=Europe/London:20270103T053000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:1faf8a02e86a76731ec2@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
  rch to Ealing Broadway during Saturday Night Tube only\nDates as listed by
   TfL: Saturday 2 January to Sunday 3 January 2027\n\nTfL live status (Part
-  Closure\, checked 14 December 2026): CENTRAL LINE: Sunday 3 January\, bet
+  Closure\, checked 15 December 2026): CENTRAL LINE: Sunday 3 January\, bet
  ween 0215 and 0445\, no service between Marble Arch and Ealing Broadway. R
  eplacement bus service CL1 operates between Marble Arch and Ealing Broadwa
  y via Lancaster Gate\, Queensway\, Notting Hill Gate\, Holland Park\, Shep
  herds Bush\, White City\, East Acton\, North Acton\, West Acton and Ealing
-  Common.\nTfL live status (Part Closure\, checked 14 December 2026): CENTR
+  Common.\nTfL live status (Part Closure\, checked 15 December 2026): CENTR
  AL LINE: Sunday 3 January\, from 0445\, no service between White City and 
  Ealing Broadway / West Ruislip. Replacement bus services operate.\n\nSourc
- e: TfL planned track closures\, correct at Monday 16 November 2026. https:
+ e: TfL planned track closures\, correct at Monday 14 December 2026. https:
  //tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a
  43b-3de08a097b8f&type=document\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
@@ -207,20 +169,20 @@ BEGIN:VEVENT
 SUMMARY:🚧 Central: White City to Ealing Broadway and West Ruislip
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:9c6eedca91c9204b1310@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
  and West Ruislip\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL liv
- e status (Part Closure\, checked 14 December 2026): CENTRAL LINE: Sunday 3
+ e status (Part Closure\, checked 15 December 2026): CENTRAL LINE: Sunday 3
   January\, between 0215 and 0445\, no service between Marble Arch and Eali
  ng Broadway. Replacement bus service CL1 operates between Marble Arch and 
  Ealing Broadway via Lancaster Gate\, Queensway\, Notting Hill Gate\, Holla
  nd Park\, Shepherds Bush\, White City\, East Acton\, North Acton\, West Ac
- ton and Ealing Common.\nTfL live status (Part Closure\, checked 14 Decembe
+ ton and Ealing Common.\nTfL live status (Part Closure\, checked 15 Decembe
  r 2026): CENTRAL LINE: Sunday 3 January\, from 0445\, no service between W
  hite City and Ealing Broadway / West Ruislip. Replacement bus services ope
- rate.\n\nSource: TfL planned track closures\, correct at Monday 16 Novembe
+ rate.\n\nSource: TfL planned track closures\, correct at Monday 14 Decembe
  r 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98
  cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check befo
  re you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by 
@@ -234,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Central: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270104T120000
 DTEND;TZID=Europe/London:20270105T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:7bb39e729f97ad0a8b3c@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -243,7 +205,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 14 December 2026.\n\nPlans can change. Check before yo
+  Service)\, checked 15 December 2026.\n\nPlans can change. Check before yo
  u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
  pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
  London.
@@ -255,7 +217,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Central: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270106T120000
 DTEND;TZID=Europe/London:20270107T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:cddc2c0241538eb85a85@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -264,7 +226,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -276,12 +238,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Central: Northolt to West Ruislip
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6bbf2d2b4fe84097b15c@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nNortholt to West Ruislip\nDate
  s as listed by TfL: Saturday 30 January 2027\n\nSource: TfL planned track 
- closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/docu
+ closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/docu
  ment/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type
  =document\nPlans can change. Check before you travel: https://tfl.gov.uk/t
  ube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
@@ -295,15 +257,15 @@ SUMMARY:🌙 Central: Marble Arch to Ealing Broadway during Saturday Night
   Tube only
 DTSTART;TZID=Europe/London:20270131T003000
 DTEND;TZID=Europe/London:20270131T053000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:ab52f5a4db5fee0e6f21@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
  rch to Ealing Broadway during Saturday Night Tube only\nDates as listed by
   TfL: Saturday 30 January to Sunday 31 January 2027\n\n⚠️ TfL's PDF sa
  ys 'Sunday 30 January'\, but 30 January 2027 is a Saturday. Assumed Sunday
-  31 January.\n\nSource: TfL planned track closures\, correct at Monday 16 
- November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id
+  31 January.\n\nSource: TfL planned track closures\, correct at Monday 14 
+ December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id
  =accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Che
  ck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowe
  red by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tr
@@ -316,12 +278,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Central: White City to Ealing Broadway and West Ruislip
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:9a2576dae1191553f165@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
  and West Ruislip\nDates as listed by TfL: Sunday 31 January 2027\n\nSource
- : TfL planned track closures\, correct at Monday 16 November 2026. https:/
+ : TfL planned track closures\, correct at Monday 14 December 2026. https:/
  /tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a4
  3b-3de08a097b8f&type=document\nPlans can change. Check before you travel: 
  https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\n
@@ -335,13 +297,13 @@ SUMMARY:🌙 Central: Marble Arch to Ealing Broadway\, during Saturday Nig
  ht Tube only
 DTSTART;TZID=Europe/London:20270307T003000
 DTEND;TZID=Europe/London:20270307T053000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6bbe9e99dddd49547c18@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
  rch to Ealing Broadway\, during Saturday Night Tube only\nDates as listed 
  by TfL: Saturday 6 March 2027\n\nSource: TfL planned track closures\, corr
- ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
  ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
  s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
  und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
@@ -354,12 +316,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Central: White City to Ealing Broadway and West Ruislip
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:09b530f356b2e07d62b6@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
  and West Ruislip\nDates as listed by TfL: Sunday 7 March 2027\n\nSource: T
- fL planned track closures\, correct at Monday 16 November 2026. https://tf
+ fL planned track closures\, correct at Monday 14 December 2026. https://tf
  l.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-
  3de08a097b8f&type=document\nPlans can change. Check before you travel: htt
  ps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUno
@@ -373,13 +335,13 @@ SUMMARY:🌙 Central: Marble Arch to Ealing Broadway\, during Saturday Nig
  ht Tube only
 DTSTART;TZID=Europe/London:20270516T003000
 DTEND;TZID=Europe/London:20270516T053000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:ad3c2704c30291ac621d@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
  rch to Ealing Broadway\, during Saturday Night Tube only\nDates as listed 
  by TfL: Saturday 15 May to Sunday 16 May 2027\n\nSource: TfL planned track
-  closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/doc
+  closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/doc
  ument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&typ
  e=document\nPlans can change. Check before you travel: https://tfl.gov.uk/
  tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
@@ -392,16 +354,79 @@ BEGIN:VEVENT
 SUMMARY:🚧 Central: White City to Ealing Broadway and Northolt
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:7e320741a2cda5e90538@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
  and Northolt\nDates as listed by TfL: Sunday 16 May 2027\n\nSource: TfL pl
- anned track closures\, correct at Monday 16 November 2026. https://tfl.gov
+ anned track closures\, correct at Monday 14 December 2026. https://tfl.gov
  .uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08
  a097b8f&type=document\nPlans can change. Check before you travel: https://
  tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffici
  al calendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚧 Central: Bethnal Green to Epping\; Bethnal Green to Hainault
+ \, via Newbury Park and Woodford\, including during Friday and Saturday Ni
+ ght Tube
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+DTSTAMP:20261214T000000Z
+UID:3dba331301d8d5f675de@tfl-closures
+CATEGORIES:Part of the line closed
+DESCRIPTION:🚧 Part of the line closed\n\nBethnal Green to Epping\nBethn
+ al Green to Hainault\, via Newbury Park and Woodford\, including during Fr
+ iday and Saturday Night Tube\nDates as listed by TfL: Saturday 12 June to 
+ Sunday 13 June 2027\n\nSource: TfL planned track closures\, correct at Mon
+ day 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
+ .pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can chan
+ ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
+ /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
+ d by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Central: Marble Arch to Woodford and Newbury Park via Redbrid
+ ge\, during Friday Night Tube only
+DTSTART;TZID=Europe/London:20270619T003000
+DTEND;TZID=Europe/London:20270619T053000
+DTSTAMP:20261214T000000Z
+UID:529fd6dba7f4f6d8c88f@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
+ rch to Woodford and Newbury Park via Redbridge\, during Friday Night Tube 
+ only\nDates as listed by TfL: Friday 18 June to Saturday 19 June 2027\n\nS
+ ource: TfL planned track closures\, correct at Monday 14 December 2026. ht
+ tps://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47
+ b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before you tra
+ vel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open D
+ ata\nUnofficial calendar\, not produced or endorsed by Transport for Londo
+ n.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚧 Central: Marble Arch to Leytonstone\, including Saturday Nigh
+ t Tube
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+DTSTAMP:20261214T000000Z
+UID:d91c5edf841bc95f0468@tfl-closures
+CATEGORIES:Part of the line closed
+DESCRIPTION:🚧 Part of the line closed\n\nMarble Arch to Leytonstone\, i
+ ncluding Saturday Night Tube\nDates as listed by TfL: Saturday 19 June to 
+ Sunday 20 June 2027\n\nSource: TfL planned track closures\, correct at Mon
+ day 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
+ .pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can chan
+ ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
+ /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
+ d by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

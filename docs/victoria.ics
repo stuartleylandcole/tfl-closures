@@ -34,7 +34,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Victoria: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261218T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6e9a89863af77cb42114@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -43,7 +43,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -55,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Victoria: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261219T120000
 DTEND;TZID=Europe/London:20261220T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:f51c9cd4f43fa654aabc@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -64,7 +64,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -76,16 +76,16 @@ BEGIN:VEVENT
 SUMMARY:⚠️ Victoria: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:e364ed10b5f6fbd6c134@tfl-closures
 CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 14 December 2026. It may have been cancelled or not yet added\, so chec
+ of 15 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -98,16 +98,16 @@ BEGIN:VEVENT
 SUMMARY:⛔ Victoria: No service on Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:26d8c0affb8929fdabdc@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 14 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 15 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
  or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
- 6 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
+ 4 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
  id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. C
  heck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPo
  wered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by 
@@ -120,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Victoria: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270104T120000
 DTEND;TZID=Europe/London:20270105T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:717fc6c740316e65e15c@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -129,7 +129,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 14 December 2026.\n\nPlans can change. Check before yo
+  Service)\, checked 15 December 2026.\n\nPlans can change. Check before yo
  u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
  pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
  London.
@@ -141,7 +141,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Victoria: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270106T120000
 DTEND;TZID=Europe/London:20270107T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:d3f5351c71e0a47d81b8@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -150,7 +150,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.

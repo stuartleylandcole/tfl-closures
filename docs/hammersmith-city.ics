@@ -31,29 +31,11 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:⛔ Hammersmith & City: No service on the entire line
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-DTSTAMP:20261116T000000Z
-UID:b4843ade6cc2018a91e3@tfl-closures
-CATEGORIES:Whole line closed
-DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
- as listed by TfL: Saturday 28 November to Sunday 29 November 2026\n\nSourc
- e: TfL planned track closures\, correct at Monday 16 November 2026. https:
- //tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a
- 43b-3de08a097b8f&type=document\nPlans can change. Check before you travel:
-  https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
- \nUnofficial calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:📢 Hammersmith & City: Strike planned\, services may be disrupte
  d
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261218T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:8ce06df471eb2f94d30e@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -62,7 +44,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -75,7 +57,7 @@ SUMMARY:📢 Hammersmith & City: Strike planned\, services may be disrupte
  d
 DTSTART;TZID=Europe/London:20261219T120000
 DTEND;TZID=Europe/London:20261220T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:16cb7d9b4aab655582d7@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -84,7 +66,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -97,16 +79,16 @@ SUMMARY:⚠️ Hammersmith & City: Services will finish earlier than norma
  l
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:1b64ae4c9ea5ce0d3603@tfl-closures
 CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 14 December 2026. It may have been cancelled or not yet added\, so chec
+ of 15 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -119,16 +101,16 @@ BEGIN:VEVENT
 SUMMARY:⛔ Hammersmith & City: No service on Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:ba430c3534a5e5626a54@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 14 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 15 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
  or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
- 6 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
+ 4 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
  id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. C
  heck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPo
  wered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by 
@@ -141,20 +123,20 @@ BEGIN:VEVENT
 SUMMARY:🚧 Hammersmith & City: Moorgate to Barking
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:d1a628f6b27fce619f57@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nMoorgate to Barking\nDates as 
  listed by TfL: Saturday 26 December to Tuesday 29 December 2026\nTfL's PDF
   lists this closure in more than one week\; it's shown here as one event.
- \n\nTfL live status (Part Closure\, checked 14 December 2026): HAMMERSMITH
+ \n\nTfL live status (Part Closure\, checked 15 December 2026): HAMMERSMITH
   & CITY LINE: Boxing Day\, 26 December to Tuesday 29 December\, no service
   between Moorgate and Barking. There will also be no DISTRICT LINE service
   between East Ham and Barking / Upney. c2c services will not operate on Bo
  xing Day but operate between Fenchurch Street\, Limehouse\, West Ham\, Bar
  king and Upminster on other days (no trains to/from Liverpool Street). Rep
  lacement bus service DL7 operates between East Ham\, Barking and Upney.\n
- \nSource: TfL planned track closures\, correct at Monday 16 November 2026.
+ \nSource: TfL planned track closures\, correct at Monday 14 December 2026.
   https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761
  -47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before you 
  travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Ope
@@ -169,7 +151,7 @@ SUMMARY:📢 Hammersmith & City: Strike planned\, services may be disrupte
  d
 DTSTART;TZID=Europe/London:20270104T120000
 DTEND;TZID=Europe/London:20270105T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:43ca3f821a58fae3af6e@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -178,7 +160,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 14 December 2026.\n\nPlans can change. Check before yo
+  Service)\, checked 15 December 2026.\n\nPlans can change. Check before yo
  u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
  pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
  London.
@@ -191,7 +173,7 @@ SUMMARY:📢 Hammersmith & City: Strike planned\, services may be disrupte
  d
 DTSTART;TZID=Europe/London:20270106T120000
 DTEND;TZID=Europe/London:20270107T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:b230672f521686408edb@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -200,7 +182,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -212,18 +194,18 @@ BEGIN:VEVENT
 SUMMARY:🚧 Hammersmith & City: Moorgate to Barking
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:fa72245bea2f760fa092@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nMoorgate to Barking\nDates as 
  listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Closure\, c
- hecked 14 December 2026): HAMMERSMITH & CITY LINE: Sunday 10 January\, no 
+ hecked 15 December 2026): HAMMERSMITH & CITY LINE: Sunday 10 January\, no 
  service between Moorgate and Barking. There will also be no DISTRICT LINE 
  service between East Ham and Barking / Upney. c2c services operate between
   Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster on other 
  days (no trains to/from Liverpool Street). Replacement bus service DL7 ope
  rates between East Ham\, Barking and Upney.\n\nSource: TfL planned track c
- losures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/docum
+ losures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/docum
  ent/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=
  document\nPlans can change. Check before you travel: https://tfl.gov.uk/tu
  be-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\,
@@ -236,14 +218,14 @@ BEGIN:VEVENT
 SUMMARY:🚧 Hammersmith & City: Whitechapel to Barking
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:426b64c43240107d6b39@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhitechapel to Barking\nDates 
  as listed by TfL: Saturday 6 February to Sunday 7 February 2027\n\n⚠️ 
  TfL's PDF says 'Sunday 6 February'\, but 6 February 2027 is a Saturday. As
  sumed Saturday 6 February.\n\nSource: TfL planned track closures\, correct
-  at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackc
+  at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackc
  losures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans c
  an change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground
  /status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or 
@@ -256,12 +238,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Hammersmith & City: Liverpool Street to Barking
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:a188d49ba11259a14b2e@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nLiverpool Street to Barking\nD
  ates as listed by TfL: Sunday 14 February 2027\n\nSource: TfL planned trac
- k closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/do
+ k closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/do
  cument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&ty
  pe=document\nPlans can change. Check before you travel: https://tfl.gov.uk
  /tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calenda
@@ -274,16 +256,53 @@ BEGIN:VEVENT
 SUMMARY:🚧 Hammersmith & City: Hammersmith to Aldgate East
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:fd58f47543adeb58a674@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHammersmith to Aldgate East\nD
  ates as listed by TfL: Saturday 13 March to Sunday 14 March 2027\n\nSource
- : TfL planned track closures\, correct at Monday 16 November 2026. https:/
+ : TfL planned track closures\, correct at Monday 14 December 2026. https:/
  /tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a4
  3b-3de08a097b8f&type=document\nPlans can change. Check before you travel: 
  https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\n
  Unofficial calendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⛔ Hammersmith & City: No service on the entire line until 10:30
+DTSTART;TZID=Europe/London:20270403T043000
+DTEND;TZID=Europe/London:20270403T103000
+DTSTAMP:20261214T000000Z
+UID:dbebb4b01f186c3688fa@tfl-closures
+CATEGORIES:Whole line closed
+DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line until 1
+ 0:30\nDates as listed by TfL: Saturday 3 April 2027\n\nSource: TfL planned
+  track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/a
+ pi/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b
+ 8f&type=document\nPlans can change. Check before you travel: https://tfl.g
+ ov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial ca
+ lendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Hammersmith & City: Trains will not stop at Mile End
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+DTSTAMP:20261214T000000Z
+UID:fb64b9434158dc5de0fe@tfl-closures
+CATEGORIES:Reduced service or trains not stopping at some stations
+DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
+ \n\nTrains will not stop at Mile End\nDates as listed by TfL: Saturday 19 
+ June to Sunday 20 June 2027\n\nSource: TfL planned track closures\, correc
+ t at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrack
+ closures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans 
+ can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgroun
+ d/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or
+  endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

@@ -31,28 +31,10 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:🚧 Metropolitan: Baker Street to Aldgate
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-DTSTAMP:20261116T000000Z
-UID:103c2b61082ff6dd0e66@tfl-closures
-CATEGORIES:Part of the line closed
-DESCRIPTION:🚧 Part of the line closed\n\nBaker Street to Aldgate\nDates
-  as listed by TfL: Saturday 28 November to Sunday 29 November 2026\n\nSour
- ce: TfL planned track closures\, correct at Monday 16 November 2026. https
- ://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-
- a43b-3de08a097b8f&type=document\nPlans can change. Check before you travel
- : https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
- \nUnofficial calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:📢 Metropolitan: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261218T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6ed43b58c36e4c16c180@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -61,7 +43,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -73,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Metropolitan: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20261219T120000
 DTEND;TZID=Europe/London:20261220T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:09093938f94da7685bce@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -82,7 +64,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 Decembe
  r. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -94,16 +76,16 @@ BEGIN:VEVENT
 SUMMARY:⚠️ Metropolitan: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:918f1832bb1a8fdbd4dc@tfl-closures
 CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 14 December 2026. It may have been cancelled or not yet added\, so chec
+ of 15 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -116,16 +98,16 @@ BEGIN:VEVENT
 SUMMARY:⛔ Metropolitan: No service on Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6e8e74242517c3ee4794@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 14 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 15 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
  or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
- 6 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
+ 4 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
  id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. C
  heck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPo
  wered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by 
@@ -139,7 +121,7 @@ SUMMARY:📢 Metropolitan: New Years Day\, 1 January\, between 0200 and 09
  00\, no service between Baker Street and…
 DTSTART;TZID=Europe/London:20270101T020000
 DTEND;TZID=Europe/London:20270101T090000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6d20eceb100a3ad91357@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -147,7 +129,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nMETROPOLITAN LINE: New Years Day\, 1 January\, between 0200 and
   0900\, no service between Baker Street and Aldgate. Use CIRCLE and HAMMER
  SMITH & CITY LINE services instead.\n\nFrom TfL's live status (Part Closur
- e)\, checked 14 December 2026.\n\nPlans can change. Check before you trave
+ e)\, checked 15 December 2026.\n\nPlans can change. Check before you trave
  l: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Dat
  a\nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -158,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Metropolitan: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270104T120000
 DTEND;TZID=Europe/London:20270105T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:a9c9b8bae2cb5a6effc0@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -167,7 +149,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. T
  here is likely to be some disruption across all Underground lines\, but tr
  ains are expected to run on most lines.\n\nFrom TfL's live status (Special
-  Service)\, checked 14 December 2026.\n\nPlans can change. Check before yo
+  Service)\, checked 15 December 2026.\n\nPlans can change. Check before yo
  u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
  pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
  London.
@@ -179,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:📢 Metropolitan: Strike planned\, services may be disrupted
 DTSTART;TZID=Europe/London:20270106T120000
 DTEND;TZID=Europe/London:20270107T115900
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:50336bc76d8fb9874849@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
@@ -188,7 +170,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 Januar
  y. There is likely to be some disruption across all Underground lines\, bu
  t trains are expected to run on most lines.\n\nFrom TfL's live status (Spe
- cial Service)\, checked 14 December 2026.\n\nPlans can change. Check befor
+ cial Service)\, checked 15 December 2026.\n\nPlans can change. Check befor
  e you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by T
  fL Open Data\nUnofficial calendar\, not produced or endorsed by Transport 
  for London.
@@ -200,16 +182,16 @@ BEGIN:VEVENT
 SUMMARY:🚧 Metropolitan: Harrow-on-the-Hill to Uxbridge
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:fa822b7ba436aef26838@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHarrow-on-the-Hill to Uxbridge
  \nDates as listed by TfL: Saturday 16 January to Sunday 17 January 2027\n
- \nTfL live status (Part Closure\, checked 14 December 2026): METROPOLITAN 
+ \nTfL live status (Part Closure\, checked 15 December 2026): METROPOLITAN 
  LINE: Saturday 16 and Sunday 17 January\, no service between Harrow-on-the
  -Hill and Uxbridge. There will also be no PICCADILLY LINE service between 
  Acton Town and Uxbridge. Replacement buses operate.\n\nSource: TfL planned
-  track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/a
+  track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/a
  pi/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b
  8f&type=document\nPlans can change. Check before you travel: https://tfl.g
  ov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial ca
@@ -222,12 +204,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 Metropolitan: Aldgate to Harrow-on-the-Hill
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:c7dbf2f2a9388e691abd@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nAldgate to Harrow-on-the-Hill
  \nDates as listed by TfL: Saturday 13 February to Sunday 14 February 2027
- \n\nSource: TfL planned track closures\, correct at Monday 16 November 202
+ \n\nSource: TfL planned track closures\, correct at Monday 14 December 202
  6. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e7
  61-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before yo
  u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
@@ -242,13 +224,13 @@ SUMMARY:🚧 Metropolitan: Harrow-on-the-Hill to Amersham\, Chesham and Wa
  tford
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270222
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:21072b6d16263e9383e0@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHarrow-on-the-Hill to Amersham
  \, Chesham and Watford\nDates as listed by TfL: Thursday 18 February to Su
  nday 21 February 2027\n\nSource: TfL planned track closures\, correct at M
- onday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosur
+ onday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosur
  es.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can ch
  ange. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/stat
  us/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endor
@@ -261,16 +243,34 @@ BEGIN:VEVENT
 SUMMARY:🚧 Metropolitan: Baker Street to Aldgate
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:bac4a6bae59718df87df@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nBaker Street to Aldgate\nDates
   as listed by TfL: Saturday 13 March to Sunday 14 March 2027\n\nSource: Tf
- L planned track closures\, correct at Monday 16 November 2026. https://tfl
+ L planned track closures\, correct at Monday 14 December 2026. https://tfl
  .gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3
  de08a097b8f&type=document\nPlans can change. Check before you travel: http
  s://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnof
  ficial calendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⛔ Metropolitan: No service on the entire line
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+DTSTAMP:20261214T000000Z
+UID:bb00f1b5e1579dadaec1@tfl-closures
+CATEGORIES:Whole line closed
+DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
+ as listed by TfL: Saturday 3 April to Sunday 4 April 2027\n\nSource: TfL p
+ lanned track closures\, correct at Monday 14 December 2026. https://tfl.go
+ v.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de0
+ 8a097b8f&type=document\nPlans can change. Check before you travel: https:/
+ /tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffic
+ ial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

@@ -34,12 +34,12 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford after 22:45
 DTSTART;TZID=Europe/London:20261221T224500
 DTEND;TZID=Europe/London:20261222T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:3fb80fcb68a977ed4743@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 21 December
-  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 14
+  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 15
   December 2026): WEAVER LINE: Monday 21 and Tuesday 22 December\, after 22
  45 each evening\, no service between Hackney Downs and Chingford. Last thr
  ough trains operate at 2231 from Liverpool Street and at 2253 from Chingfo
@@ -48,7 +48,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney
  ghams Park. The last three northbound buses operate from Liverpool Street 
  at 0014 0044 and 0114 and also call at Bethnal Green\, Cambridge Heath and
   London Fields (Mare Street)\n\nSource: TfL planned track closures\, corre
- ct at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrac
+ ct at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrac
  kclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans
   can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgrou
  nd/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced o
@@ -61,12 +61,12 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford after 22:45
 DTSTART;TZID=Europe/London:20261222T224500
 DTEND;TZID=Europe/London:20261223T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:f8609cbd6446a8b4516d@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 21 December
-  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 14
+  to Tuesday 22 December 2026\n\nTfL live status (Part Closure\, checked 15
   December 2026): WEAVER LINE: Monday 21 and Tuesday 22 December\, after 22
  45 each evening\, no service between Hackney Downs and Chingford. Last thr
  ough trains operate at 2231 from Liverpool Street and at 2253 from Chingfo
@@ -75,7 +75,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney
  ghams Park. The last three northbound buses operate from Liverpool Street 
  at 0014 0044 and 0114 and also call at Bethnal Green\, Cambridge Heath and
   London Fields (Mare Street)\n\nSource: TfL planned track closures\, corre
- ct at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrac
+ ct at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrac
  kclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans
   can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgrou
  nd/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced o
@@ -88,16 +88,16 @@ BEGIN:VEVENT
 SUMMARY:⚠️ Weaver line: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:4fe92949e6adba9b3061@tfl-closures
 CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 14 December 2026. It may have been cancelled or not yet added\, so chec
+ of 15 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -110,15 +110,15 @@ BEGIN:VEVENT
 SUMMARY:⛔ Weaver line: No service on Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:cb24a271f9de14381cd5@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 14 December 2026): WEAVER LINE: Christmas Day\, 25 December\, 
+ e\, checked 15 December 2026): WEAVER LINE: Christmas Day\, 25 December\, 
  and Boxing Day\, 26 December\, no service on the line. Services resume on 
  Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL planned t
- rack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api
+ rack closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api
  /document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f
  &type=document\nPlans can change. Check before you travel: https://tfl.gov
  .uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cale
@@ -131,15 +131,15 @@ BEGIN:VEVENT
 SUMMARY:⛔ Weaver line: No service on the entire line
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:144230676b718508b9b6@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 14 December 2026): WEAVER LINE: Christmas Day\, 25 Decembe
+ osure\, checked 15 December 2026): WEAVER LINE: Christmas Day\, 25 Decembe
  r\, and Boxing Day\, 26 December\, no service on the line. Services resume
   on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL plann
- ed track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk
+ ed track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk
  /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
  7b8f&type=document\nPlans can change. Check before you travel: https://tfl
  .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
@@ -152,17 +152,17 @@ BEGIN:VEVENT
 SUMMARY:⛔ Weaver line: No service on the entire line\, until 10:15
 DTSTART;TZID=Europe/London:20270103T043000
 DTEND;TZID=Europe/London:20270103T101500
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:f5cbb8f4b9b51249e79b@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\, until
   10:15\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL live status (
- Part Closure\, checked 14 December 2026): WEAVER LINE: Sunday 3 January\, 
+ Part Closure\, checked 15 December 2026): WEAVER LINE: Sunday 3 January\, 
  until 1015\, no service between Liverpool Street and Cheshunt / Chingford 
  / Enfield Town. Use local London Buses and London Underground connections 
  between Central London and Hackney Downs / Seven Sisters. Replacement buse
- s operate.\n\nSource: TfL planned track closures\, correct at Monday 16 No
- vember 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=a
+ s operate.\n\nSource: TfL planned track closures\, correct at Monday 14 De
+ cember 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=a
  ccc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check
   before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowere
  d by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tran
@@ -176,13 +176,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270105T224500
 DTEND;TZID=Europe/London:20270106T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:e98f11cf7753fa6e4737@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 14 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and 
+ ure\, checked 15 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and 
  Thursday 7 January\, after 2245 each evening\, no service between Hackney 
  Downs and Cheshunt / Enfield Town. Use London Underground connections betw
  een Central London and Seven Sisters\, and for Rectory Road and Stoke Newi
@@ -190,7 +190,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney
  reet to Cheshunt\, 2300 from Enfield Town to Liverpool Street\, 2253 from 
  Liverpool Street to Enfield Town and 2302 from Cheshunt to Liverpool Stree
  t. Replacement buses operate.\n\nSource: TfL planned track closures\, corr
- ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
  ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
  s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
  und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
@@ -204,13 +204,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270106T224500
 DTEND;TZID=Europe/London:20270107T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:838d6bac81dada37b7c1@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 14 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and 
+ ure\, checked 15 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and 
  Thursday 7 January\, after 2245 each evening\, no service between Hackney 
  Downs and Cheshunt / Enfield Town. Use London Underground connections betw
  een Central London and Seven Sisters\, and for Rectory Road and Stoke Newi
@@ -218,7 +218,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney
  reet to Cheshunt\, 2300 from Enfield Town to Liverpool Street\, 2253 from 
  Liverpool Street to Enfield Town and 2302 from Cheshunt to Liverpool Stree
  t. Replacement buses operate.\n\nSource: TfL planned track closures\, corr
- ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
  ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
  s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
  und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
@@ -232,13 +232,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270107T224500
 DTEND;TZID=Europe/London:20270108T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:41ea11473d8065bc55b3@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Tuesday 5 January to Thursday 7 January 2027\n\nTfL live status (Part Clos
- ure\, checked 14 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and 
+ ure\, checked 15 December 2026): WEAVER LINE: Tuesday 5\, Wednesday 6 and 
  Thursday 7 January\, after 2245 each evening\, no service between Hackney 
  Downs and Cheshunt / Enfield Town. Use London Underground connections betw
  een Central London and Seven Sisters\, and for Rectory Road and Stoke Newi
@@ -246,7 +246,7 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney
  reet to Cheshunt\, 2300 from Enfield Town to Liverpool Street\, 2253 from 
  Liverpool Street to Enfield Town and 2302 from Cheshunt to Liverpool Stree
  t. Replacement buses operate.\n\nSource: TfL planned track closures\, corr
- ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
  ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
  s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
  und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
@@ -259,16 +259,16 @@ BEGIN:VEVENT
 SUMMARY:🚧 Weaver line: Hackney Downs to Chingford
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:37b2713d857a5108ad2a@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHackney Downs to Chingford\nDa
  tes as listed by TfL: Sunday 24 January 2027\n\nTfL live status (Part Clos
- ure\, checked 14 December 2026): WEAVER LINE: Sunday 24 January\, no servi
+ ure\, checked 15 December 2026): WEAVER LINE: Sunday 24 January\, no servi
  ce between Hackney Downs and Chingford. Replacement bus service L3 operate
  s between Hackney Downs and Chingford via Clapton\, St James Street\, Walt
  hamstow Central\, Wood Street and Highams Park.\n\nSource: TfL planned tra
- ck closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/d
+ ck closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/d
  ocument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&t
  ype=document\nPlans can change. Check before you travel: https://tfl.gov.u
  k/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calend
@@ -281,13 +281,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
 DTSTART;TZID=Europe/London:20270201T224500
 DTEND;TZID=Europe/London:20270202T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:4c6142e3646850afa81e@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 1 Februar
  y to Thursday 4 February 2027\n\nSource: TfL planned track closures\, corr
- ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
  ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
  s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
  und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
@@ -300,13 +300,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
 DTSTART;TZID=Europe/London:20270202T224500
 DTEND;TZID=Europe/London:20270203T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:f58e82c89aca1313c482@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 1 Februar
  y to Thursday 4 February 2027\n\nSource: TfL planned track closures\, corr
- ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
  ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
  s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
  und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
@@ -319,13 +319,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
 DTSTART;TZID=Europe/London:20270203T224500
 DTEND;TZID=Europe/London:20270204T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:7713fe26c36cb6ba76fa@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 1 Februar
  y to Thursday 4 February 2027\n\nSource: TfL planned track closures\, corr
- ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
  ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
  s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
  und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
@@ -338,13 +338,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
 DTSTART;TZID=Europe/London:20270204T224500
 DTEND;TZID=Europe/London:20270205T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:a85f032acdbe3c1b0837@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 1 Februar
  y to Thursday 4 February 2027\n\nSource: TfL planned track closures\, corr
- ect at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtra
+ ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
  ckclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlan
  s can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgro
  und/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced 
@@ -358,13 +358,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt after
   22:45
 DTSTART;TZID=Europe/London:20270215T224500
 DTEND;TZID=Europe/London:20270216T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:d21d77e9c6487770078e@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt after 22:45\nDates as listed by TfL: Mo
  nday 15 February to Thursday 18 February 2027\n\nSource: TfL planned track
-  closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/doc
+  closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/doc
  ument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&typ
  e=document\nPlans can change. Check before you travel: https://tfl.gov.uk/
  tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
@@ -378,13 +378,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt after
   22:45
 DTSTART;TZID=Europe/London:20270216T224500
 DTEND;TZID=Europe/London:20270217T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:fa5dad821728e7c99734@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt after 22:45\nDates as listed by TfL: Mo
  nday 15 February to Thursday 18 February 2027\n\nSource: TfL planned track
-  closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/doc
+  closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/doc
  ument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&typ
  e=document\nPlans can change. Check before you travel: https://tfl.gov.uk/
  tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
@@ -398,13 +398,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt after
   22:45
 DTSTART;TZID=Europe/London:20270217T224500
 DTEND;TZID=Europe/London:20270218T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:dd45730b3f84f5a55e3e@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt after 22:45\nDates as listed by TfL: Mo
  nday 15 February to Thursday 18 February 2027\n\nSource: TfL planned track
-  closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/doc
+  closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/doc
  ument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&typ
  e=document\nPlans can change. Check before you travel: https://tfl.gov.uk/
  tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
@@ -418,13 +418,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt after
   22:45
 DTSTART;TZID=Europe/London:20270218T224500
 DTEND;TZID=Europe/London:20270219T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:a435171c3a21016654d0@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt after 22:45\nDates as listed by TfL: Mo
  nday 15 February to Thursday 18 February 2027\n\nSource: TfL planned track
-  closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/doc
+  closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/doc
  ument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&typ
  e=document\nPlans can change. Check before you travel: https://tfl.gov.uk/
  tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
@@ -434,19 +434,19 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⛔ Weaver line: Entire line closed until 10:15
-DTSTART;TZID=Europe/London:20270221T043000
-DTEND;TZID=Europe/London:20270221T101500
-DTSTAMP:20261116T000000Z
-UID:dcc4b6a834612f6797da@tfl-closures
+SUMMARY:⛔ Weaver line: No service on the entire line until 10:15
+DTSTART;TZID=Europe/London:20270228T043000
+DTEND;TZID=Europe/London:20270228T101500
+DTSTAMP:20261214T000000Z
+UID:5284e48c064c7a1f6e31@tfl-closures
 CATEGORIES:Whole line closed
-DESCRIPTION:⛔ Whole line closed\n\nEntire line closed until 10:15\nDates
-  as listed by TfL: Sunday 21 February 2027\n\nSource: TfL planned track cl
- osures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/docume
- nt/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=d
- ocument\nPlans can change. Check before you travel: https://tfl.gov.uk/tub
- e-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, 
- not produced or endorsed by Transport for London.
+DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line until 1
+ 0:15\nDates as listed by TfL: Sunday 28 February 2027\n\nSource: TfL plann
+ ed track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk
+ /api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a09
+ 7b8f&type=document\nPlans can change. Check before you travel: https://tfl
+ .gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial 
+ calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -455,13 +455,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
 DTSTART;TZID=Europe/London:20270315T224500
 DTEND;TZID=Europe/London:20270316T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:63745c8e0d1c89d80f10@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 15 March 
  to Thursday 18 March 2027\n\nSource: TfL planned track closures\, correct 
- at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackcl
+ at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackcl
  osures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans ca
  n change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/
  status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or e
@@ -474,13 +474,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
 DTSTART;TZID=Europe/London:20270316T224500
 DTEND;TZID=Europe/London:20270317T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:2e93b13f391cc4b21e56@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 15 March 
  to Thursday 18 March 2027\n\nSource: TfL planned track closures\, correct 
- at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackcl
+ at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackcl
  osures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans ca
  n change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/
  status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or e
@@ -493,13 +493,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
 DTSTART;TZID=Europe/London:20270317T224500
 DTEND;TZID=Europe/London:20270318T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6bf031f346d9d622476c@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 15 March 
  to Thursday 18 March 2027\n\nSource: TfL planned track closures\, correct 
- at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackcl
+ at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackcl
  osures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans ca
  n change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/
  status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or e
@@ -512,13 +512,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
 DTSTART;TZID=Europe/London:20270318T224500
 DTEND;TZID=Europe/London:20270319T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:8ca28d7000d9e9f2ff17@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 15 March 
  to Thursday 18 March 2027\n\nSource: TfL planned track closures\, correct 
- at Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackcl
+ at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackcl
  osures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans ca
  n change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/
  status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or e
@@ -531,12 +531,12 @@ BEGIN:VEVENT
 SUMMARY:⛔ Weaver line: No service on the entire line until 10:15
 DTSTART;TZID=Europe/London:20270328T043000
 DTEND;TZID=Europe/London:20270328T101500
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:b5c519fd984200f0683d@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line until 1
  0:15\nDates as listed by TfL: Sunday 28 March 2027\n\nSource: TfL planned 
- track closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/ap
+ track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/ap
  i/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8
  f&type=document\nPlans can change. Check before you travel: https://tfl.go
  v.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cal
@@ -550,13 +550,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270329T224500
 DTEND;TZID=Europe/London:20270330T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:07a02966e68aff3722b5@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Monday 29 March to Thursday 1 April 2027\n\nSource: TfL planned track clos
- ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
+ ures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document
  /plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=doc
  ument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-
  dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, no
@@ -570,13 +570,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270330T224500
 DTEND;TZID=Europe/London:20270331T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:53077c6a0d7aa8082346@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Monday 29 March to Thursday 1 April 2027\n\nSource: TfL planned track clos
- ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
+ ures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document
  /plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=doc
  ument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-
  dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, no
@@ -590,13 +590,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270331T224500
 DTEND;TZID=Europe/London:20270401T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:6cc248a692eb74b2c20c@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Monday 29 March to Thursday 1 April 2027\n\nSource: TfL planned track clos
- ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
+ ures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document
  /plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=doc
  ument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-
  dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, no
@@ -610,13 +610,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270401T224500
 DTEND;TZID=Europe/London:20270402T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:25b9a95363257baf1505@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Monday 29 March to Thursday 1 April 2027\n\nSource: TfL planned track clos
- ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
+ ures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document
  /plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=doc
  ument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-
  dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, no
@@ -629,13 +629,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford after 22:45
 DTSTART;TZID=Europe/London:20270426T224500
 DTEND;TZID=Europe/London:20270427T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:0eea489f355ee22692d9@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 26 April to
   Thursday 29 April 2027\n\nSource: TfL planned track closures\, correct at
-  Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclos
+  Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclos
  ures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
@@ -648,13 +648,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford after 22:45
 DTSTART;TZID=Europe/London:20270427T224500
 DTEND;TZID=Europe/London:20270428T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:0882526243680f9e825d@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 26 April to
   Thursday 29 April 2027\n\nSource: TfL planned track closures\, correct at
-  Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclos
+  Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclos
  ures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
@@ -667,13 +667,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford after 22:45
 DTSTART;TZID=Europe/London:20270428T224500
 DTEND;TZID=Europe/London:20270429T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:74b43d11c9682be79fd5@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 26 April to
   Thursday 29 April 2027\n\nSource: TfL planned track closures\, correct at
-  Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclos
+  Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclos
  ures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
@@ -686,13 +686,13 @@ BEGIN:VEVENT
 SUMMARY:🌙 Weaver line: Hackney Downs to Chingford after 22:45
 DTSTART;TZID=Europe/London:20270429T224500
 DTEND;TZID=Europe/London:20270430T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:0236b58818d859489125@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Chingford after 22:45\nDates as listed by TfL: Monday 26 April to
   Thursday 29 April 2027\n\nSource: TfL planned track closures\, correct at
-  Monday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclos
+  Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclos
  ures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can 
  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/st
  atus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or end
@@ -705,12 +705,12 @@ BEGIN:VEVENT
 SUMMARY:⛔ Weaver line: No service on the entire line until 10:15
 DTSTART;TZID=Europe/London:20270509T043000
 DTEND;TZID=Europe/London:20270509T101500
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:34f576a8a1b1cb46a3c5@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line until 1
  0:15\nDates as listed by TfL: Sunday 9 May 2027\n\nSource: TfL planned tra
- ck closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/d
+ ck closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/d
  ocument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&t
  ype=document\nPlans can change. Check before you travel: https://tfl.gov.u
  k/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calend
@@ -724,13 +724,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270510T224500
 DTEND;TZID=Europe/London:20270511T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:271e4d14d7ad8dbebcc0@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Monday 10 May to Thursday 13 May 2027\n\nSource: TfL planned track closure
- s\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/pl
+ s\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/pl
  annedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=docume
  nt\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr
  -overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not p
@@ -744,13 +744,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270511T224500
 DTEND;TZID=Europe/London:20270512T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:ee0f2b30accd5d10202b@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Monday 10 May to Thursday 13 May 2027\n\nSource: TfL planned track closure
- s\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/pl
+ s\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/pl
  annedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=docume
  nt\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr
  -overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not p
@@ -764,13 +764,13 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270512T224500
 DTEND;TZID=Europe/London:20270513T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:95c1ed370985c74f4601@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Monday 10 May to Thursday 13 May 2027\n\nSource: TfL planned track closure
- s\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/pl
+ s\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/pl
  annedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=docume
  nt\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr
  -overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not p
@@ -784,17 +784,112 @@ SUMMARY:🌙 Weaver line: Hackney Downs to Enfield Town and Cheshunt\, aft
  er 22:45
 DTSTART;TZID=Europe/London:20270513T224500
 DTEND;TZID=Europe/London:20270514T013000
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:5c5172289558d9828013@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
  Downs to Enfield Town and Cheshunt\, after 22:45\nDates as listed by TfL: 
  Monday 10 May to Thursday 13 May 2027\n\nSource: TfL planned track closure
- s\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/pl
+ s\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/pl
  annedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=docume
  nt\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr
  -overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not p
  roduced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
+DTSTART;TZID=Europe/London:20270607T224500
+DTEND;TZID=Europe/London:20270608T013000
+DTSTAMP:20261214T000000Z
+UID:69664d31f6398b4bbca5@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
+ Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 7 June to
+  Wednesday 9 June 2027\n\nSource: TfL planned track closures\, correct at 
+ Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosu
+ res.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can c
+ hange. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/sta
+ tus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endo
+ rsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
+DTSTART;TZID=Europe/London:20270608T224500
+DTEND;TZID=Europe/London:20270609T013000
+DTSTAMP:20261214T000000Z
+UID:aa1e3cb51ec88d989cc1@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
+ Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 7 June to
+  Wednesday 9 June 2027\n\nSource: TfL planned track closures\, correct at 
+ Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosu
+ res.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can c
+ hange. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/sta
+ tus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endo
+ rsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Weaver line: Hackney Downs to Chingford\, after 22:45
+DTSTART;TZID=Europe/London:20270609T224500
+DTEND;TZID=Europe/London:20270610T013000
+DTSTAMP:20261214T000000Z
+UID:94a5547858e59c12151a@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nHackney 
+ Downs to Chingford\, after 22:45\nDates as listed by TfL: Monday 7 June to
+  Wednesday 9 June 2027\n\nSource: TfL planned track closures\, correct at 
+ Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosu
+ res.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can c
+ hange. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/sta
+ tus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endo
+ rsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌙 Weaver line: Liverpool Street to Chingford\, northbound only
+ \, after 23:45
+DTSTART;TZID=Europe/London:20270610T234500
+DTEND;TZID=Europe/London:20270611T013000
+DTSTAMP:20261214T000000Z
+UID:d1302798acc7c536e68d@tfl-closures
+CATEGORIES:Closure in the late evening or overnight only
+DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nLiverpoo
+ l Street to Chingford\, northbound only\, after 23:45\nDates as listed by 
+ TfL: Thursday 10 June 2027\n\nSource: TfL planned track closures\, correct
+  at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackc
+ losures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans c
+ an change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground
+ /status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or 
+ endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⛔ Weaver line: No service on the entire line until 10:15
+DTSTART;TZID=Europe/London:20270620T043000
+DTEND;TZID=Europe/London:20270620T101500
+DTSTAMP:20261214T000000Z
+UID:f00bdc3a066a25afc63e@tfl-closures
+CATEGORIES:Whole line closed
+DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line until 1
+ 0:15\nDates as listed by TfL: Sunday 20 June 2027\n\nSource: TfL planned t
+ rack closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api
+ /document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f
+ &type=document\nPlans can change. Check before you travel: https://tfl.gov
+ .uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cale
+ ndar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

@@ -34,16 +34,16 @@ BEGIN:VEVENT
 SUMMARY:⚠️ DLR: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:f8d9b68090bbdfa09039@tfl-closures
 CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 14 December 2026. It may have been cancelled or not yet added\, so chec
+ of 15 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
- nday 16 November 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
+ nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
@@ -56,15 +56,15 @@ BEGIN:VEVENT
 SUMMARY:⛔ DLR: No service on Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:871bf4b18f97728d077b@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 14 December 2026): DOCKLANDS LIGHT RAILWAY: Christmas Day\, 25
+ e\, checked 15 December 2026): DOCKLANDS LIGHT RAILWAY: Christmas Day\, 25
   December\, no service throughout the network. Services resume on Boxing D
  ay morning to a revised Sunday timetable.\n\nSource: TfL planned track clo
- sures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/documen
+ sures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/documen
  t/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=do
  cument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube
  -dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, n
@@ -77,15 +77,15 @@ BEGIN:VEVENT
 SUMMARY:🚧 DLR: Poplar to Stratford and West India Quay
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:8303a4552bad19123106@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nPoplar to Stratford and West I
  ndia Quay\nDates as listed by TfL: Sunday 17 January 2027\n\nTfL live stat
- us (Part Closure\, checked 14 December 2026): DOCKLANDS LIGHT RAILWAY: Sun
+ us (Part Closure\, checked 15 December 2026): DOCKLANDS LIGHT RAILWAY: Sun
  day 17 January\, no service between West India Quay\, Poplar and Stratford
  . Use local London Buses services.\n\nSource: TfL planned track closures\,
-  correct at Monday 16 November 2026. https://tfl.gov.uk/api/document/plann
+  correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/plann
  edtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document
  \nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-o
  verground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not pro
@@ -98,14 +98,14 @@ BEGIN:VEVENT
 SUMMARY:🚧 DLR: Tower Gateway to Shadwell
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:52423187ec0a46a9906a@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nTower Gateway to Shadwell\nDat
  es as listed by TfL: Sunday 24 January 2027\n\nTfL live status (Part Closu
- re\, checked 14 December 2026): DOCKLANDS LIGHT RAILWAY: Sunday 24 January
+ re\, checked 15 December 2026): DOCKLANDS LIGHT RAILWAY: Sunday 24 January
  \, no service between Shadwell and Tower Gateway.\n\nSource: TfL planned t
- rack closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api
+ rack closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api
  /document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f
  &type=document\nPlans can change. Check before you travel: https://tfl.gov
  .uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cale
@@ -118,12 +118,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 DLR: Custom House to Beckton
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:cf11ebc6f1b17a4b36cf@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nCustom House to Beckton\nDates
   as listed by TfL: Saturday 6 February to Sunday 7 February 2027\n\nSource
- : TfL planned track closures\, correct at Monday 16 November 2026. https:/
+ : TfL planned track closures\, correct at Monday 14 December 2026. https:/
  /tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a4
  3b-3de08a097b8f&type=document\nPlans can change. Check before you travel: 
  https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\n
@@ -136,12 +136,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 DLR: Tower Gateway to Shadwell
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:747b1d1df08a4a3feaa1@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nTower Gateway to Shadwell\nDat
  es as listed by TfL: Sunday 28 February 2027\n\nSource: TfL planned track 
- closures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/docu
+ closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/docu
  ment/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type
  =document\nPlans can change. Check before you travel: https://tfl.gov.uk/t
  ube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
@@ -154,12 +154,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 DLR: Poplar to Stratford and West India Quay
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:4ba695a7746bd9c75b2a@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nPoplar to Stratford and West I
  ndia Quay\nDates as listed by TfL: Saturday 13 March to Sunday 14 March 20
- 27\n\nSource: TfL planned track closures\, correct at Monday 16 November 2
+ 27\n\nSource: TfL planned track closures\, correct at Monday 14 December 2
  026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-
  e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before 
  you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL
@@ -173,12 +173,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 DLR: Tower Gateway to Shadwell
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:f59cc02e9fe347bce3a6@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nTower Gateway to Shadwell\nDat
  es as listed by TfL: Sunday 21 March 2027\n\nSource: TfL planned track clo
- sures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/documen
+ sures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/documen
  t/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=do
  cument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube
  -dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, n
@@ -191,12 +191,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 DLR: Poplar to Stratford\; Westferry to Canning Town
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270330
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:9f75b4b27c80f645e058@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nPoplar to Stratford\nWestferry
   to Canning Town\nDates as listed by TfL: Friday 26 March to Monday 29 Mar
- ch 2027\n\nSource: TfL planned track closures\, correct at Monday 16 Novem
+ ch 2027\n\nSource: TfL planned track closures\, correct at Monday 14 Decem
  ber 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc
  98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check be
  fore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered b
@@ -210,12 +210,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 DLR: Tower Gateway to Shadwell
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:3e9b99037d24954d052c@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nTower Gateway to Shadwell\nDat
  es as listed by TfL: Sunday 4 April 2027\n\nSource: TfL planned track clos
- ures\, correct at Monday 16 November 2026. https://tfl.gov.uk/api/document
+ ures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document
  /plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=doc
  ument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-
  dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, no
@@ -228,12 +228,12 @@ BEGIN:VEVENT
 SUMMARY:🚧 DLR: Westferry and Poplar to Lewisham
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270504
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:0c5f82b9fc856890442b@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWestferry and Poplar to Lewish
  am\nDates as listed by TfL: Saturday 1 May to Monday 3 May 2027\n\nSource:
-  TfL planned track closures\, correct at Monday 16 November 2026. https://
+  TfL planned track closures\, correct at Monday 14 December 2026. https://
  tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43
  b-3de08a097b8f&type=document\nPlans can change. Check before you travel: h
  ttps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nU
@@ -246,17 +246,35 @@ BEGIN:VEVENT
 SUMMARY:🚧 DLR: Bank and Tower Gateway to Poplar and West India Quay
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270510
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261214T000000Z
 UID:a4947d033da6fdbdc308@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nBank and Tower Gateway to Popl
  ar and West India Quay\nDates as listed by TfL: Saturday 8 May to Sunday 9
-  May 2027\n\nSource: TfL planned track closures\, correct at Monday 16 Nov
+  May 2027\n\nSource: TfL planned track closures\, correct at Monday 14 Dec
  ember 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=ac
  cc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check 
  before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered
   by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Trans
  port for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚧 DLR: Poplar to Beckton
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+DTSTAMP:20261214T000000Z
+UID:03c57b3f8d92d3e86e2f@tfl-closures
+CATEGORIES:Part of the line closed
+DESCRIPTION:🚧 Part of the line closed\n\nPoplar to Beckton\nDates as li
+ sted by TfL: Saturday 12 June to Sunday 13 June 2027\n\nSource: TfL planne
+ d track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/
+ api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097
+ b8f&type=document\nPlans can change. Check before you travel: https://tfl.
+ gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial c
+ alendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
