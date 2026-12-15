@@ -33,6 +33,7 @@ jobs:
       - run: python -m pytest -q
 
       - name: Build calendars
+        id: build
         env:
           TFL_APP_KEY: ${{ secrets.TFL_APP_KEY }}   # optional
           PDF_URL: ${{ vars.PDF_URL }}              # optional: pin the PDF if auto-discovery breaks
@@ -55,3 +56,12 @@ jobs:
             git commit -m "Update calendars ($(date -u +%Y-%m-%d))"
             git push
           fi
+
+      # The calendars above are published with everything that could be read.
+      # If any closure couldn't be read, fail here so GitHub emails you; the
+      # job summary lists the rows.
+      - name: Check every closure was read
+        if: steps.build.outputs.unreadable != '0'
+        run: |
+          echo "::error::${{ steps.build.outputs.unreadable }} closure(s) in the PDF couldn't be read and are missing from the calendars. See the job summary."
+          exit 1

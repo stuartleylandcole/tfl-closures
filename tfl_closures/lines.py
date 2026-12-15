@@ -37,6 +37,9 @@ LINES = [
 
 BY_ID = {l.id: l for l in LINES}
 
+# Lines with a Night Tube service on Friday and Saturday nights
+NIGHT_TUBE_LINES = ["central", "jubilee", "northern", "piccadilly", "victoria"]
+
 
 def _norm(s: str) -> str:
     return " ".join(s.lower().replace("&", "and").replace(",", " ").split())
@@ -79,6 +82,9 @@ _ALIASES = {
     "ifs cloud cable car": ["london-cable-car"],
     "london underground": [l.id for l in LINES if l.mode == "tube"],
     "london overground": [l.id for l in LINES if l.mode == "overground"],
+    # Rows about the Night Tube as a whole (e.g. none on New Year's night)
+    "london underground night tube": NIGHT_TUBE_LINES,
+    "night tube": NIGHT_TUBE_LINES,
 }
 
 

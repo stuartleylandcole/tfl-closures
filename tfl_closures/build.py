@@ -230,7 +230,30 @@ def main(argv: list[str] | None = None) -> int:
           f"{len(events)} events published; live status {'used' if live_ok else 'not used'}")
     for line in warnings + live_report:
         print("  •", line)
+    report_unreadable(unreadable)
     return 0
+
+
+def report_unreadable(unreadable: list[str]) -> None:
+    """Flag rows we couldn't turn into events.
+
+    The calendars are still published with everything else. In GitHub Actions
+    the count goes to a step output, and a later workflow step fails the job,
+    so GitHub emails the owner with the rows in the job summary.
+    """
+    for row in unreadable:
+        print(f"::error title=Closure the code couldn't read::{row}")
+    if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(summary, "a") as f:
+            if unreadable:
+                f.write(f"## {len(unreadable)} closure(s) the code couldn't read\n\n"
+                        "These are missing from the calendars until the parser is updated:\n\n")
+                f.writelines(f"- `{r}`\n" for r in unreadable)
+            else:
+                f.write("Every closure in the PDF was read.\n")
+    if output := os.environ.get("GITHUB_OUTPUT"):
+        with open(output, "a") as f:
+            f.write(f"unreadable={len(unreadable)}\n")
 
 
 if __name__ == "__main__":

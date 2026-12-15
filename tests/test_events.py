@@ -112,3 +112,11 @@ def test_date_typos():
 def test_year_rollover():
     assert _resolve_date("Sunday 23 May", date(2026, 11, 16), None, []) == date(2027, 5, 23)
     assert _resolve_date("Saturday 21 November", date(2026, 11, 16), None, []) == date(2026, 11, 21)
+
+
+def test_no_night_tube_on_any_line():
+    evs = events_from_row(row(["No Night Tube service will operate on any Tube lines during Friday night"],
+                              date(2027, 1, 1), date(2027, 1, 2), "London Underground Night Tube"))
+    assert sorted(e.line_id for e in evs) == ["central", "jubilee", "northern", "piccadilly", "victoria"]
+    assert all(e.kind == NIGHT_CLOSED for e in evs)
+    assert (evs[0].window.start, evs[0].window.end) == (datetime(2027, 1, 2, 0, 30), datetime(2027, 1, 2, 5, 30))
