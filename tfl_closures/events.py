@@ -162,47 +162,94 @@ def _nights(text: str, start: date, end: date) -> list[date]:
 
 def windows_for(text: str, start: date, end: date) -> tuple[list[Window], bool]:
     """Return (windows, is_night_only) for a section's time phrases."""
+    ws, night, _ = _windows(text, start, end)
+    return ws, night
+
+
+NIGHT_PHRASES = [
+    r"(?:including )?(?:during )?(?:the )?(?:(?:friday and saturday|friday|saturday) )?"
+    r"(?:no )?night (?:tube|overground)(?: service| hours)?(?: only)?",
+    r"(?:on |during )?(?:friday and saturday|friday|saturday) night",
+]
+
+
+def _windows(text: str, start: date, end: date) -> tuple[list[Window], bool, list[tuple[int, int]]]:
+    """Like windows_for, plus the character spans of the time phrases it used.
+
+    The spans let check_section() spot time phrases that nothing understood.
+    """
     t = text.lower()
     dt = datetime.combine
+    used: list[tuple[int, int]] = []
+
+    def use(*matches):
+        for m in matches:
+            if m:
+                used.append(m.span())
+
+    def use_night_phrases():
+        for pat in NIGHT_PHRASES:
+            for m in re.finditer(pat, t):
+                used.append(m.span())
 
     # "after 23:00 on Saturday and until 09:00 on Sunday" / "after 19:30 on Saturday until 12:00 on Sunday"
     m = re.search(rf"after {TIME}(?: on)? (\w+day),?(?: and)? until {TIME}(?: on)? (\w+day)", t)
     if m:
+        use(m)
         d1 = _first_weekday(m[2], start, end) or start
         d2 = _first_weekday(m[4], d1, end + timedelta(days=1)) or end
-        return [Window(dt(d1, _t(m[1])), dt(d2, _t(m[3])), False)], False
+        return [Window(dt(d1, _t(m[1])), dt(d2, _t(m[3])), False)], False, used
 
     # "after 23:00 Saturday and all day Sunday"
     m = re.search(rf"after {TIME}(?: on)? (\w+day) and all day (\w+day)", t)
     if m:
+        use(m)
         d1 = _first_weekday(m[2], start, end) or start
         d2 = _first_weekday(m[3], d1, end + timedelta(days=1)) or end
-        return [Window(dt(d1, _t(m[1])), dt(d2 + timedelta(days=1), SERVICE_END), False)], False
+        return [Window(dt(d1, _t(m[1])), dt(d2 + timedelta(days=1), SERVICE_END), False)], False, used
+
+    # "during Friday Night Tube and until 14:00 on Saturday": overnight, carrying on into the day
+    m = re.search(rf"during (friday|saturday) night (?:tube|overground)(?: only)?,? and until {TIME}(?: on)? (\w+day)", t)
+    if m:
+        use(m)
+        night = _first_weekday(m[1], start - timedelta(days=1), end) or start
+        d2 = _first_weekday(m[3], night + timedelta(days=1), end + timedelta(days=1)) or end
+        return [Window(dt(night + timedelta(days=1), NIGHT_START), dt(d2, _t(m[2])), False)], False, used
 
     night = re.search(r"night (tube|overground)", t) and not re.search(r"including", t)
     night = night or re.search(r"no night (overground|tube) service", t)
     if night:
         ws = []
+        m_between = re.search(rf"between {TIME} and {TIME}", t)
+        m_after = re.search(rf"after {TIME}", t)
         for d in _nights(t, start, end):
             morning = d + timedelta(days=1)
             s, e = NIGHT_START, NIGHT_END
-            if m := re.search(rf"between {TIME} and {TIME}", t):
-                s, e = _t(m[1]), _t(m[2])
-            elif m := re.search(rf"after {TIME}", t):
-                s = _t(m[1])
+            if m_between:
+                s, e = _t(m_between[1]), _t(m_between[2])
+            elif m_after:
+                s = _t(m_after[1])
             ws.append(Window(dt(morning, s), dt(morning, e), False))
         if ws:
-            return ws, True
+            use(m_between or m_after)
+            use_night_phrases()
+            return ws, True, used
+
+    if re.search(r"including", t):
+        # "including during Saturday Night Tube": the closure is continuous
+        use_night_phrases()
 
     ws = []
     m_until = re.search(rf"until {TIME}", t)
     m_after = re.search(rf"after {TIME}", t)
     m_between = re.search(rf"between {TIME} and {TIME}", t)
     if m_between:
+        use(m_between)
         for d in _days(start, end):
             ws.append(Window(dt(d, _t(m_between[1])), dt(d, _t(m_between[2])), False))
-        return ws, False
+        return ws, False, used
     if m_until or m_after:
+        use(m_until, m_after)
         for d in _days(start, end):
             if m_until:
                 ws.append(Window(dt(d, SERVICE_START), dt(d, _t(m_until[1])), False))
@@ -212,9 +259,36 @@ def windows_for(text: str, start: date, end: date) -> tuple[list[Window], bool]:
                 day = d + timedelta(days=1) if a < time(4) else d
                 ws.append(Window(dt(day, a), dt(d + timedelta(days=1), SERVICE_END), False))
         evening_only = bool(m_after and not m_until and _t(m_after[1]) >= time(19))
-        return ws, evening_only
+        return ws, evening_only, used
 
-    return [Window(start, end, True)], False
+    return [Window(start, end, True)], False, used
+
+
+# Words that change *when* a closure applies. If one of these is left over
+# after the time handling above, the event's times may be wrong.
+TIME_WORDS = re.compile(
+    # "between Paddington and Maidenhead" is a place, so only count from/between before a time
+    r"\b(?:from|between) \d{1,2}(?:[:.]\d{2})?(?: ?(?:am|pm))?"
+    r"|\d{1,2}[:.]\d{2}|\b\d{1,2} ?(?:am|pm)\b|\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)s?\b"
+    r"|\b(?:until|till|after|before|midnight|midday|noon|morning|afternoon|evening"
+    r"|overnight|night|all day|first train|last train|every|each|except|only on|weekdays?|weekends?)\b")
+# Wording we know how to classify. Anything else could be put in the wrong category.
+KNOWN_SHAPE = re.compile(
+    r"\bto\b|no service|not stop|reduced service|finish earlier|closed|no night (?:tube|overground)")
+
+
+def check_section(text: str, start: date, end: date) -> list[str]:
+    """Reasons this section may be shown wrongly (empty if it's fully understood)."""
+    problems = []
+    _, _, used = _windows(text, start, end)
+    t = text.lower()
+    leftover = [m.group(0) for m in TIME_WORDS.finditer(t)
+                if not any(a <= m.start() and m.end() <= b for a, b in used)]
+    if leftover:
+        problems.append("time wording not understood: " + ", ".join(f"'{w}'" for w in dict.fromkeys(leftover)))
+    if not KNOWN_SHAPE.search(t):
+        problems.append("couldn't tell what kind of closure this is")
+    return problems
 
 
 # ---------------------------------------------------------------- rows -> events
@@ -225,6 +299,25 @@ def _fmt_range(start: date, end: date) -> str:
     return f"{start:%A %-d %B} to {end:%A %-d %B %Y}"
 
 
+UNSURE_NOTE = ("This entry uses wording the calendar doesn't fully understand, so its times or "
+               "type may be wrong. Check TfL's wording above.")
+
+
+def row_issues(row: Row) -> list[str]:
+    """Everything about a PDF row that the code couldn't handle with confidence.
+
+    Date typos that were corrected with a stated assumption are not included:
+    they're listed separately as assumptions.
+    """
+    issues = [w for w in row.warnings if not w.startswith("TfL's PDF says")]
+    if row.start and not row.end_raw:
+        issues.append("No end date found; assumed it ends on the start date")
+    if row.start:
+        for sec in split_sections(row)[0]:
+            issues += [f"'{sec}': {p}" for p in check_section(sec, row.start, row.end or row.start)]
+    return issues
+
+
 def events_from_row(row: Row) -> list[Event]:
     if not row.start or not row.line_ids:
         return []
@@ -233,7 +326,10 @@ def events_from_row(row: Row) -> list[Event]:
     groups: dict[tuple, list[tuple[str, str]]] = {}
     order: list[tuple] = []
     window_of: dict[tuple, Window] = {}
+    unsure: set[str] = set()
     for sec in sections:
+        if check_section(sec, row.start, end):
+            unsure.add(sec)
         kind = classify(sec)
         wins, night_only = windows_for(sec, row.start, end)
         if kind == PART_CLOSED and night_only:
@@ -251,11 +347,14 @@ def events_from_row(row: Row) -> list[Event]:
         items = groups[k]
         kind = min((i[0] for i in items), key=SEVERITY.index)
         title = "; ".join(s for _, s in items)
+        warnings = list(row.warnings)
+        if any(s in unsure for _, s in items):
+            warnings.append(UNSURE_NOTE)
         for line_id in row.line_ids:
             events.append(Event(
                 line_id=line_id, kind=kind, title_text=title, window=window_of[k],
                 sections=[s for _, s in items], notes=notes,
-                row_dates=_fmt_range(row.start, end), warnings=list(row.warnings)))
+                row_dates=_fmt_range(row.start, end), warnings=list(warnings)))
     return events
 
 

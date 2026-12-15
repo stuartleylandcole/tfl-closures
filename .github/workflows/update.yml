@@ -57,11 +57,12 @@ jobs:
             git push
           fi
 
-      # The calendars above are published with everything that could be read.
-      # If any closure couldn't be read, fail here so GitHub emails you; the
-      # job summary lists the rows.
-      - name: Check every closure was read
-        if: steps.build.outputs.unreadable != '0'
+      # The calendars above are published with everything that could be handled.
+      # If anything couldn't be (a row it can't read, wording it doesn't
+      # understand, live status down), fail here so GitHub emails you; the job
+      # summary lists each problem.
+      - name: Check everything was handled
+        if: steps.build.outputs.issues != '0'
         run: |
-          echo "::error::${{ steps.build.outputs.unreadable }} closure(s) in the PDF couldn't be read and are missing from the calendars. See the job summary."
+          echo "::error::${{ steps.build.outputs.issues }} thing(s) couldn't be handled and may be missing or wrong in the calendars. See the job summary."
           exit 1

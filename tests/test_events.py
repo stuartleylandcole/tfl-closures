@@ -120,3 +120,40 @@ def test_no_night_tube_on_any_line():
     assert sorted(e.line_id for e in evs) == ["central", "jubilee", "northern", "piccadilly", "victoria"]
     assert all(e.kind == NIGHT_CLOSED for e in evs)
     assert (evs[0].window.start, evs[0].window.end) == (datetime(2027, 1, 2, 0, 30), datetime(2027, 1, 2, 5, 30))
+
+
+def test_night_tube_carrying_on_into_the_day():
+    (w,), night = windows_for("West Hampstead to Stanmore, during Friday Night Tube and until 14:00 on Saturday",
+                              date(2027, 4, 2), date(2027, 4, 3))
+    assert (w.start, w.end) == (datetime(2027, 4, 3, 0, 30), datetime(2027, 4, 3, 14, 0))
+    assert not night
+
+
+def test_everything_in_both_pdfs_is_understood():
+    from pathlib import Path
+    from tfl_closures.events import check_section, split_sections
+    from tfl_closures.pdf_parser import parse_pdf
+    for pdf in [Path("data/closures.pdf"), Path(__file__).parent / "fixtures" / "plannedtrackclosures-2026-11-16.pdf"]:
+        if not pdf.exists():
+            continue
+        for r in parse_pdf(str(pdf)).rows:
+            for s in split_sections(r)[0]:
+                assert check_section(s, r.start, r.end) == [], (r.page, s)
+
+
+def test_unknown_wording_is_reported():
+    from tfl_closures.events import check_section
+    d = date(2027, 4, 4)
+    assert "'from 21:00'" in check_section("Paddington to Reading from 21:00", d, d)[0]
+    assert "'before'" in check_section("Paddington to Reading before 06:00", d, d)[0]
+    # two times in one section: only the first "until" is used, so flag the second
+    assert check_section("Paddington to Abbey Wood until 10:30, Paddington to Ealing Broadway until 07:45", d, d)
+    assert check_section("Paddington to Reading on Saturday", d, d)
+    assert check_section("Buses replace trains", d, d) == ["couldn't tell what kind of closure this is"]
+    # these are fine
+    assert check_section("Reduced service between Paddington and Maidenhead", d, d) == []
+    assert check_section("Euston to Kilburn High Road, until 12:00 and after 20:30", d, d) == []
+    assert check_section("Hammersmith to Heathrow during Friday Night Tube",
+                         date(2027, 2, 26), date(2027, 2, 27)) == []
+    # ...but a Friday Night Tube phrase with no Friday night in its dates is flagged
+    assert check_section("Hammersmith to Heathrow during Friday Night Tube", d, d)

@@ -28,7 +28,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 from . import live
-from .events import events_from_row, merge_repeats
+from .events import events_from_row, merge_repeats, row_issues
 from .feeds import write_feeds
 from .page import render
 from .pdf_parser import parse_pdf
@@ -161,12 +161,20 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     # 2. Rows -> events
-    events, unreadable, warnings = [], [], []
+    events, unreadable, warnings, issues = [], [], [], []
     for row in parsed.rows:
         evs = events_from_row(row)
+        where = f"Page {row.page}, {row.line_label or 'unknown line'}, {row.start_raw or '?'}"
+        reasons = row_issues(row)
         if not evs:
             unreadable.append(f"p{row.page}: {row.line_label!r} {row.start_raw!r} {row.description!r}")
-        warnings.extend(f"p{row.page} {row.line_label}: {w}" for w in row.warnings)
+            reasons = reasons or ["couldn't be turned into a calendar event"]
+            issues.append(f"{where}: MISSING from the calendars. {'; '.join(reasons)}. "
+                          f"TfL's wording: {row.description!r}")
+        elif reasons:
+            issues.append(f"{where}: shown, but may be wrong. {'; '.join(reasons)}")
+        warnings.extend(f"p{row.page} {row.line_label}: {w}" for w in row.warnings
+                        if w.startswith("TfL's PDF says"))
         events.extend(evs)
     events = merge_repeats(events)
     pdf_event_count = len(events)
@@ -201,6 +209,7 @@ def main(argv: list[str] | None = None) -> int:
             live_ok = True
         except Exception as e:  # noqa: BLE001
             live_report = [f"Live status unavailable: {e}"]
+            issues.append(f"TfL live status couldn't be used, so strikes and late changes are missing: {e}")
 
     # Drop events that finished more than 2 weeks ago
     cutoff = today - timedelta(days=14)
@@ -220,6 +229,7 @@ def main(argv: list[str] | None = None) -> int:
         "events_per_feed": counts,
         "date_warnings": warnings,
         "unreadable_rows": unreadable,
+        "issues": issues,
         "live_report": live_report,
     }
     status_path.write_text(json.dumps(status, indent=2, ensure_ascii=False) + "\n")
@@ -230,30 +240,35 @@ def main(argv: list[str] | None = None) -> int:
           f"{len(events)} events published; live status {'used' if live_ok else 'not used'}")
     for line in warnings + live_report:
         print("  •", line)
-    report_unreadable(unreadable)
+    report_issues(issues, warnings)
     return 0
 
 
-def report_unreadable(unreadable: list[str]) -> None:
-    """Flag rows we couldn't turn into events.
+def report_issues(issues: list[str], assumptions: list[str]) -> None:
+    """Flag anything the code couldn't handle with confidence.
 
     The calendars are still published with everything else. In GitHub Actions
     the count goes to a step output, and a later workflow step fails the job,
-    so GitHub emails the owner with the rows in the job summary.
+    so GitHub emails the owner. The job summary lists each problem.
     """
-    for row in unreadable:
-        print(f"::error title=Closure the code couldn't read::{row}")
+    for issue in issues:
+        print(f"::error title=Needs attention::{issue}")
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(summary, "a") as f:
-            if unreadable:
-                f.write(f"## {len(unreadable)} closure(s) the code couldn't read\n\n"
-                        "These are missing from the calendars until the parser is updated:\n\n")
-                f.writelines(f"- `{r}`\n" for r in unreadable)
+            if issues:
+                f.write(f"## {len(issues)} thing(s) the code couldn't handle\n\n"
+                        "The calendars were published with everything else. Each of these "
+                        "is missing or may be shown wrongly until the code is updated:\n\n")
+                f.writelines(f"- {i}\n" for i in issues)
             else:
-                f.write("Every closure in the PDF was read.\n")
+                f.write("## Everything in the PDF was understood\n")
+            if assumptions:
+                f.write("\n### Typos in TfL's PDF that were corrected\n\n"
+                        "These don't fail the job; each event says what was assumed.\n\n")
+                f.writelines(f"- {a}\n" for a in assumptions)
     if output := os.environ.get("GITHUB_OUTPUT"):
         with open(output, "a") as f:
-            f.write(f"unreadable={len(unreadable)}\n")
+            f.write(f"issues={len(issues)}\n")
 
 
 if __name__ == "__main__":
