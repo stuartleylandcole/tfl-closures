@@ -41,7 +41,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 16 December 2026. It may have been cancelled or not yet added\, so chec
+ of 17 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
  nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
@@ -61,7 +61,7 @@ UID:f9daa130c57d2c8ffbbc@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 16 December 2026): LONDON TRAMS: Christmas Day\, 25 December\,
+ e\, checked 17 December 2026): LONDON TRAMS: Christmas Day\, 25 December\,
   no service throughout the network. Services resume on Boxing Day morning 
  to a revised Sunday timetable.\n\nSource: TfL planned track closures\, cor
  rect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtr
