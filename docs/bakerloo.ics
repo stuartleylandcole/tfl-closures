@@ -31,28 +31,6 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:📢 Bakerloo: Bakerloo Line: No service between Queen's Park and 
- Elephant & Caste and SEVERE DELAYS on…
-DTSTART;TZID=Europe/London:20261219T105040
-DTEND;TZID=Europe/London:20261219T135304
-DTSTAMP:20261214T000000Z
-UID:45d03a698eea7be8bc2d@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nBakerloo Line: No service between Queen's Park and Elephant & C
- aste and SEVERE DELAYS on the rest of the line due to an earlier customer 
- incident. Tickets are being accepted on London Buses\, Lioness line and Lo
- ndon Northwestern services via reasonable route.\n\nFrom TfL's live status
-  (Part Suspended)\, checked 19 December 2026.\n\nPlans can change. Check b
- efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
- by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
- ort for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚠️ Bakerloo: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
