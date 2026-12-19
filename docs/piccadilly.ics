@@ -40,7 +40,7 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
- e for last train/tram times\n\nTfL live status (Part Closure\, checked 18 
+ e for last train/tram times\n\nTfL live status (Part Closure\, checked 19 
  December 2026): PICCADILLY LINE: Christmas Eve\, 24 December\, no service 
  between Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services i
  nstead.\n\nSource: TfL planned track closures\, correct at Monday 14 Decem
@@ -63,13 +63,13 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRayners Lane to Uxbridge\nDate
  s as listed by TfL: Thursday 24 December to Sunday 3 January 2027\nTfL's P
  DF lists this closure in more than one week\; it's shown here as one event
- .\n\nTfL live status (Part Closure\, checked 18 December 2026): PICCADILLY
+ .\n\nTfL live status (Part Closure\, checked 19 December 2026): PICCADILLY
   LINE: Christmas Eve\, 24 December\, no service between Rayners Lane and U
  xbridge. Please use METROPOLITAN LINE services instead.\nTfL live status (
- Part Closure\, checked 18 December 2026): PICCADILLY LINE: Boxing Day\, 26
+ Part Closure\, checked 19 December 2026): PICCADILLY LINE: Boxing Day\, 26
   December to Sunday 3 January\, no service between Rayners Lane and Uxbrid
  ge. Please use METROPOLITAN LINE services instead.\nTfL live status (Plann
- ed Closure\, checked 18 December 2026): LONDON UNDERGROUND: Christmas Day
+ ed Closure\, checked 19 December 2026): LONDON UNDERGROUND: Christmas Day
  \, 25 December\, no service on any line. Services resume on Boxing Day mor
  ning to a revised Sunday timetable. No Night Tube services operate on Chri
  stmas Eve or Boxing Day.\n\nSource: TfL planned track closures\, correct a
@@ -91,7 +91,7 @@ UID:e8e637ba24f2d3771e77@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 18 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 19 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
  or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
@@ -115,7 +115,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNo Night
   Tube service will operate on any Tube lines during Friday night\nDates as
   listed by TfL: Friday 1 January to Saturday 2 January 2027\n\nTfL live st
- atus (Part Closure\, checked 18 December 2026): PICCADILLY LINE: Boxing Da
+ atus (Part Closure\, checked 19 December 2026): PICCADILLY LINE: Boxing Da
  y\, 26 December to Sunday 3 January\, no service between Rayners Lane and 
  Uxbridge. Please use METROPOLITAN LINE services instead.\n\nSource: TfL pl
  anned track closures\, correct at Monday 14 December 2026. https://tfl.gov
@@ -136,7 +136,7 @@ UID:29820c0c092c273033a9@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nActon Town to Uxbridge\nDates 
  as listed by TfL: Saturday 16 January to Sunday 17 January 2027\n\nTfL liv
- e status (Part Closure\, checked 18 December 2026): PICCADILLY LINE: Satur
+ e status (Part Closure\, checked 19 December 2026): PICCADILLY LINE: Satur
  day 16 and Sunday 17 January\, no service between Acton Town and Uxbridge.
   There will also be no METROPOLITAN LINE service between Harrow-on-the-Hil
  l and Uxbridge. Replacement buses operate.\n\nSource: TfL planned track cl

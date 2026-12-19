@@ -31,6 +31,28 @@ TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+SUMMARY:📢 Bakerloo: Bakerloo Line: No service between Queen's Park and 
+ Elephant & Caste and SEVERE DELAYS on…
+DTSTART;TZID=Europe/London:20261219T105040
+DTEND;TZID=Europe/London:20261219T135304
+DTSTAMP:20261214T000000Z
+UID:45d03a698eea7be8bc2d@tfl-closures
+CATEGORIES:Update from TfL's live status (not in the planned closures list
+ )
+DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
+ s list)\n\nBakerloo Line: No service between Queen's Park and Elephant & C
+ aste and SEVERE DELAYS on the rest of the line due to an earlier customer 
+ incident. Tickets are being accepted on London Buses\, Lioness line and Lo
+ ndon Northwestern services via reasonable route.\n\nFrom TfL's live status
+  (Part Suspended)\, checked 19 December 2026.\n\nPlans can change. Check b
+ efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
+ by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
+ ort for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚠️ Bakerloo: Services will finish earlier than normal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
@@ -41,7 +63,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 18 December 2026. It may have been cancelled or not yet added\, so chec
+ of 19 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
  nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
@@ -61,7 +83,7 @@ UID:7608fa7a3db4ea6b8161@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 18 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 19 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
  or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
@@ -83,7 +105,7 @@ UID:a952d8aa25369ee40a29@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nQueen's Park to Harrow & Weald
  stone\nDates as listed by TfL: Saturday 23 January to Sunday 24 January 20
- 27\n\nTfL live status (Part Closure\, checked 18 December 2026): BAKERLOO 
+ 27\n\nTfL live status (Part Closure\, checked 19 December 2026): BAKERLOO 
  LINE: Saturday 23 and Sunday 24 January\, no service between Queens Park a
  nd Harrow & Wealdstone. There will also be no LIONESS LINE service between
   Euston and Watford Junction. LONDON NORTH WESTERN RAILWAY trains continue

@@ -6,7 +6,7 @@
   "pdf_event_count": 409,
   "live_status_used": true,
   "events_per_feed": {
-    "bakerloo": 6,
+    "bakerloo": 7,
     "central": 16,
     "circle": 6,
     "district": 18,
@@ -27,7 +27,7 @@
     "windrush": 57,
     "tram": 4,
     "london-cable-car": 19,
-    "all": 433
+    "all": 434
   },
   "date_warnings": [
     "p8 Central: TfL's PDF says 'Sunday 30 January', but 30 January 2027 is a Saturday. Assumed Sunday 31 January.",
@@ -39,7 +39,6 @@
   "unreadable_rows": [],
   "issues": [],
   "live_report": [
-    "Not in live status: 🚧 Mildmay line: Willesden Junction to Shepherd's Bush, southbound only, until 06:15 (Fri 18 Dec)",
     "Not in live status: ⚠️ Elizabeth line: Reduced service between West Drayton and Maidenhead (Sat 19 Dec)",
     "Not in live status: ⚠️ Bakerloo: Services will finish earlier than normal (Thu 24 Dec)",
     "Not in live status: ⚠️ Central: Services will finish earlier than normal (Thu 24 Dec)",
@@ -59,6 +58,7 @@
     "Not in live status: ⚠️ Waterloo & City: Services will finish earlier than normal (Thu 24 Dec)",
     "Not in live status: ⚠️ Weaver line: Services will finish earlier than normal (Thu 24 Dec)",
     "Not in live status: ⚠️ Windrush line: Services will finish earlier than normal (Thu 24 Dec)",
+    "Live only: Bakerloo: Bakerloo Line: No service between Queen's Park and Elephant & Caste and SEVERE DELAYS on… (Sat 19 Dec 10:50)",
     "Live only: Lioness line: Sunday 27 December, the 0645 first train from Euston to Watford Junction will start from… (Sun 27 Dec 06:45)",
     "Live only: IFS Cloud Cable Car: London Cable Car: Christmas Day, Friday 25 December, there will be no service on the… (Fri 25 Dec 03:30)",
     "Live only: IFS Cloud Cable Car: London Cable Car: Monday 21 until Wednesday 23 December, the London Cable Car will… (Mon 21 Dec 00:00)",
