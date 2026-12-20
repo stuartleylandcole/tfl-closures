@@ -41,7 +41,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 19 December 2026. It may have been cancelled or not yet added\, so chec
+ of 20 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
  nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
@@ -61,7 +61,7 @@ UID:871bf4b18f97728d077b@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 19 December 2026): DOCKLANDS LIGHT RAILWAY: Christmas Day\, 25
+ e\, checked 20 December 2026): DOCKLANDS LIGHT RAILWAY: Christmas Day\, 25
   December\, no service throughout the network. Services resume on Boxing D
  ay morning to a revised Sunday timetable.\n\nSource: TfL planned track clo
  sures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/documen
@@ -82,7 +82,7 @@ UID:8303a4552bad19123106@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nPoplar to Stratford and West I
  ndia Quay\nDates as listed by TfL: Sunday 17 January 2027\n\nTfL live stat
- us (Part Closure\, checked 19 December 2026): DOCKLANDS LIGHT RAILWAY: Sun
+ us (Part Closure\, checked 20 December 2026): DOCKLANDS LIGHT RAILWAY: Sun
  day 17 January\, no service between West India Quay\, Poplar and Stratford
  . Use local London Buses services.\n\nSource: TfL planned track closures\,
   correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/plann
@@ -103,7 +103,7 @@ UID:52423187ec0a46a9906a@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nTower Gateway to Shadwell\nDat
  es as listed by TfL: Sunday 24 January 2027\n\nTfL live status (Part Closu
- re\, checked 19 December 2026): DOCKLANDS LIGHT RAILWAY: Sunday 24 January
+ re\, checked 20 December 2026): DOCKLANDS LIGHT RAILWAY: Sunday 24 January
  \, no service between Shadwell and Tower Gateway.\n\nSource: TfL planned t
  rack closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api
  /document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f

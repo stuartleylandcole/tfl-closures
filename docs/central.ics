@@ -41,7 +41,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 19 December 2026. It may have been cancelled or not yet added\, so chec
+ of 20 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
  nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
@@ -61,7 +61,7 @@ UID:544e4d0f5049ad76b4f4@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 19 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 20 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
  or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
@@ -83,7 +83,7 @@ UID:1fc3a45f9f7955ed4993@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
  and Northolt\nDates as listed by TfL: Saturday 26 December 2026\n\nTfL liv
- e status (Part Closure\, checked 19 December 2026): CENTRAL LINE: Boxing D
+ e status (Part Closure\, checked 20 December 2026): CENTRAL LINE: Boxing D
  ay\, 26 December\, no service between White City and Ealing Broadway / Nor
  tholt. Replacement bus services operate.\n\nSource: TfL planned track clos
  ures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document
@@ -126,12 +126,12 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
  rch to Ealing Broadway during Saturday Night Tube only\nDates as listed by
   TfL: Saturday 2 January to Sunday 3 January 2027\n\nTfL live status (Part
-  Closure\, checked 19 December 2026): CENTRAL LINE: Sunday 3 January\, bet
+  Closure\, checked 20 December 2026): CENTRAL LINE: Sunday 3 January\, bet
  ween 0215 and 0445\, no service between Marble Arch and Ealing Broadway. R
  eplacement bus service CL1 operates between Marble Arch and Ealing Broadwa
  y via Lancaster Gate\, Queensway\, Notting Hill Gate\, Holland Park\, Shep
  herds Bush\, White City\, East Acton\, North Acton\, West Acton and Ealing
-  Common.\nTfL live status (Part Closure\, checked 19 December 2026): CENTR
+  Common.\nTfL live status (Part Closure\, checked 20 December 2026): CENTR
  AL LINE: Sunday 3 January\, from 0445\, no service between White City and 
  Ealing Broadway / West Ruislip. Replacement bus services operate.\n\nSourc
  e: TfL planned track closures\, correct at Monday 14 December 2026. https:
@@ -152,12 +152,12 @@ UID:9c6eedca91c9204b1310@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhite City to Ealing Broadway 
  and West Ruislip\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL liv
- e status (Part Closure\, checked 19 December 2026): CENTRAL LINE: Sunday 3
+ e status (Part Closure\, checked 20 December 2026): CENTRAL LINE: Sunday 3
   January\, between 0215 and 0445\, no service between Marble Arch and Eali
  ng Broadway. Replacement bus service CL1 operates between Marble Arch and 
  Ealing Broadway via Lancaster Gate\, Queensway\, Notting Hill Gate\, Holla
  nd Park\, Shepherds Bush\, White City\, East Acton\, North Acton\, West Ac
- ton and Ealing Common.\nTfL live status (Part Closure\, checked 19 Decembe
+ ton and Ealing Common.\nTfL live status (Part Closure\, checked 20 Decembe
  r 2026): CENTRAL LINE: Sunday 3 January\, from 0445\, no service between W
  hite City and Ealing Broadway / West Ruislip. Replacement bus services ope
  rate.\n\nSource: TfL planned track closures\, correct at Monday 14 Decembe
@@ -178,12 +178,17 @@ DTSTAMP:20261214T000000Z
 UID:6bbf2d2b4fe84097b15c@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nNortholt to West Ruislip\nDate
- s as listed by TfL: Saturday 30 January 2027\n\nSource: TfL planned track 
- closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/docu
- ment/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type
- =document\nPlans can change. Check before you travel: https://tfl.gov.uk/t
- ube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar
- \, not produced or endorsed by Transport for London.
+ s as listed by TfL: Saturday 30 January 2027\n\nTfL live status (Part Clos
+ ure\, checked 20 December 2026): CENTRAL LINE: Saturday 30 January\, all d
+ ay\, and until 0215 Sunday 31 January\, no service between Northolt and We
+ st Ruislip. Replacement bus service CL2 operates between Northolt and Hill
+ ingdon (for Metropolitan line) via South Ruislip\, Ruislip Gardens\, West 
+ Ruislip and Ickenham (Long Lane\, for Metropolitan line).\n\nSource: TfL p
+ lanned track closures\, correct at Monday 14 December 2026. https://tfl.go
+ v.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de0
+ 8a097b8f&type=document\nPlans can change. Check before you travel: https:/
+ /tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnoffic
+ ial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -200,12 +205,17 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nMarble A
  rch to Ealing Broadway during Saturday Night Tube only\nDates as listed by
   TfL: Saturday 30 January to Sunday 31 January 2027\n\n⚠️ TfL's PDF sa
  ys 'Sunday 30 January'\, but 30 January 2027 is a Saturday. Assumed Sunday
-  31 January.\n\nSource: TfL planned track closures\, correct at Monday 14 
- December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id
- =accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Che
- ck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowe
- red by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tr
- ansport for London.
+  31 January.\n\nTfL live status (Part Closure\, checked 20 December 2026):
+  CENTRAL LINE: Saturday 30 January\, all day\, and until 0215 Sunday 31 Ja
+ nuary\, no service between Northolt and West Ruislip. Replacement bus serv
+ ice CL2 operates between Northolt and Hillingdon (for Metropolitan line) v
+ ia South Ruislip\, Ruislip Gardens\, West Ruislip and Ickenham (Long Lane
+ \, for Metropolitan line).\n\nSource: TfL planned track closures\, correct
+  at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackc
+ losures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans c
+ an change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground
+ /status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or 
+ endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
