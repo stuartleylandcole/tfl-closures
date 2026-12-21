@@ -41,7 +41,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 20 December 2026. It may have been cancelled or not yet added\, so chec
+ of 21 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
  nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
@@ -61,7 +61,7 @@ UID:f96f7c6bdf5643fa4eb0@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 20 December 2026): LIBERTY LINE: Christmas Day\, 25 December\,
+ e\, checked 21 December 2026): LIBERTY LINE: Christmas Day\, 25 December\,
   and Boxing Day\, 26 December\, no service on the line. Services resume on
   Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL planned 
  track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/ap
@@ -82,7 +82,7 @@ UID:c2088a0cbe274b15f465@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\nDates 
  as listed by TfL: Saturday 26 December 2026\n\nTfL live status (Planned Cl
- osure\, checked 20 December 2026): LIBERTY LINE: Christmas Day\, 25 Decemb
+ osure\, checked 21 December 2026): LIBERTY LINE: Christmas Day\, 25 Decemb
  er\, and Boxing Day\, 26 December\, no service on the line. Services resum
  e on Sunday 27 December to a revised Sunday timetable.\n\nSource: TfL plan
  ned track closures\, correct at Monday 14 December 2026. https://tfl.gov.u
@@ -103,7 +103,7 @@ UID:c0f18e9f3083a099d96a@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRomford to Upminster\nDates as
   listed by TfL: Saturday 9 January to Sunday 10 January 2027\n\nTfL live s
- tatus (Planned Closure\, checked 20 December 2026): LIBERTY LINE: Saturday
+ tatus (Planned Closure\, checked 21 December 2026): LIBERTY LINE: Saturday
   9 and Sunday 10 January\, no service between Romford and Upminster. Use l
  ocal London Buses services 165 248 and 370 instead.\n\nSource: TfL planned
   track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/a
@@ -124,7 +124,7 @@ UID:5b2c6e7ee5d6ceb0d48d@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRomford to Upminster\nDates as
   listed by TfL: Saturday 16 January to Sunday 17 January 2027\n\nTfL live 
- status (Planned Closure\, checked 20 December 2026): LIBERTY LINE: Saturda
+ status (Planned Closure\, checked 21 December 2026): LIBERTY LINE: Saturda
  y 16 and Sunday 17 January\, no service between Romford and Upminster. Use
   local London Buses services 165 248 and 370 instead.\n\nSource: TfL plann
  ed track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk
@@ -145,7 +145,7 @@ UID:4a2ae7aeab409a35aebe@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRomford to Upminster\nDates as
   listed by TfL: Saturday 23 January to Sunday 24 January 2027\n\nTfL live 
- status (Planned Closure\, checked 20 December 2026): LIBERTY LINE: Sunday 
+ status (Planned Closure\, checked 21 December 2026): LIBERTY LINE: Sunday 
  24 January\, no service between Romford and Upminster. Use local London Bu
  ses services 165 248 and 370 instead.\n\nSource: TfL planned track closure
  s\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/pl
@@ -165,12 +165,15 @@ DTSTAMP:20261214T000000Z
 UID:421286a0f099c015f3a9@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRomford to Upminster\nDates as
-  listed by TfL: Sunday 31 January 2027\n\nSource: TfL planned track closur
- es\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/p
- lannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=docum
- ent\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dl
- r-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not 
- produced or endorsed by Transport for London.
+  listed by TfL: Sunday 31 January 2027\n\nTfL live status (Planned Closure
+ \, checked 21 December 2026): LIBERTY LINE: Sunday 31 January\, no service
+  between Romford and Upminster. Use local London Buses services 165 248 an
+ d 370 instead.\n\nSource: TfL planned track closures\, correct at Monday 1
+ 4 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
+ id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. C
+ heck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPo
+ wered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by 
+ Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
