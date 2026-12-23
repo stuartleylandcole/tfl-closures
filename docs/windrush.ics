@@ -41,7 +41,7 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\n⚠️ Not showing on TfL's live status as 
- of 22 December 2026. It may have been cancelled or not yet added\, so chec
+ of 23 December 2026. It may have been cancelled or not yet added\, so chec
  k before you travel.\n\nSource: TfL planned track closures\, correct at Mo
  nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
  s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
@@ -61,7 +61,7 @@ UID:9a9a76d37a7e5d0307d1@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 22 December 2026): WINDRUSH LINE: Christmas Day\, 25 December
+ e\, checked 23 December 2026): WINDRUSH LINE: Christmas Day\, 25 December
  \, no service throughout the line. Services resume on Boxing Day morning t
  o a revised Sunday timetable.\n\nSource: TfL planned track closures\, corr
  ect at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtra
@@ -83,10 +83,10 @@ UID:ac9deaa76f662c9e88d2@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to New Cross and 
  Clapham Junction\nSydenham to Crystal Palace\nDates as listed by TfL: Satu
- rday 26 December 2026\n\nTfL live status (Part Closure\, checked 22 Decemb
+ rday 26 December 2026\n\nTfL live status (Part Closure\, checked 23 Decemb
  er 2026): WINDRUSH LINE: Boxing Day\, 26 December\, no service between Sur
  rey Quays and Battersea Park / Clapham Junction / New Cross.\nTfL live sta
- tus (Part Closure\, checked 22 December 2026): WINDRUSH LINE: Boxing Day\,
+ tus (Part Closure\, checked 23 December 2026): WINDRUSH LINE: Boxing Day\,
   26 December\, no service between Sydenham and Crystal Palace.\n\nSource: 
  TfL planned track closures\, correct at Monday 14 December 2026. https://t
  fl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b
@@ -110,7 +110,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWINDRUSH LINE: Sunday 27 December\, no service between Surrey Q
  uays and New Cross. Customers should use Windrush Line services to New Cro
  ss Gate and then walk or use local bus routes 53\, 177 or 453.\n\nFrom TfL
- 's live status (Part Closure)\, checked 22 December 2026.\n\nPlans can cha
+ 's live status (Part Closure)\, checked 23 December 2026.\n\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
  ed by Transport for London.
@@ -132,7 +132,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  ars Day 1 January\, no service between Surrey Quays and New Cross. Custome
  rs should use Windrush Line services to New Cross Gate and then walk or us
  e local bus routes 53\, 177 or 453.\n\nFrom TfL's live status (Part Closur
- e)\, checked 22 December 2026.\n\nPlans can change. Check before you trave
+ e)\, checked 23 December 2026.\n\nPlans can change. Check before you trave
  l: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Dat
  a\nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -148,7 +148,7 @@ UID:85be7758c55088b735c2@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSydenham to Crystal Palace\nDa
  tes as listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Clos
- ure\, checked 22 December 2026): WINDRUSH LINE: Sunday 10 January\, no ser
+ ure\, checked 23 December 2026): WINDRUSH LINE: Sunday 10 January\, no ser
  vice between Sydenham and Crystal Palace. Please use London Buses connecti
  ons between Anerley and Crystal Palace.\n\nSource: TfL planned track closu
  res\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/
@@ -171,7 +171,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
  y TfL: Monday 18 January to Wednesday 20 January 2027\n\nTfL live status (
- Part Closure\, checked 22 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
+ Part Closure\, checked 23 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
  ay 19 and Wednesday 20 January\, after 2330 each evening\, no service betw
  een New Cross Gate and West Croydon / Crystal Palace. Rail replacement bus
  es will run as follows: The bus for Crystal Palace will depart London Brid
@@ -205,7 +205,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
  y TfL: Monday 18 January to Wednesday 20 January 2027\n\nTfL live status (
- Part Closure\, checked 22 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
+ Part Closure\, checked 23 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
  ay 19 and Wednesday 20 January\, after 2330 each evening\, no service betw
  een New Cross Gate and West Croydon / Crystal Palace. Rail replacement bus
  es will run as follows: The bus for Crystal Palace will depart London Brid
@@ -239,7 +239,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
  y TfL: Monday 18 January to Wednesday 20 January 2027\n\nTfL live status (
- Part Closure\, checked 22 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
+ Part Closure\, checked 23 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
  ay 19 and Wednesday 20 January\, after 2330 each evening\, no service betw
  een New Cross Gate and West Croydon / Crystal Palace. Rail replacement bus
  es will run as follows: The bus for Crystal Palace will depart London Brid
@@ -271,7 +271,7 @@ UID:d7251cfa93b99d986f9f@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWandsworth Road to Clapham Jun
  ction\nDates as listed by TfL: Sunday 31 January 2027\n\nTfL live status (
- Part Closure\, checked 22 December 2026): WINDRUSH LINE: Sunday 31 January
+ Part Closure\, checked 23 December 2026): WINDRUSH LINE: Sunday 31 January
  \, no service between Wandsworth Road and Clapham Junction. Trains are div
  erted to/from Battersea Park for connecting SOUTHERN services to/from Clap
  ham Junction.\n\nSource: TfL planned track closures\, correct at Monday 14
