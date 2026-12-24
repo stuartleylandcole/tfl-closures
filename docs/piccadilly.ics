@@ -40,15 +40,15 @@ CATEGORIES:Reduced service or trains not stopping at some stations
 DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
- e for last train/tram times\n\nTfL live status (Part Closure\, checked 23 
+ e for last train/tram times\n\nTfL live status (Part Closure\, checked 24 
  December 2026): PICCADILLY LINE: Christmas Eve\, 24 December\, no service 
- between Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services i
- nstead.\n\nSource: TfL planned track closures\, correct at Monday 14 Decem
- ber 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc
- 98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check be
- fore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered b
- y TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transpo
- rt for London.
+ between Rayners Lane and Uxbridge due to our amended Christmas timetable. 
+ Please use METROPOLITAN LINE services instead.\n\nSource: TfL planned trac
+ k closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/do
+ cument/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&ty
+ pe=document\nPlans can change. Check before you travel: https://tfl.gov.uk
+ /tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calenda
+ r\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -63,21 +63,31 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nRayners Lane to Uxbridge\nDate
  s as listed by TfL: Thursday 24 December to Sunday 3 January 2027\nTfL's P
  DF lists this closure in more than one week\; it's shown here as one event
- .\n\nTfL live status (Part Closure\, checked 23 December 2026): PICCADILLY
-  LINE: Christmas Eve\, 24 December\, no service between Rayners Lane and U
- xbridge. Please use METROPOLITAN LINE services instead.\nTfL live status (
- Part Closure\, checked 23 December 2026): PICCADILLY LINE: Boxing Day\, 26
-  December to Sunday 3 January\, no service between Rayners Lane and Uxbrid
- ge. Please use METROPOLITAN LINE services instead.\nTfL live status (Plann
- ed Closure\, checked 23 December 2026): LONDON UNDERGROUND: Christmas Day
- \, 25 December\, no service on any line. Services resume on Boxing Day mor
- ning to a revised Sunday timetable. No Night Tube services operate on Chri
- stmas Eve or Boxing Day.\n\nSource: TfL planned track closures\, correct a
- t Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclo
- sures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can
-  change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/s
- tatus/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or en
- dorsed by Transport for London.
+ .\n\nTfL live status (Part Closure\, checked 24 December 2026): PICCADILLY
+  LINE: Boxing Day\, 26 December to Sunday 3 January\, no service between R
+ ayners Lane and Uxbridge. Please use METROPOLITAN LINE services instead.\n
+ TfL live status (Planned Closure\, checked 24 December 2026): LONDON UNDER
+ GROUND: Christmas Day\, 25 December\, no service on any line. Services res
+ ume on Boxing Day morning to a revised Sunday timetable. No Night Tube ser
+ vices operate on Christmas Eve or Boxing Day.\nTfL live status (Reduced Se
+ rvice\, checked 24 December 2026): PICCADILLY LINE STRIKE ACTION: Thursday
+  31 December and New Years Day 1 January: Strike action by TSSA service co
+ ntrol staff on the Piccadilly line is planned on Thursday 31 December 2026
+  and New Years Day 1 January 2027. If strike action goes ahead\, Piccadill
+ y line services will be reduced from 1300 31 December\, with little or no 
+ service expected after this time. There will be no Piccadilly line service
+  during the night on New Year's Eve. On New Years Day 1 January\, Piccadil
+ ly line services are expected to be disrupted throughout the day\, with li
+ ttle or no service expected. District line services between Earl's Court a
+ nd Ealing Broadway/Richmond will also be disrupted due to shared infrastru
+ cture with the Piccadilly line. Please plan ahead\, allow more time for yo
+ ur journey and check the latest information at tfl.gov.uk/strikes before t
+ ravelling.\n\nSource: TfL planned track closures\, correct at Monday 14 De
+ cember 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=a
+ ccc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check
+  before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowere
+ d by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tran
+ sport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -91,7 +101,7 @@ UID:e8e637ba24f2d3771e77@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
   listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 23 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
+ e\, checked 24 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
  mber\, no service on any line. Services resume on Boxing Day morning to a 
  revised Sunday timetable. No Night Tube services operate on Christmas Eve 
  or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
@@ -115,10 +125,10 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNo Night
   Tube service will operate on any Tube lines during Friday night\nDates as
   listed by TfL: Friday 1 January to Saturday 2 January 2027\n\nTfL live st
- atus (Part Closure\, checked 23 December 2026): PICCADILLY LINE: Boxing Da
+ atus (Part Closure\, checked 24 December 2026): PICCADILLY LINE: Boxing Da
  y\, 26 December to Sunday 3 January\, no service between Rayners Lane and 
  Uxbridge. Please use METROPOLITAN LINE services instead.\nTfL live status 
- (Reduced Service\, checked 23 December 2026): PICCADILLY LINE STRIKE ACTIO
+ (Reduced Service\, checked 24 December 2026): PICCADILLY LINE STRIKE ACTIO
  N: Thursday 31 December and New Years Day 1 January: Strike action by TSSA
   service control staff on the Piccadilly line is planned on Thursday 31 De
  cember 2026 and New Years Day 1 January 2027. If strike action goes ahead
@@ -149,7 +159,7 @@ UID:29820c0c092c273033a9@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nActon Town to Uxbridge\nDates 
  as listed by TfL: Saturday 16 January to Sunday 17 January 2027\n\nTfL liv
- e status (Part Closure\, checked 23 December 2026): PICCADILLY LINE: Satur
+ e status (Part Closure\, checked 24 December 2026): PICCADILLY LINE: Satur
  day 16 and Sunday 17 January\, no service between Acton Town and Uxbridge.
   There will also be no METROPOLITAN LINE service between Harrow-on-the-Hil
  l and Uxbridge. Replacement buses operate.\n\nSource: TfL planned track cl
@@ -174,10 +184,10 @@ DESCRIPTION:🚧 Part of the line closed\n\nCockfosters to Heathrow\, incl
  uding Saturday Night Tube\nDates as listed by TfL: Saturday 30 January to 
  Sunday 31 January 2027\n\n⚠️ TfL's PDF says 'Sunday 30 January'\, but 
  30 January 2027 is a Saturday. Assumed Sunday 31 January.\n\nTfL live stat
- us (Part Closure\, checked 23 December 2026): PICCADILLY LINE: Saturday 30
+ us (Part Closure\, checked 24 December 2026): PICCADILLY LINE: Saturday 30
   and Sunday 31 January\, no service between Rayners Lane and Uxbridge. Ple
  ase use METROPOLITAN LINE services instead.\nTfL live status (Part Closure
- \, checked 23 December 2026): PICCADILLY LINE: Saturday 30 January\, from 
+ \, checked 24 December 2026): PICCADILLY LINE: Saturday 30 January\, from 
  0430\, and all day Sunday 31 January\, including Saturday Night Tube\, no 
  service between Cockfosters and Heathrow. Trains continue to operate durin
  g the day between Acton Town and Rayners Lane. Use ELIZABETH LINE services
