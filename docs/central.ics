@@ -41,15 +41,13 @@ DESCRIPTION:⚠️ Reduced service or trains not stopping at some stations
  \n\nServices will finish earlier than normal\nDates as listed by TfL: Thur
  sday 24 December 2026\nPlease check the TfL Journey Planner nearer the tim
  e for last train/tram times\n\nTfL live status (Minor Delays\, checked 24 
- December 2026): Central Line: Minor delays between North Acton and Ealing 
- Broadway/West Ruislip\, and between Leytonstone and Epping/Hainault via Ne
- wbury Park due to train cancellations. GOOD SERVICE on the rest of the lin
- e.\n\nSource: TfL planned track closures\, correct at Monday 14 December 2
- 026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-
- e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before 
- you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL
-  Open Data\nUnofficial calendar\, not produced or endorsed by Transport fo
- r London.
+ December 2026): Central Line: Minor delays due to train cancellations.\n\n
+ Source: TfL planned track closures\, correct at Monday 14 December 2026. h
+ ttps://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-4
+ 7b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before you tr
+ avel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open 
+ Data\nUnofficial calendar\, not produced or endorsed by Transport for Lond
+ on.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
