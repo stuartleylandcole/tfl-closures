@@ -58,16 +58,12 @@ DTSTAMP:20261214T000000Z
 UID:6e8e74242517c3ee4794@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on Christmas Day\nDates as
-  listed by TfL: Friday 25 December 2026\n\nTfL live status (Planned Closur
- e\, checked 25 December 2026): LONDON UNDERGROUND: Christmas Day\, 25 Dece
- mber\, no service on any line. Services resume on Boxing Day morning to a 
- revised Sunday timetable. No Night Tube services operate on Christmas Eve 
- or Boxing Day.\n\nSource: TfL planned track closures\, correct at Monday 1
- 4 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?
- id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. C
- heck before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPo
- wered by TfL Open Data\nUnofficial calendar\, not produced or endorsed by 
- Transport for London.
+  listed by TfL: Friday 25 December 2026\n\nSource: TfL planned track closu
+ res\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/
+ plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=docu
+ ment\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-d
+ lr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not
+  produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -85,7 +81,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nMETROPOLITAN LINE: New Years Day\, 1 January\, between 0200 and
   0900\, no service between Baker Street and Aldgate. Use CIRCLE and HAMMER
  SMITH & CITY LINE services instead.\n\nFrom TfL's live status (Part Closur
- e)\, checked 25 December 2026.\n\nPlans can change. Check before you trave
+ e)\, checked 26 December 2026.\n\nPlans can change. Check before you trave
  l: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Dat
  a\nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -101,7 +97,7 @@ UID:fa822b7ba436aef26838@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHarrow-on-the-Hill to Uxbridge
  \nDates as listed by TfL: Saturday 16 January to Sunday 17 January 2027\n
- \nTfL live status (Part Closure\, checked 25 December 2026): METROPOLITAN 
+ \nTfL live status (Part Closure\, checked 26 December 2026): METROPOLITAN 
  LINE: Saturday 16 and Sunday 17 January\, no service between Harrow-on-the
  -Hill and Uxbridge. There will also be no PICCADILLY LINE service between 
  Acton Town and Uxbridge. Replacement buses operate.\n\nSource: TfL planned
