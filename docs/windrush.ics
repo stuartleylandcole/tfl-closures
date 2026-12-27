@@ -78,16 +78,12 @@ UID:ac9deaa76f662c9e88d2@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSurrey Quays to New Cross and 
  Clapham Junction\nSydenham to Crystal Palace\nDates as listed by TfL: Satu
- rday 26 December 2026\n\nTfL live status (Part Closure\, checked 26 Decemb
- er 2026): WINDRUSH LINE: Boxing Day\, 26 December\, no service between Sur
- rey Quays and Battersea Park / Clapham Junction / New Cross.\nTfL live sta
- tus (Part Closure\, checked 26 December 2026): WINDRUSH LINE: Boxing Day\,
-  26 December\, no service between Sydenham and Crystal Palace.\n\nSource: 
- TfL planned track closures\, correct at Monday 14 December 2026. https://t
- fl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b
- -3de08a097b8f&type=document\nPlans can change. Check before you travel: ht
- tps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUn
- official calendar\, not produced or endorsed by Transport for London.
+ rday 26 December 2026\n\nSource: TfL planned track closures\, correct at M
+ onday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosur
+ es.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can ch
+ ange. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/stat
+ us/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endor
+ sed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -105,7 +101,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWINDRUSH LINE: Sunday 27 December\, no service between Surrey Q
  uays and New Cross. Customers should use Windrush Line services to New Cro
  ss Gate and then walk or use local bus routes 53\, 177 or 453.\n\nFrom TfL
- 's live status (Part Closure)\, checked 26 December 2026.\n\nPlans can cha
+ 's live status (Part Closure)\, checked 27 December 2026.\n\nPlans can cha
  nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
  s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
  ed by Transport for London.
@@ -127,7 +123,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  ars Day 1 January\, no service between Surrey Quays and New Cross. Custome
  rs should use Windrush Line services to New Cross Gate and then walk or us
  e local bus routes 53\, 177 or 453.\n\nFrom TfL's live status (Part Closur
- e)\, checked 26 December 2026.\n\nPlans can change. Check before you trave
+ e)\, checked 27 December 2026.\n\nPlans can change. Check before you trave
  l: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Dat
  a\nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -143,7 +139,7 @@ UID:85be7758c55088b735c2@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nSydenham to Crystal Palace\nDa
  tes as listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Clos
- ure\, checked 26 December 2026): WINDRUSH LINE: Sunday 10 January\, no ser
+ ure\, checked 27 December 2026): WINDRUSH LINE: Sunday 10 January\, no ser
  vice between Sydenham and Crystal Palace. Please use London Buses connecti
  ons between Anerley and Crystal Palace.\n\nSource: TfL planned track closu
  res\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/
@@ -166,7 +162,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
  y TfL: Monday 18 January to Wednesday 20 January 2027\n\nTfL live status (
- Part Closure\, checked 26 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
+ Part Closure\, checked 27 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
  ay 19 and Wednesday 20 January\, after 2330 each evening\, no service betw
  een New Cross Gate and West Croydon / Crystal Palace. Rail replacement bus
  es will run as follows: The bus for Crystal Palace will depart London Brid
@@ -200,7 +196,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
  y TfL: Monday 18 January to Wednesday 20 January 2027\n\nTfL live status (
- Part Closure\, checked 26 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
+ Part Closure\, checked 27 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
  ay 19 and Wednesday 20 January\, after 2330 each evening\, no service betw
  een New Cross Gate and West Croydon / Crystal Palace. Rail replacement bus
  es will run as follows: The bus for Crystal Palace will depart London Brid
@@ -234,7 +230,7 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNew Cros
  s Gate to Crystal Palace and West Croydon\, after 23:00\nDates as listed b
  y TfL: Monday 18 January to Wednesday 20 January 2027\n\nTfL live status (
- Part Closure\, checked 26 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
+ Part Closure\, checked 27 December 2026): WINDRUSH LINE: Monday 18\, Tuesd
  ay 19 and Wednesday 20 January\, after 2330 each evening\, no service betw
  een New Cross Gate and West Croydon / Crystal Palace. Rail replacement bus
  es will run as follows: The bus for Crystal Palace will depart London Brid
@@ -266,7 +262,7 @@ UID:d7251cfa93b99d986f9f@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWandsworth Road to Clapham Jun
  ction\nDates as listed by TfL: Sunday 31 January 2027\n\nTfL live status (
- Part Closure\, checked 26 December 2026): WINDRUSH LINE: Sunday 31 January
+ Part Closure\, checked 27 December 2026): WINDRUSH LINE: Sunday 31 January
  \, no service between Wandsworth Road and Clapham Junction. Trains are div
  erted to/from Battersea Park for connecting SOUTHERN services to/from Clap
  ham Junction.\n\nSource: TfL planned track closures\, correct at Monday 14
