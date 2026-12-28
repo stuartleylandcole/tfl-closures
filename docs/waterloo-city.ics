@@ -80,7 +80,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWATERLOO & CITY LINE: Boxing Day\, 26 December\, Sunday 27 and 
  Monday 28 December\, no service on the line.\n\nFrom TfL's live status (Pl
- anned Closure)\, checked 27 December 2026.\n\nPlans can change. Check befo
+ anned Closure)\, checked 28 December 2026.\n\nPlans can change. Check befo
  re you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by 
  TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transport
   for London.
@@ -91,32 +91,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:📢 Waterloo & City: Waterloo & City line: service operates 0600 
  until 0030\, Monday to Friday only
-DTSTART;TZID=Europe/London:20261227T000000
-DTEND;TZID=Europe/London:20261227T011500
-DTSTAMP:20261214T000000Z
-UID:88f4b824ba693e1b0e8a@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nWaterloo & City line: service operates 0600 until 0030\, Monday
-  to Friday only. There is no service on Saturdays\, Sundays and on bank/pu
- blic holidays. Services finish at around 2320 Christmas Eve. The line does
-  not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
- w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
-  https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
- \nUnofficial calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:📢 Waterloo & City: Waterloo & City line: service operates 0600 
- until 0030\, Monday to Friday only
-DTSTART;TZID=Europe/London:20261227T041500
+DTSTART;TZID=Europe/London:20261228T000000
 DTEND;TZID=Europe/London:20261228T011500
 DTSTAMP:20261214T000000Z
-UID:a5edafb055723ed06ec1@tfl-closures
+UID:a773efd6f3292f9941a2@tfl-closures
 CATEGORIES:Update from TfL's live status (not in the planned closures list
  )
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
@@ -125,7 +103,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -147,7 +125,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -169,7 +147,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -188,7 +166,7 @@ CATEGORIES:Update from TfL's live status (not in the planned closures list
 DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  s list)\n\nWATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January
  \, no service on the line.\n\nFrom TfL's live status (Planned Closure)\, c
- hecked 27 December 2026.\n\nPlans can change. Check before you travel: htt
+ hecked 28 December 2026.\n\nPlans can change. Check before you travel: htt
  ps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUno
  fficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -210,7 +188,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -232,7 +210,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -254,7 +232,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -276,7 +254,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -298,7 +276,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -320,7 +298,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -342,7 +320,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -364,7 +342,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -386,7 +364,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -408,7 +386,7 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
@@ -430,7 +408,29 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  blic holidays. Services finish at around 2320 Christmas Eve. The line does
   not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
  w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
- \, checked 27 December 2026.\n\nPlans can change. Check before you travel:
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
+  https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
+ \nUnofficial calendar\, not produced or endorsed by Transport for London.
+TRANSP:TRANSPARENT
+URL:https://tfl.gov.uk/tube-dlr-overground/status/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📢 Waterloo & City: Waterloo & City line: service operates 0600 
+ until 0030\, Monday to Friday only
+DTSTART;TZID=Europe/London:20270207T041500
+DTEND;TZID=Europe/London:20270207T235900
+DTSTAMP:20261214T000000Z
+UID:e95badde14eaa0f0b51c@tfl-closures
+CATEGORIES:Update from TfL's live status (not in the planned closures list
+ )
+DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
+ s list)\n\nWaterloo & City line: service operates 0600 until 0030\, Monday
+  to Friday only. There is no service on Saturdays\, Sundays and on bank/pu
+ blic holidays. Services finish at around 2320 Christmas Eve. The line does
+  not run from Christmas Day\, 25 December to Monday 28 December\, or on Ne
+ w Years Eve and New Years Day.\n\nFrom TfL's live status (Planned Closure)
+ \, checked 28 December 2026.\n\nPlans can change. Check before you travel:
   https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data
  \nUnofficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
