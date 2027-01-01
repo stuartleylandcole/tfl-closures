@@ -63,12 +63,17 @@ DESCRIPTION:🚧 Part of the line closed\n\nRayners Lane to Uxbridge\nDate
  .\n\nTfL live status (Part Closure\, checked 1 January 2027): PICCADILLY L
  INE: Boxing Day\, 26 December to Sunday 3 January\, no service between Ray
  ners Lane and Uxbridge due to our amended Christmas timetable. Please use 
- METROPOLITAN LINE services instead.\n\nSource: TfL planned track closures
- \, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/pla
- nnedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=documen
- t\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-
- overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not pr
- oduced or endorsed by Transport for London.
+ METROPOLITAN LINE services instead.\nTfL live status (Minor Delays\, check
+ ed 1 January 2027): Piccadilly Line: No service between Rayners Lane and U
+ xbridge due to our amended Christmas timetable. Use the Metropolitan line 
+ to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane
+  / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOO
+ D SERVICE on the rest of the line.\n\nSource: TfL planned track closures\,
+  correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/plann
+ edtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document
+ \nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-o
+ verground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not pro
+ duced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -105,12 +110,17 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNo Night
  atus (Part Closure\, checked 1 January 2027): PICCADILLY LINE: Boxing Day
  \, 26 December to Sunday 3 January\, no service between Rayners Lane and U
  xbridge due to our amended Christmas timetable. Please use METROPOLITAN LI
- NE services instead.\n\nSource: TfL planned track closures\, correct at Mo
- nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
- s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
- nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
- s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
- ed by Transport for London.
+ NE services instead.\nTfL live status (Minor Delays\, checked 1 January 20
+ 27): Piccadilly Line: No service between Rayners Lane and Uxbridge due to 
+ our amended Christmas timetable. Use the Metropolitan line to complete you
+ r journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow ter
+ minals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on th
+ e rest of the line.\n\nSource: TfL planned track closures\, correct at Mon
+ day 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
+ .pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can chan
+ ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
+ /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
+ d by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

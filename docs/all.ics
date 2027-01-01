@@ -562,12 +562,17 @@ DESCRIPTION:🚧 Part of the line closed\n\nRayners Lane to Uxbridge\nDate
  .\n\nTfL live status (Part Closure\, checked 1 January 2027): PICCADILLY L
  INE: Boxing Day\, 26 December to Sunday 3 January\, no service between Ray
  ners Lane and Uxbridge due to our amended Christmas timetable. Please use 
- METROPOLITAN LINE services instead.\n\nSource: TfL planned track closures
- \, correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/pla
- nnedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=documen
- t\nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-
- overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not pr
- oduced or endorsed by Transport for London.
+ METROPOLITAN LINE services instead.\nTfL live status (Minor Delays\, check
+ ed 1 January 2027): Piccadilly Line: No service between Rayners Lane and U
+ xbridge due to our amended Christmas timetable. Use the Metropolitan line 
+ to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane
+  / Heathrow terminals due to an earlier faulty train at Knightsbridge. GOO
+ D SERVICE on the rest of the line.\n\nSource: TfL planned track closures\,
+  correct at Monday 14 December 2026. https://tfl.gov.uk/api/document/plann
+ edtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document
+ \nPlans can change. Check before you travel: https://tfl.gov.uk/tube-dlr-o
+ verground/status/\nPowered by TfL Open Data\nUnofficial calendar\, not pro
+ duced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1259,20 +1264,12 @@ DESCRIPTION:🚧 Part of the line closed\n\nWest Drayton to Slough\nDates
  Forest Gate (Romford Road)\, Manor Park (Romford Road)\, Ilford\, Seven Ki
  ngs\, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGL
  IA also operate connecting non-stop replacement bus services between Newbu
- ry Park (for Central line) and Shenfield / Ingatestone.\nTfL live status (
- Severe Delays\, checked 1 January 2027): Severe delays between Abbey Wood 
- and Heathrow Airport due to an earlier power supply failure near Paddingto
- n. London Underground is accepting tickets via reasonable routes. NO SERVI
- CE between West Drayton and Slough and between Stratford and Romford due t
- o planned engineering work. Trains that usually service the National Rail 
- platforms at Liverpool Street will not operate - all Elizabeth line trains
-  will operate from the Elizabeth line station. GOOD SERVICE on the rest of
-  the line.\n\nSource: TfL planned track closures\, correct at Monday 14 De
- cember 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=a
- ccc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check
-  before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowere
- d by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tran
- sport for London.
+ ry Park (for Central line) and Shenfield / Ingatestone.\n\nSource: TfL pla
+ nned track closures\, correct at Monday 14 December 2026. https://tfl.gov.
+ uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a
+ 097b8f&type=document\nPlans can change. Check before you travel: https://t
+ fl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficia
+ l calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1315,27 +1312,6 @@ DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
  \, checked 1 January 2027.\n\nPlans can change. Check before you travel: h
  ttps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nU
  nofficial calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:📢 Mildmay line: Mildmay Line: No service between Willesden Junc
- tion and Clapham Junction and MINOR…
-DTSTART;TZID=Europe/London:20270101T125930
-DTEND;TZID=Europe/London:20270101T164904
-DTSTAMP:20261214T000000Z
-UID:57f5da618adf22e30f9a@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nMildmay Line: No service between Willesden Junction and Clapham
-  Junction and MINOR DELAYS on the rest of the line due to train cancellati
- ons. London Underground are accepting tickets via any reasonable route.\n
- \nFrom TfL's live status (Part Suspended)\, checked 1 January 2027.\n\nPla
- ns can change. Check before you travel: https://tfl.gov.uk/tube-dlr-overgr
- ound/status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced
-  or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1392,14 +1368,14 @@ UID:9ae8c60cfec9fb07389d@tfl-closures
 CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNo Night
   Tube service will operate on any Tube lines during Friday night\nDates as
-  listed by TfL: Friday 1 January to Saturday 2 January 2027\n\nTfL live st
- atus (Minor Delays\, checked 1 January 2027): Jubilee Line: Minor delays d
- ue to train cancellations.\n\nSource: TfL planned track closures\, correct
-  at Monday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackc
- losures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans c
- an change. Check before you travel: https://tfl.gov.uk/tube-dlr-overground
- /status/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or 
- endorsed by Transport for London.
+  listed by TfL: Friday 1 January to Saturday 2 January 2027\n\n⚠️ Not 
+ showing on TfL's live status as of 1 January 2027. It may have been cancel
+ led or not yet added\, so check before you travel.\n\nSource: TfL planned 
+ track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/ap
+ i/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8
+ f&type=document\nPlans can change. Check before you travel: https://tfl.go
+ v.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cal
+ endar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1440,12 +1416,17 @@ DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNo Night
  atus (Part Closure\, checked 1 January 2027): PICCADILLY LINE: Boxing Day
  \, 26 December to Sunday 3 January\, no service between Rayners Lane and U
  xbridge due to our amended Christmas timetable. Please use METROPOLITAN LI
- NE services instead.\n\nSource: TfL planned track closures\, correct at Mo
- nday 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosure
- s.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can cha
- nge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/statu
- s/\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endors
- ed by Transport for London.
+ NE services instead.\nTfL live status (Minor Delays\, checked 1 January 20
+ 27): Piccadilly Line: No service between Rayners Lane and Uxbridge due to 
+ our amended Christmas timetable. Use the Metropolitan line to complete you
+ r journey. MINOR DELAYS between Acton Town and Rayners Lane / Heathrow ter
+ minals due to an earlier faulty train at Knightsbridge. GOOD SERVICE on th
+ e rest of the line.\n\nSource: TfL planned track closures\, correct at Mon
+ day 14 December 2026. https://tfl.gov.uk/api/document/plannedtrackclosures
+ .pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can chan
+ ge. Check before you travel: https://tfl.gov.uk/tube-dlr-overground/status
+ /\nPowered by TfL Open Data\nUnofficial calendar\, not produced or endorse
+ d by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1553,16 +1534,16 @@ UID:f5cbb8f4b9b51249e79b@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\, until
   10:15\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL live status (
- Part Closure\, checked 1 January 2027): WEAVER LINE: Sunday 3 January\, un
- til 1015\, no service between Liverpool Street and Cheshunt / Chingford / 
- Enfield Town. Use local London Buses and London Underground connections be
- tween Central London and Hackney Downs / Seven Sisters. Replacement buses 
- operate.\n\nSource: TfL planned track closures\, correct at Monday 14 Dece
- mber 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=acc
- c98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check b
- efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
- by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
- ort for London.
+ Planned Closure\, checked 1 January 2027): WEAVER LINE: Sunday 3 January\,
+  until 1015\, no service between Liverpool Street and Cheshunt / Chingford
+  / Enfield Town. Use local London Buses and London Underground connections
+  between Central London and Hackney Downs / Seven Sisters. Replacement bus
+ es operate.\n\nSource: TfL planned track closures\, correct at Monday 14 D
+ ecember 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=
+ accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Chec
+ k before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPower
+ ed by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tra
+ nsport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

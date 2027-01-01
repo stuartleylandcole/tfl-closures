@@ -133,16 +133,16 @@ UID:f5cbb8f4b9b51249e79b@tfl-closures
 CATEGORIES:Whole line closed
 DESCRIPTION:⛔ Whole line closed\n\nNo service on the entire line\, until
   10:15\nDates as listed by TfL: Sunday 3 January 2027\n\nTfL live status (
- Part Closure\, checked 1 January 2027): WEAVER LINE: Sunday 3 January\, un
- til 1015\, no service between Liverpool Street and Cheshunt / Chingford / 
- Enfield Town. Use local London Buses and London Underground connections be
- tween Central London and Hackney Downs / Seven Sisters. Replacement buses 
- operate.\n\nSource: TfL planned track closures\, correct at Monday 14 Dece
- mber 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=acc
- c98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check b
- efore you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered 
- by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Transp
- ort for London.
+ Planned Closure\, checked 1 January 2027): WEAVER LINE: Sunday 3 January\,
+  until 1015\, no service between Liverpool Street and Cheshunt / Chingford
+  / Enfield Town. Use local London Buses and London Underground connections
+  between Central London and Hackney Downs / Seven Sisters. Replacement bus
+ es operate.\n\nSource: TfL planned track closures\, correct at Monday 14 D
+ ecember 2026. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=
+ accc98cf-e761-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Chec
+ k before you travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPower
+ ed by TfL Open Data\nUnofficial calendar\, not produced or endorsed by Tra
+ nsport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
