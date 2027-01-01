@@ -79,13 +79,13 @@ CATEGORIES:Closure in the late evening or overnight only
 DESCRIPTION:🌙 Closure in the late evening or overnight only\n\nNo Night
   Tube service will operate on any Tube lines during Friday night\nDates as
   listed by TfL: Friday 1 January to Saturday 2 January 2027\n\n⚠️ Not 
- showing on TfL's live status as of 31 December 2026. It may have been canc
- elled or not yet added\, so check before you travel.\n\nSource: TfL planne
- d track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/
- api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097
- b8f&type=document\nPlans can change. Check before you travel: https://tfl.
- gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial c
- alendar\, not produced or endorsed by Transport for London.
+ showing on TfL's live status as of 1 January 2027. It may have been cancel
+ led or not yet added\, so check before you travel.\n\nSource: TfL planned 
+ track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/ap
+ i/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8
+ f&type=document\nPlans can change. Check before you travel: https://tfl.go
+ v.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cal
+ endar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -101,15 +101,15 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nKennington to Morden\, includi
  ng during Friday and Saturday Night Tube\nDates as listed by TfL: Saturday
   9 January to Sunday 10 January 2027\n\nTfL live status (Part Closure\, ch
- ecked 31 December 2026): NORTHERN LINE: From 0130 Saturday 9 and all day S
- unday 10 January\, including Friday and Saturday Night Tube\, no service b
- etween Kennington and Morden. Replacement bus services operate during the 
- day. During Night Tube hours\, please use Night Bus Route N155.\n\nSource:
-  TfL planned track closures\, correct at Monday 14 December 2026. https://
- tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43
- b-3de08a097b8f&type=document\nPlans can change. Check before you travel: h
- ttps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nU
- nofficial calendar\, not produced or endorsed by Transport for London.
+ ecked 1 January 2027): NORTHERN LINE: From 0130 Saturday 9 and all day Sun
+ day 10 January\, including Friday and Saturday Night Tube\, no service bet
+ ween Kennington and Morden. Replacement bus services operate during the da
+ y. During Night Tube hours\, please use Night Bus Route N155.\n\nSource: T
+ fL planned track closures\, correct at Monday 14 December 2026. https://tf
+ l.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-
+ 3de08a097b8f&type=document\nPlans can change. Check before you travel: htt
+ ps://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUno
+ fficial calendar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

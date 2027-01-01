@@ -12,7 +12,7 @@
     "district": 18,
     "hammersmith-city": 9,
     "jubilee": 9,
-    "metropolitan": 8,
+    "metropolitan": 7,
     "northern": 6,
     "piccadilly": 18,
     "victoria": 3,
@@ -21,13 +21,13 @@
     "dlr": 13,
     "liberty": 8,
     "lioness": 13,
-    "mildmay": 83,
+    "mildmay": 82,
     "suffragette": 14,
     "weaver": 42,
-    "windrush": 56,
+    "windrush": 55,
     "tram": 4,
-    "london-cable-car": 6,
-    "all": 426
+    "london-cable-car": 4,
+    "all": 421
   },
   "date_warnings": [
     "p8 Central: TfL's PDF says 'Sunday 30 January', but 30 January 2027 is a Saturday. Assumed Sunday 31 January.",
@@ -40,17 +40,14 @@
   "issues": [],
   "live_report": [
     "Not in live status: 🌙 Central: No Night Tube service will operate on any Tube lines during Friday night (Sat 2 Jan)",
-    "Not in live status: 🌙 Jubilee: No Night Tube service will operate on any Tube lines during Friday night (Sat 2 Jan)",
     "Not in live status: 🌙 Northern: No Night Tube service will operate on any Tube lines during Friday night (Sat 2 Jan)",
     "Not in live status: 🌙 Victoria: No Night Tube service will operate on any Tube lines during Friday night (Sat 2 Jan)",
-    "Live only: IFS Cloud Cable Car: London Cable Car: New Year's Eve Thursday 31 December, the London Cable Car will operate… (Thu 31 Dec 00:00)",
-    "Live only: IFS Cloud Cable Car: London Cable Car: New Year's Eve Thursday 31 December, the London Cable Car will operate… (Thu 31 Dec 22:30)",
     "Live only: IFS Cloud Cable Car: London Cable Car: New Year's Day, Friday 1 January 2027 , the London Cable Car will… (Fri 1 Jan 00:00)",
     "Live only: IFS Cloud Cable Car: London Cable Car: New Year's Day, Friday 1 January 2027 , the London Cable Car will… (Fri 1 Jan 21:00)",
     "Live only: IFS Cloud Cable Car: No service due to essential maintenance work (Thu 10 Dec 07:31)",
-    "Live only: Metropolitan: New Years Day, 1 January, between 0200 and 0900, no service between Baker Street and… (Fri 1 Jan 02:00)",
+    "Live only: Mildmay line: Mildmay Line: No service between Willesden Junction and Clapham Junction and MINOR… (Fri 1 Jan 12:59)",
     "Live only: Waterloo & City: Thursday 31 December to Sunday 3 January, no service on the line (Thu 31 Dec 04:30)",
-    "Live only: Waterloo & City: Waterloo & City line: service operates 0600 until 0030, Monday to Friday only (Thu 31 Dec 04:15)",
+    "Live only: Waterloo & City: Waterloo & City line: service operates 0600 until 0030, Monday to Friday only (Fri 1 Jan 00:00)",
     "Live only: Waterloo & City: Waterloo & City line: service operates 0600 until 0030, Monday to Friday only (Sat 2 Jan 04:15)",
     "Live only: Waterloo & City: Waterloo & City line: service operates 0600 until 0030, Monday to Friday only (Sun 3 Jan 04:15)",
     "Live only: Waterloo & City: Waterloo & City line: service operates 0600 until 0030, Monday to Friday only (Sat 9 Jan 04:15)",
@@ -62,7 +59,6 @@
     "Live only: Waterloo & City: Waterloo & City line: service operates 0600 until 0030, Monday to Friday only (Sat 30 Jan 04:15)",
     "Live only: Waterloo & City: Waterloo & City line: service operates 0600 until 0030, Monday to Friday only (Sun 31 Jan 04:15)",
     "Live only: Waterloo & City: Waterloo & City line: service operates 0600 until 0030, Monday to Friday only (Sat 6 Feb 04:15)",
-    "Live only: Waterloo & City: Waterloo & City line: service operates 0600 until 0030, Monday to Friday only (Sun 7 Feb 04:15)",
-    "Live only: Windrush line: From 2045 Thursday 31 December until 1030 New Years Day 1 January, no service between… (Thu 31 Dec 20:45)"
+    "Live only: Waterloo & City: Waterloo & City line: service operates 0600 until 0030, Monday to Friday only (Sun 7 Feb 04:15)"
   ]
 }

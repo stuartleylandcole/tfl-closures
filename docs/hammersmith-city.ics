@@ -98,17 +98,17 @@ UID:fa72245bea2f760fa092@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nMoorgate to Barking\nDates as 
  listed by TfL: Sunday 10 January 2027\n\nTfL live status (Part Closure\, c
- hecked 31 December 2026): HAMMERSMITH & CITY LINE: Sunday 10 January\, no 
- service between Moorgate and Barking. There will also be no DISTRICT LINE 
- service between East Ham and Barking / Upney. c2c services operate between
-  Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster on other 
- days (no trains to/from Liverpool Street). Replacement bus service DL7 ope
- rates between East Ham\, Barking and Upney.\n\nSource: TfL planned track c
- losures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/docum
- ent/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=
- document\nPlans can change. Check before you travel: https://tfl.gov.uk/tu
- be-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\,
-  not produced or endorsed by Transport for London.
+ hecked 1 January 2027): HAMMERSMITH & CITY LINE: Sunday 10 January\, no se
+ rvice between Moorgate and Barking. There will also be no DISTRICT LINE se
+ rvice between East Ham and Barking / Upney. c2c services operate between F
+ enchurch Street\, Limehouse\, West Ham\, Barking and Upminster on other da
+ ys (no trains to/from Liverpool Street). Replacement bus service DL7 opera
+ tes between East Ham\, Barking and Upney.\n\nSource: TfL planned track clo
+ sures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api/documen
+ t/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f&type=do
+ cument\nPlans can change. Check before you travel: https://tfl.gov.uk/tube
+ -dlr-overground/status/\nPowered by TfL Open Data\nUnofficial calendar\, n
+ ot produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -123,15 +123,15 @@ CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nWhitechapel to Barking\nDates 
  as listed by TfL: Saturday 6 February to Sunday 7 February 2027\n\n⚠️ 
  TfL's PDF says 'Sunday 6 February'\, but 6 February 2027 is a Saturday. As
- sumed Saturday 6 February.\n\nTfL live status (Part Closure\, checked 31 D
- ecember 2026): HAMMERSMITH & CITY LINE: Saturday 6 and Sunday 7 February\,
-  no service between Whitechapel and Barking\, use DISTRICT LINE services.
- \n\nSource: TfL planned track closures\, correct at Monday 14 December 202
- 6. https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e7
- 61-47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before yo
- u travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL O
- pen Data\nUnofficial calendar\, not produced or endorsed by Transport for 
- London.
+ sumed Saturday 6 February.\n\nTfL live status (Part Closure\, checked 1 Ja
+ nuary 2027): HAMMERSMITH & CITY LINE: Saturday 6 and Sunday 7 February\, n
+ o service between Whitechapel and Barking\, use DISTRICT LINE services.\n
+ \nSource: TfL planned track closures\, correct at Monday 14 December 2026.
+  https://tfl.gov.uk/api/document/plannedtrackclosures.pdf?id=accc98cf-e761
+ -47b3-a43b-3de08a097b8f&type=document\nPlans can change. Check before you 
+ travel: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Ope
+ n Data\nUnofficial calendar\, not produced or endorsed by Transport for Lo
+ ndon.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

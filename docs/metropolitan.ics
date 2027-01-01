@@ -69,26 +69,6 @@ URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:📢 Metropolitan: New Years Day\, 1 January\, between 0200 and 09
- 00\, no service between Baker Street and…
-DTSTART;TZID=Europe/London:20270101T020000
-DTEND;TZID=Europe/London:20270101T090000
-DTSTAMP:20261214T000000Z
-UID:6d20eceb100a3ad91357@tfl-closures
-CATEGORIES:Update from TfL's live status (not in the planned closures list
- )
-DESCRIPTION:📢 Update from TfL's live status (not in the planned closure
- s list)\n\nMETROPOLITAN LINE: New Years Day\, 1 January\, between 0200 and
-  0900\, no service between Baker Street and Aldgate. Use CIRCLE and HAMMER
- SMITH & CITY LINE services instead.\n\nFrom TfL's live status (Part Closur
- e)\, checked 31 December 2026.\n\nPlans can change. Check before you trave
- l: https://tfl.gov.uk/tube-dlr-overground/status/\nPowered by TfL Open Dat
- a\nUnofficial calendar\, not produced or endorsed by Transport for London.
-TRANSP:TRANSPARENT
-URL:https://tfl.gov.uk/tube-dlr-overground/status/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🚧 Metropolitan: Harrow-on-the-Hill to Uxbridge
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
@@ -97,15 +77,15 @@ UID:fa822b7ba436aef26838@tfl-closures
 CATEGORIES:Part of the line closed
 DESCRIPTION:🚧 Part of the line closed\n\nHarrow-on-the-Hill to Uxbridge
  \nDates as listed by TfL: Saturday 16 January to Sunday 17 January 2027\n
- \nTfL live status (Part Closure\, checked 31 December 2026): METROPOLITAN 
- LINE: Saturday 16 and Sunday 17 January\, no service between Harrow-on-the
- -Hill and Uxbridge. There will also be no PICCADILLY LINE service between 
- Acton Town and Uxbridge. Replacement buses operate.\n\nSource: TfL planned
-  track closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/a
- pi/document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b
- 8f&type=document\nPlans can change. Check before you travel: https://tfl.g
- ov.uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial ca
- lendar\, not produced or endorsed by Transport for London.
+ \nTfL live status (Part Closure\, checked 1 January 2027): METROPOLITAN LI
+ NE: Saturday 16 and Sunday 17 January\, no service between Harrow-on-the-H
+ ill and Uxbridge. There will also be no PICCADILLY LINE service between Ac
+ ton Town and Uxbridge. Replacement buses operate.\n\nSource: TfL planned t
+ rack closures\, correct at Monday 14 December 2026. https://tfl.gov.uk/api
+ /document/plannedtrackclosures.pdf?id=accc98cf-e761-47b3-a43b-3de08a097b8f
+ &type=document\nPlans can change. Check before you travel: https://tfl.gov
+ .uk/tube-dlr-overground/status/\nPowered by TfL Open Data\nUnofficial cale
+ ndar\, not produced or endorsed by Transport for London.
 TRANSP:TRANSPARENT
 URL:https://tfl.gov.uk/tube-dlr-overground/status/
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
